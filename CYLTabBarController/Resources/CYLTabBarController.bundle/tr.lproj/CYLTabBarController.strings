@@ -1,0 +1,370 @@
+/*
+  CYLTabBarController.strings
+  CYLTabBarController
+
+  [EN] One shared table for the library and the demos; the key is the original text. See CYLLocalization.h.
+  [CN] 本库与 Demo 共用的字符串表；key 即原文。详见 CYLLocalization.h。
+*/
+
+"%@ CYLTabBarController on iOS %@" = "%@ CYLTabBarController, iOS %@";
+"Badge" = "Rozet";
+"Blink ×3" = "Yanıp sönme ×3";
+"Border" = "Kenarlık";
+"Border following Dark Mode" = "Karanlık Mod'a uyan kenarlık";
+"Bottom left" = "Sol alt";
+"Bottom right" = "Sağ alt";
+"Bounce (forever)" = "Zıplama (sürekli)";
+"Bounce ×3 (cyl_bounceAnimationRepeatTimes)" = "Zıplama ×3 (cyl_bounceAnimationRepeatTimes)";
+"Breathe (forever)" = "Nefes (sürekli)";
+"Change CYLFlatDesignTabBarItem 不居中显示（系统效果）" = "CYLFlatDesignTabBarItem ortalanmamış (sistem stili)";
+"Change CYLFlatDesignTabBarItem 居中显示" = "CYLFlatDesignTabBarItem ortalanmış";
+"Corner radius" = "Köşe yarıçapı";
+"Custom colors" = "Özel renkler";
+"Custom font" = "Özel yazı tipi";
+"Custom maximum (9)" = "Özel üst sınır (9)";
+"Fade in once" = "Bir kez belirme";
+"FlatDesign" = "Düz tasarım";
+"FlatDesign扁平设计样式" = "Düz tasarım stili";
+"Flip ×2" = "Çevirme ×2";
+"Left to right once" = "Bir kez soldan sağa";
+"Liquid Glass液态玻璃" = "Liquid Glass";
+"LiquidGlass" = "Liquid Glass";
+"Margin" = "Kenar boşluğu";
+"NEW" = "YENİ";
+"New" = "Yeni";
+"Number" = "Sayı";
+"Number above maximum" = "Üst sınırı aşan sayı";
+"OK" = "Tamam";
+"Other text" = "Diğer metin";
+"PlusButton → 「%@」" = "Artı düğmesi → “%@”";
+"Pop & Select（Pop 到栈底并切换 Tab）" = "Pop & Select (köke kadar pop ve sekme değiştir)";
+"Pop 当前导航栈、选中「%@」，再向该 Tab push 一个新的演示页" = "Geçerli yığını pop et, “%@” sekmesini seç, sonra o sekmeye yeni bir demo sayfası push et";
+"Pop 当前导航栈到栈底，并选中「%@」（index %@），无动画" = "Geçerli yığını köke kadar pop et ve “%@” (dizin %@) seç, animasyonsuz";
+"Push To 另一个 CYLFlatDesignTabBarController（另一个 PlusButton）" = "Başka bir CYLFlatDesignTabBarController'a push (başka artı düğmesi)";
+"Push To 系统 UITabBarController（另一个 PlusButton）" = "Sistem UITabBarController'ına push (başka artı düğmesi)";
+"Push 同一个 context 的 TabBarController（同一个 PlusButton 类）" = "Aynı context'e sahip TabBarController'ı push et (aynı artı düğmesi sınıfı)";
+"Push（防重复 Push / Push 或 Pop）" = "Push (yinelenen push yok / push veya pop)";
+"Red dot" = "Kırmızı nokta";
+"Red dot radius" = "Kırmızı nokta yarıçapı";
+"Right to left once" = "Bir kez sağdan sola";
+"Rolling once" = "Bir kez yuvarlanma";
+"Rotation (forever)" = "Dönme (sürekli)";
+"Scale (forever)" = "Ölçekleme (sürekli)";
+"Scale once" = "Bir kez ölçekleme";
+"Scale ×3" = "Ölçekleme ×3";
+"Shake (forever)" = "Sallanma (sürekli)";
+"Shake ×3 (cyl_shakeAnimationRepeatTimes)" = "Sallanma ×3 (cyl_shakeAnimationRepeatTimes)";
+"Shake, stops with Reduce Motion" = "Sallanma, Hareketi Azalt ile durur";
+"Show / hide CYLFlatDesignTabBar" = "CYLFlatDesignTabBar'ı göster / gizle";
+"Spring (forever)" = "Yay (sürekli)";
+"Spring once" = "Bir kez yay";
+"Swap icons" = "Simgeleri değiştir";
+"Switch Style 切换样式" = "Stili değiştir";
+"Top left" = "Sol üst";
+"cyl_pop / cyl_push 系列方法演示" = "cyl_pop / cyl_push yöntemleri demosu";
+"cyl_pop / cyl_push（第 %@ 层）" = "cyl_pop / cyl_push (seviye %@)";
+"cyl_pushOrPopToViewController:（切换 Tab 后 Push）" = "cyl_pushOrPopToViewController: (sekme değiştikten sonra push)";
+"cyl_pushOrPopToViewController:（栈中有同类型时 Pop）" = "cyl_pushOrPopToViewController: (yığında aynı tür varsa pop)";
+"cyl_pushViewController:（不同类型）" = "cyl_pushViewController: (farklı tür)";
+"cyl_pushViewController:（与栈顶同类型）" = "cyl_pushViewController: (en üstteki sayfayla aynı tür)";
+"hot" = "popüler";
+"new" = "yeni";
+"push 一个不同类型的页面，正常 push" = "Farklı türde bir sayfa normal şekilde push edilir";
+"pushViewController:animated:（普通 push）" = "pushViewController:animated: (normal push)";
+"…AtIndex:99（无效 index）" = "…AtIndex:99 (geçersiz dizin)";
+"不存在" = "Yok";
+"主页" = "Ana sayfa";
+"健康" = "Sağlık";
+"关闭" = "Kapat";
+"再 push 一层演示页，用来加深导航栈" = "Yığını derinleştirmek için bir demo sayfası daha push et";
+"发布" = "Paylaş";
+"取消" = "İptal";
+"另一个类型的页面" = "Başka türde bir sayfa";
+"同上，并在 completion 中向该 Tab push 一个新的演示页" = "Yukarıdakiyle aynı, ardından completion içinde o sekmeye yeni bir demo sayfası push et";
+"同上，选中「%@」（index 1），带 pop 动画" = "Yukarıdakiyle aynı, “%@” (dizin 1) seç, pop animasyonlu";
+"同城" = "Yakında";
+"和系统 UITabBar 比较" = "Sistem UITabBar'ı ile karşılaştır";
+"已忽略：栈顶已是同类型页面" = "Yok sayıldı: en üstteki sayfa zaten aynı türde";
+"我是第%ld行" = "Satır %ld";
+"我的" = "Ben";
+"房间" = "Oda";
+"拍摄" = "Çek";
+"改变 CYLFlatDesignTabBar 高度" = "CYLFlatDesignTabBar yüksekliğini değiştir";
+"新消息" = "Yeni";
+"朋友圈" = "Anlar";
+"栈中已有演示页时，Pop 回最早的那个；否则 push 一个新的演示页" = "Yığında demo sayfası varsa en eskisine pop et; yoksa yenisini push et";
+"栈顶已经是演示页，push 另一个演示页会被忽略，防止重复 push" = "En üstteki sayfa zaten demo sayfası; yinelenen push'u önlemek için başka bir demo sayfasının push'u yok sayılır";
+"消息" = "Mesajlar";
+"点击屏幕可跳转到“我的”，执行testPush" = "“Ben” sekmesine gitmek için ekrana dokunun (testPush)";
+"菜单" = "Menü";
+"设置 CYLFlatDesignTabBarItem 背景色" = "CYLFlatDesignTabBarItem arka plan rengini ayarla";
+"设置 backgroundImage" = "backgroundImage ayarla";
+"设置 barTintColor" = "barTintColor ayarla";
+"设置 items" = "items ayarla";
+"设置 shadowImage" = "shadowImage ayarla";
+"设置 tintColor" = "tintColor ayarla";
+"设置 清空" = "Ayarları temizle";
+"跳过" = "Atla";
+"返回 nil：不 pop、不切换 Tab" = "nil döndürür: pop yok, sekme değişimi yok";
+"返回值：%@" = "Dönüş değeri: %@";
+"选中" = "Seçili";
+"选中「%@」，并在 completion 中向该 Tab push 一个新的演示页" = "“%@” sekmesini seç, ardından completion içinde o sekmeye yeni bir demo sayfası push et";
+"选中第一个类型为 %@ 的 Tab（「%@」，index %@）" = "%@ türündeki ilk sekmeyi seç (“%@”, dizin %@)";
+"通讯录" = "Kişiler";
+"首页" = "Ana sayfa";
+"首页(%@)" = "Ana sayfa (%@)";
+"鱼塘" = "Gölet";
+"（扁平）" = " (düz)";
+"（液态）" = " (Liquid)";
+"强制切换到同城" = "Yakında sekmesine zorla geç";
+"强制切换到发布" = "Paylaş sekmesine zorla geç";
+"语言" = "Dil";
+"点击切换语言" = "Dili değiştirmek için dokunun";
+"跟随系统" = "Sistemi izle";
+"有新内容" = "Yeni içerik";
+"%@ 条新消息" = "%@ yeni mesaj";
+"加号按钮" = "Artı düğmesi";
+"模拟内存警告" = "Bellek uyarısını taklit et";
+"卸载未选中的 Tab，切换时重新加载" = "Seçili olmayan sekmeleri boşaltır; seçilince yeniden yüklenir";
+"内存警告" = "Bellek uyarısı";
+"不在 CYLTabBarController 中，没有可卸载的 Tab。" = "Bir CYLTabBarController içinde değil: boşaltılacak sekme yok.";
+"unloadsUnselectedViewsOnMemoryWarning = NO，未卸载任何 Tab。" = "unloadsUnselectedViewsOnMemoryWarning = NO: hiçbir sekme boşaltılmadı.";
+"未加载" = "yüklenmedi";
+"已卸载" = "boşaltıldı";
+"保留：当前选中" = "tutuldu: seçili";
+"保留：shouldUnload 返回 NO" = "tutuldu: shouldUnload NO döndürdü";
+"保留" = "tutuldu";
+"选中标识为「%@」的 Tab（「%@」，index %@）" = "“%@” tanımlayıcılı sekmeyi seç (“%@”, dizin %@)";
+"Pop 当前导航栈、选中标识为「%@」的 Tab，再向该 Tab push 一个新的演示页" = "Geçerli yığını pop et, “%@” tanımlayıcılı sekmeyi seç, sonra o sekmeye yeni bir demo sayfası push et";
+"同上，选中标识为「%@」的 Tab（「%@」），带 pop 动画" = "Yukarıdakiyle aynı, “%@” tanımlayıcılı sekmeyi seç (“%@”), pop animasyonlu";
+"已购课程" = "Satın alınan kurslar";
+"理财" = "Varlık";
+"行情" = "Piyasalar";
+"交易" = "İşlem";
+"资讯" = "Haberler";
+"更换 Tab 标题" = "Sekme başlığını değiştir";
+"原地更换当前页 Tab 的标题，再点恢复" = "Bu sayfanın sekme başlığını yerinde değiştirir; geri almak için yeniden dokunun";
+"切换 Tab 图标" = "Sekme simgesini değiştir";
+"用自定义视图替换当前页 Tab 的图标，再点恢复" = "Sekme simgesi olarak özel bir görünüm gösterir; geri almak için yeniden dokunun";
+"下载网络图标" = "Ağdan simge indir";
+"从网络下载当前页 Tab 的图标（带缓存），再点恢复" = "Sekme simgesini ağdan indirir (önbellekli); geri almak için yeniden dokunun";
+"批量下载网络图标" = "Tüm ağ simgelerini değiştir";
+"下载并更新所有 Tab 的图标，再点恢复" = "Tüm sekmelerin simgelerini indirir ve günceller; geri yüklemek için tekrar dokunun";
+"批量使用本地图标" = "Tüm yerel simgeleri değiştir";
+"用本地图片（图片名、文件路径、UIImage、文件 URL）更新所有 Tab 的图标，再点恢复" = "Tüm sekmelerin simgelerini yerel görsellerle (ad, dosya yolu, UIImage, dosya URL'si) günceller; geri yüklemek için tekrar dokunun";
+"GIF 动图图标" = "GIF simgesi";
+"当前页 Tab 显示 GIF 动图，再点恢复" = "Sekme simgesi olarak hareketli GIF gösterir; geri almak için yeniden dokunun";
+"批量更换标题" = "Tüm başlıkları değiştir";
+"一次更新所有 Tab 的标题，再点恢复" = "Tüm sekmelerin başlıklarını birlikte günceller; geri almak için yeniden dokunun";
+"替换相邻 Tab 的页面" = "Komşu sekmeleri değiştir";
+"把当前 Tab 两侧的 Tab 换成其他页面（issue #481），再点恢复" = "Bu sekmenin iki yanındaki sekmelerde başka sayfalar gösterir (issue #481); geri yüklemek için tekrar dokunun";
+"替换页 %@" = "Yedek sayfa %@";
+"标题偏移（titlePositionAdjustment）" = "Başlık kaydırması (titlePositionAdjustment)";
+"点击切换所有 Tab 标题的垂直偏移，当前：%@" = "Tüm sekme başlıklarının dikey kaydırmasını değiştirmek için dokunun, geçerli: %@";
+"standardAppearance 主题（液态玻璃与扁平样式共用）" = "standardAppearance teması (Liquid Glass ve FlatDesign için ortak)";
+"点击切换 tabBar.standardAppearance，当前：%@" = "tabBar.standardAppearance'ı değiştirmek için dokunun, geçerli: %@";
+"原始" = "Orijinal";
+"深色" = "Koyu";
+"居中胶囊" = "Ortalanmış kapsül";
+"绿色描边" = "Yeşil çizgi";
+"登录状态：已登录" = "Oturum durumu: oturum açık";
+"登录状态：未登录" = "Oturum durumu: oturum kapalı";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。未登录时点击「%@」会先弹出登录页，登录后自动切换到该 Tab；已登录时直接切换。" = "Anahtar açık oturum açık, kapalı oturum kapalı demektir (yerel olarak kaydedilir). Oturum kapalıyken “%@” öğesine dokunmak önce giriş ekranını gösterir, giriş yaptıktan sonra o sekmeye geçer; oturum açıkken hemen geçer.";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。当前没有需要登录的 Tab。" = "Anahtar açık oturum açık, kapalı oturum kapalı demektir (yerel olarak kaydedilir). Giriş gerektiren sekme yok.";
+"需要登录" = "Giriş gerekli";
+"「%@」需要登录后才能查看" = "“%@” öğesini görmek için giriş yapın";
+"登录" = "Giriş yap";
+"、" = ", ";
+"UINavigationController+CYLFlatDesignTabBarPrivate：是否连续 pop 操作？这可能会出问题!" = "UINavigationController+CYLFlatDesignTabBarPrivate: art arda pop işlemleri mi? Bu sorunlara yol açabilir!";
+"[DEBUG INFO] 如果 CYLTabBarController 的子控制器个数是奇数，你必须在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] CYLTabBarController alt görünüm denetleyicilerinin sayısı tek ise, plusButton konumunu belirlemek için özel plusButton sınıfınızda `+indexOfPlusButtonInTabBar` yöntemini uygulamanız gerekir.";
+"[DEBUG INFO] 如果你想使用 PlusChildViewController 样式，你必须同时在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] PlusChildViewController kullanmak için, plusButton konumunu belirlemek üzere özel plusButton sınıfınızda ayrıca `+indexOfPlusButtonInTabBar` yöntemini uygulamanız gerekir.";
+"[DEBUG] 设置 tabBarItemsAttributes 时，请确保元素个数与控制器的个数相同，并在 `-setViewControllers:` 之前设置。" = "[DEBUG] tabBarItemsAttributes ayarlanırken, görünüm denetleyicisi sayısı kadar öğe içerdiğinden emin olun ve bunu `-setViewControllers:` çağrısından önce ayarlayın.";
+"不允许更改由 tabBarController 管理的 tabBar 的代理" = "Bir tabBarController tarafından yönetilen sekme çubuğunun delegesi değiştirilemez.";
+"我是第%@行" = "Satır %@";
+"类：%@ 行：[%@] 方法：%@ 数据：%@" = "Sınıf: %@ Satır: [%@] Yöntem: %@ Veri: %@";
+"系统TabBarController不支持" = "Sistem TabBarController tarafından desteklenmiyor";
+"需要登录的 Tab 被点击，但没有设置 cyl_loginHandler 或代理方法 -tabBarController:presentLoginForViewController:completion:。" = "Giriş gerektiren bir sekmeye dokunuldu, ancak ne cyl_loginHandler ne de -tabBarController:presentLoginForViewController:completion: ayarlanmış.";
+"🔴类名与方法名：%@（在第%@行）, KVC failed：%@" = "🔴 Sınıf ve yöntem: %@ (satır %@), KVC başarısız: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@" = "🔴 Sınıf ve yöntem: %@ (satır %@), açıklama: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@: reason %@" = "🔴 Sınıf ve yöntem: %@ (satır %@), açıklama: %@: neden %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@，[DEBUG] 请确保你的 CYLTabBarController 子类在 viewDidLoad 中调用了 `super.viewDidLoad()`，且放在最后一行，否则 CYLTabBar 的 KVC 设置会失败。" = "🔴 Sınıf ve yöntem: %@ (satır %@), açıklama: %@. [DEBUG] CYLTabBarController alt sınıfınızın `viewDidLoad` içinde son satır olarak `super.viewDidLoad()` çağırdığından emin olun; aksi halde CYLTabBar KVC kurulumu başarısız olur.";
+"🔴类名与方法名：%@（在第%@行）, 描述：index%@ title%@" = "🔴 Sınıf ve yöntem: %@ (satır %@), açıklama: dizin %@ başlık %@";
+"暂无数据" = "Veri yok";
+"网络连接已断开" = "Ağ bağlantısı kesildi";
+
+/* Issue #91: plus button touchable area demo row. */
+"PlusButton 点击范围（issue #91）" = "PlusButton dokunma alanı (issue #91)";
+"打开开关以半透明红色显示可点击区域，关闭恢复正常；拖动滑块按倍数扩大点击范围，当前：%@ 倍" = "Dokunma alanını yarı saydam kırmızıyla göstermek için anahtarı açın, normal görünüme dönmek için kapatın; alanı katlamak için kaydırıcıyı sürükleyin. Şu an: %@x";
+"当前 TabBar 没有 PlusButton" = "Bu sekme çubuğunda PlusButton yok";
+
+/* Issue #202: plus button with a tappable X subview demo. */
+"子控件" = "Alt görünüm";
+"Push 新 context 的 TabBarController（PlusButton 带可点击的 X 子按钮，issue #202）" = "Yeni bağlamlı bir TabBarController göster (dokunulabilir X alt görünümlü PlusButton, issue #202)";
+"点击 PlusButton 右上角的 X：X 随机改变颜色，PlusButton 不响应" = "PlusButton'ın sağ üstündeki X'e dokunun: X rastgele bir renge döner, PlusButton tepki vermez";
+
+/* FIX: issue #433 — the selected title of the demo Home tab. */
+"刷新" = "Yenile";
+
+/* Issue #515: selectedIndex and the plus button demo row. */
+"selectedIndex 与 PlusButton（issue #515）" = "selectedIndex ve PlusButton (issue #515)";
+"点击切换到下一个 Tab。不含 PlusButton 的下标：%1$@，selectedIndex：%2$@，当前：%3$@" = "Sonraki sekmeyi seçmek için dokunun. PlusButton hariç dizin: %1$@, selectedIndex: %2$@, şu an: %3$@";
+
+/* Issue #535: tap animation, long press and swipe demo rows. */
+"放大再缩小" = "Büyüt ve küçült";
+"从小放大" = "Yakınlaştır";
+"弹性" = "Zıplama";
+"弹性 + 烟花" = "Zıplama + havai fişek";
+"旋转" = "Döndür";
+"翻转" = "Çevir";
+"飘散" = "Dağılma";
+"无" = "Yok";
+"Tab 点击动画（issue #535）" = "Sekme dokunma animasyonu (issue #535)";
+"点击切换 Tab 与 PlusButton 的点击动画，当前：%@" = "Sekmelerin ve PlusButton'ın dokunma animasyonunu değiştirmek için dokunun. Şu an: %@";
+"长按了「%@」" = "\"%@\" uzun basıldı";
+"左右滑动切换 Tab（issue #535）" = "Kaydırarak sekme değiştir (issue #535)";
+"长按 Tab（issue #535）" = "Sekmelere uzun basma (issue #535)";
+"打开开关后在页面上左右滑动，切换到下一个或上一个 Tab。" = "Anahtarı açın, ardından sonraki veya önceki sekmeye geçmek için sayfada sola ya da sağa kaydırın.";
+"打开开关后长按任意 Tab 或 PlusButton，会弹出该按钮的标识。" = "Anahtarı açın, ardından tanımlayıcısını görmek için herhangi bir sekmeye veya PlusButton'a uzun basın.";
+
+/* Issue #535: more demo rows (outside bounds, bundle images, navigation bar, slide transition). */
+"旋转（仅当前 Tab：viewController.cyl_tabButtonAnimation）" = "Döndür (yalnızca bu sekme: viewController.cyl_tabButtonAnimation)";
+"逐帧 + 烟花（所有 Tab：cyl_defaultTabButtonAnimation）" = "Kareler + havai fişek (tüm sekmeler: cyl_defaultTabButtonAnimation)";
+"超出父视图响应点击（issue #535）" = "Üst görünümün dışında yanıt ver (issue #535)";
+"打开开关后，点击灰色方框外的按钮部分也能响应；点击会播放放大再缩小动画。已点击：%@ 次" = "Anahtar açıkken düğmenin gri kutunun dışındaki kısmı da yanıt verir; her dokunuş ölçek animasyonunu oynatır. Dokunuş: %@";
+"已找到" = "Bulundu";
+"未找到（use_frameworks 时资源包位于 framework 中）" = "Bulunamadı (use_frameworks ile kaynak paketi framework içindedir)";
+"从 bundle 加载图片（issue #535）" = "Bundle'dan görüntü yükle (issue #535)";
+"左侧图片由 CYLImageInBundle 从资源包读取（不缓存）。主 bundle 中的 CYLBundleImage：%@" = "Soldaki görüntü kaynak paketinden CYLImageInBundle ile okunur (önbelleksiz). Ana bundle'daki CYLBundleImage: %@";
+"这是一个普通的 UIViewController，没有继承 CYLBaseViewController。导航栏已隐藏。" = "Bu, CYLBaseViewController'dan türemeyen sıradan bir UIViewController'dır. Gezinme çubuğu gizli.";
+"不继承基类隐藏导航栏（issue #535）" = "Temel sınıf olmadan gezinme çubuğunu gizle (issue #535)";
+"打开开关即设置 cyl_automaticNavigationSettingEnabled；点击该行 push 一个普通 UIViewController，它设置了 cyl_navigationBarHidden 与 cyl_hidesAncestorNavigationBars。" = "Anahtar cyl_automaticNavigationSettingEnabled değerini ayarlar; cyl_navigationBarHidden ve cyl_hidesAncestorNavigationBars ayarlayan sıradan bir UIViewController açmak için satıra dokunun.";
+"页面 %@" = "Sayfa %@";
+"滑动转场（CYLTabBarSlideTransitionAnimator）" = "Kaydırmalı geçiş (CYLTabBarSlideTransitionAnimator)";
+"点击打开一个系统 UITabBarController：点击 Tab 或在页面上左右拖动，页面跟随手指滑动切换。" = "Sistem UITabBarController'ını açmak için dokunun: bir sekmeye dokunun veya sayfayı sola ya da sağa sürükleyin, sayfa parmağınızla kayar.";
+
+/* Issue #13: minimize / hide the tab bar on scroll demo row. */
+"滚动时缩小 / 隐藏 TabBar（issue #13）" = "Kaydırırken TabBar'ı küçült / gizle (issue #13)";
+"点击切换滚动行为。当前：%@。液态玻璃（iOS 26+）由系统缩小 TabBar；扁平样式与经典样式（iOS 25 及以前、iOS 26 UI 兼容模式）隐藏 TabBar。" = "Kaydırma davranışını değiştirmek için dokunun. Şu an: %@. Liquid Glass (iOS 26+): sistem TabBar'ı küçültür; FlatDesign ve klasik stil (iOS 25 ve öncesi, iOS 26 arayüz uyumluluk modu): TabBar gizlenir.";
+"当前 TabBar 样式不支持：仅扁平样式（CYLFlatDesignTabBar）支持" = "Bu sekme çubuğu stili desteklemiyor: yalnızca FlatDesign (CYLFlatDesignTabBar)";
+"当前 TabBar 样式不支持" = "Bu sekme çubuğu stili desteklemiyor";
+"该功能需要扁平样式的 TabBarItem（CYLFlatDesignTabBarItem）。液态玻璃与经典样式的 TabBarItem 由系统绘制，不支持修改布局与背景色。" = "FlatDesign sekme öğeleri (CYLFlatDesignTabBarItem) gerekir. Liquid Glass ve klasik stilde öğeleri sistem çizer; düzen ve arka plan rengi değiştirilemez.";
+"通用" = "Genel";
+"TabBar 外观" = "Sekme çubuğu görünümü";
+"原地更新 Tab" = "Sekmeleri yerinde güncelle";
+"Tab 页面、选中与登录" = "Sekme sayfaları, seçim ve giriş";
+"跳转与对比" = "Gezinme ve karşılaştırmalar";
+"角标" = "Rozetler";
+"液态玻璃不支持：TabBar 高度由系统决定（扁平样式与经典样式支持）" = "Liquid Glass desteklemiyor: sekme çubuğu yüksekliğini sistem belirler (FlatDesign ve klasik stil destekler)";
+"从配置文件创建 TabBarController" = "Yapılandırma dosyasından TabBarController oluştur";
+"一个文件生成整个 TabBar：可选 JSON、YAML、TOML、plist、XML、INI 等格式，或从网络 URL 加载。" = "Tek bir dosya tüm sekme çubuğunu oluşturur: JSON, YAML, TOML, plist, XML, INI ve diğerlerini seçin ya da bir URL’den yükleyin.";
+"选择配置文件" = "Yapılandırma dosyası seçin";
+"从网络 URL 加载" = "URL’den yükle";
+"无法创建 TabBarController" = "TabBarController oluşturulamadı";
+"本页由配置文件 %@ 创建：" = "Bu sayfa %@ yapılandırmasından oluşturuldu:";
+"配置文件：模拟意外情况" = "Yapılandırma: benzetilmiş hatalar";
+"已安全创建 TabBarController：%@ 个 Tab" = "TabBarController güvenle oluşturuldu: %@ sekme";
+"查看" = "Görüntüle";
+
+/* Issue #13: scroll hiding simulation section. */
+"滚动隐藏：模拟意外情况（issue #13）" = "Kaydırırken gizle: kesintileri simüle et (issue #13)";
+"点击后 1.5 秒触发。请先向下滚动隐藏 TabBar。预期：TabBar 立即恢复显示，惯性滚动不会再次隐藏。" = "Dokunduktan 1,5 sn sonra çalışır. Önce TabBar'ı gizlemek için aşağı kaydırın. Beklenen: TabBar hemen geri gelir ve atalet onu yeniden gizlemez.";
+"点击后 1.5 秒触发。预期：TabBar 的状态不因此改变（不会被隐藏，App 隐藏的也不会被显示）。" = "Dokunduktan 1,5 sn sonra çalışır. Beklenen: TabBar bundan dolayı değişmez (gizlenmez ve uygulamanın gizlediği TabBar gösterilmez).";
+"选择一种意外情况，1.5 秒后触发。请先向下滚动隐藏 TabBar。" = "Bir kesinti seçin; 1,5 sn sonra çalışır. Önce TabBar'ı gizlemek için aşağı kaydırın.";
+"手动操作：点击开启滚动隐藏，向下滚动隐藏 TabBar 后按标题操作。预期：TabBar 立即恢复显示。" = "Elle: kaydırırken gizlemeyi açmak için dokunun, TabBar'ı gizlemek için aşağı kaydırın, sonra başlıktakini yapın. Beklenen: TabBar hemen geri gelir.";
+"自动依次运行所有可自动化的模拟并报告通过 / 失败（约 2 分钟），结果同时打印到控制台。也可以用启动参数 -CYLScrollHideSelfTest YES 运行。" = "Tüm otomatik simülasyonları sırayla çalıştırır ve geçti / kaldı bilgisini verir (yaklaşık 2 dakika), konsolda da. -CYLScrollHideSelfTest YES başlatma argümanıyla da çalıştırılabilir.";
+/* Issue #216: theme switching (skins) demo. */
+"换肤" = "Görünüm";
+"换肤（主题，issue #216）" = "Görünüm (tema, issue #216)";
+"点击选择主题：TabBar 的背景、图标与文字颜色原地切换，所有 TabBar 样式均适用。当前：%@" = "Tema seçmek için dokunun: TabBar arka planı, simgeleri ve metin renkleri her TabBar stilinde yerinde değişir. Şu an: %@";
+"选择主题" = "Tema seçin";
+"默认" = "Varsayılan";
+"西柚" = "Greyfurt";
+"青草" = "Çimen";
+"玫瑰粉" = "Pembe Gül";
+"春节" = "Bahar Bayramı";
+"跟随系统深色模式" = "Sistemin Karanlık Modunu izle";
+"默认点击声" = "Varsayılan tık";
+"中等触感反馈" = "Orta dokunsal geri bildirim";
+"无需继承基类与工具方法" = "Temel sınıfsız ve yardımcılar";
+"切换到上一个 / 下一个 Tab（issue #535）" = "Önceki / sonraki sekme (issue #535)";
+"弱引用：存活时取到 %@，释放后为 nil %@。从 %@ 找到选中的 Tab 按钮：%@" = "Zayıf başvuru: canlıyken alındı %@, bırakıldıktan sonra nil %@. %@ öğesinden seçili sekme düğmesine: %@";
+"点击声 + 触感反馈" = "Tık + dokunsal";
+"弹性 + 星星烟花（CYLTabButtonBounceAnimation.fireworksImage）" = "Zıplama + yıldız havai fişeği (CYLTabButtonBounceAnimation.fireworksImage)";
+"点击右侧箭头调用 cyl_switchToAdjacentTabWithStep:-1 / 1，与滑动相同会跳过 PlusButton 并检查登录。上次返回：%@" = "cyl_switchToAdjacentTabWithStep:-1 / 1 çağırmak için sağdaki oklara dokunun. Kaydırma gibi PlusButton'ı atlar ve oturumu denetler. Son sonuç: %@";
+"点击切换，然后点击任意 Tab 或 PlusButton 试听。触感反馈只在真机上振动。当前：%@" = "Değiştirmek için dokunun, ardından duymak için herhangi bir sekmeye veya PlusButton'a dokunun. Dokunsal titreşim yalnızca gerçek cihazda olur. Şu an: %@";
+"点击运行：cyl_setWeakAssociatedObject:forKey: 在对象释放后返回 nil；cyl_nearestControlBelowView: 从选中 Tab 的图标找到它的按钮。" = "Çalıştırmak için dokunun: cyl_setWeakAssociatedObject:forKey: nesne bırakılınca nil döndürür; cyl_nearestControlBelowView: seçili sekmenin simgesinden düğmesini bulur.";
+"点击切换。cyl_tabBarItemLongPressDuration：%@ 秒，cyl_tabButtonLongPressMinimumDuration：%@ 秒，cyl_tabBarItemDoubleTapInterval：%@ 秒" = "Değiştirmek için dokunun. cyl_tabBarItemLongPressDuration: %@ sn, cyl_tabButtonLongPressMinimumDuration: %@ sn, cyl_tabBarItemDoubleTapInterval: %@ sn";
+"自定义音频文件（cyl_tabButtonTapSoundURL）" = "Özel ses dosyası (cyl_tabButtonTapSoundURL)";
+"向上卷页，取消选中无动画（CYLTabButtonFlipAnimation.direction = 5）" = "Yukarı kıvır, seçim kaldırma animasyonu yok (CYLTabButtonFlipAnimation.direction = 5)";
+"慢速放大再缩小（CYLTabButtonScaleAnimation.duration = 1.2）" = "Yavaşça büyüt ve küçült (CYLTabButtonScaleAnimation.duration = 1.2)";
+"慢速从小放大（CYLTabButtonZoomInAnimation.duration = 1.2）" = "Yavaş yakınlaştırma (CYLTabButtonZoomInAnimation.duration = 1.2)";
+"CYLUtils 弱引用关联对象与查找按钮（issue #535）" = "CYLUtils zayıf ilişkili nesneler ve düğme bulma (issue #535)";
+"长按时长与双击间隔（issue #535 / #152）" = "Uzun basma süresi ve çift dokunma aralığı (issue #535 / #152)";
+"Tab 交互" = "Sekme etkileşimleri";
+"Tab 点击声音与触感反馈（issue #535）" = "Sekme dokunma sesi ve dokunsal geri bildirim (issue #535)";
+"轻触感反馈" = "Hafif dokunsal geri bildirim";
+"重触感反馈" = "Güçlü dokunsal geri bildirim";
+"长按（#152）" = "Uzun basma (#152)";
+"播放 / 停止" = "Oynat / Durdur";
+
+/* Issue #216: the holiday skins and the theme list section. */
+"圣诞节" = "Noel";
+"万圣节" = "Cadılar Bayramı";
+"情人节" = "Sevgililer Günü";
+"中秋节" = "Sonbahar Ortası Festivali";
+"复活节" = "Paskalya";
+"新年" = "Yılbaşı";
+"夏日" = "Yaz";
+"生日" = "Doğum Günü";
+"太空" = "Uzay";
+"海洋" = "Okyanus";
+"换肤：节日与配色主题（%@ 种）" = "Görünümler: bayramlar ve renkler (%@)";
+"节日图标与配色" = "Bayram simgeleri ve renkler";
+"仅配色" = "Yalnızca renkler";
+/* Issue #535 demo: the button that sticks out of its superview. */
+"点我" = "Dokun";
+"两个 TabBar 使用同一份配置，各自的注册表把相同的页面 ID 对应到不同页面。" = "İki sekme çubuğu tek bir yapılandırmayı paylaşır; her birinin kayıt defteri aynı sayfa kimliklerini farklı sayfalara eşler.";
+"两个 TabBar，同一个页面 ID" = "İki sekme çubuğu, tek sayfa kimliği";
+
+/* A plus button whose image is set later (demo row). */
+"加载图片" = "Görseli yükle";
+"替换为更大的图片" = "Daha büyük bir görselle değiştir";
+"移除图片" = "Görseli kaldır";
+"加载背景图片" = "Arka plan görseli yükle";
+"2 秒后：%@" = "2 saniye sonra: %@";
+"PlusButton 图片之后才加载" = "PlusButton görseli sonradan yüklenir";
+"点击选择场景，push 一个 TabBarController：PlusButton 创建时没有图片，2 秒后加载、替换、移除图片或加载背景图片；最终布局应与启动时就有图片一致。" = "Bir durum seçip bir sekme çubuğu denetleyicisini push etmek için dokunun: PlusButton başta görselsizdir; 2 saniye sonra görsel yüklenir, değiştirilir veya kaldırılır ya da bir arka plan görseli yüklenir. Sonuç, açılışta ayarlanan bir görselle aynı olmalıdır.";
+"对照：启动时即有图片" = "Karşılaştır: açılışta görsel";
+"对照：启动时即有更大的图片" = "Karşılaştır: açılışta daha büyük görsel";
+"对照：启动时即有背景图片" = "Karşılaştır: açılışta arka plan görseli";
+
+/* Tab bar gallery demo (#758). */
+"点击返回或关闭" = "Geri dönmek veya kapatmak için dokunun";
+"详情" = "Ayrıntı";
+"拍照" = "Fotoğraf çek";
+"从相册选择" = "Albümden seç";
+"设置" = "Ayarlar";
+"关于我们" = "Hakkımızda";
+"示例" = "Örnek";
+"撰写" = "Yaz";
+"好" = "Tamam";
+"编辑更多" = "Daha Fazlasını Düzenle";
+"新版本" = "Yeni sürüm";
+"打开 TabBar 场景展示" = "Sekme çubuğu galerisini aç";
+"每个场景都是用公开 API 构建的 TabBar：样式、动画、提醒、Lottie 以及较新的 Tab API" = "Her sahne genel API ile oluşturulmuş bir sekme çubuğudur: stiller, animasyonlar, hatırlatmalar, Lottie ve yeni sekme API'leri";
+"TabBar 场景展示" = "Sekme çubuğu galerisi";
+
+/* Issue #13 demo: the context menu action that copies a row's title. */
+"复制" = "Kopyala";
+/* Issue #13 demo: the row that expands the collapsed list of scroll hiding simulations; %@ is their count. */
+"展开全部 %@ 个模拟" = "%@ simülasyonun tümünü göster";
+/* Issue #13 demo: the row that collapses the list of scroll hiding simulations. */
+"收起模拟列表" = "Simülasyon listesini daralt";
+/* Configuration demo: the tabs that got no page (docs/Tab-Page-Registry.md). */
+"跳过 %1$@ 个 Tab：%2$@" = "%1$@ sekme atlandı: %2$@";
+
+/* Issue #216: the network skin (icons downloaded from the network, titles, colors). */
+"网络图标" = "Ağ simgeleri";
+"网络图标、标题与配色" = "Ağ simgeleri, başlıklar ve renkler";
+/* The settings group of the configuration file rows (docs/Configuration-File.md). */
+"配置文件" = "Yapılandırma dosyası";

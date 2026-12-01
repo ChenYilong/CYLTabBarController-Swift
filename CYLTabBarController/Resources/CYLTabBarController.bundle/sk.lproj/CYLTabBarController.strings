@@ -1,0 +1,370 @@
+/*
+  CYLTabBarController.strings
+  CYLTabBarController
+
+  [EN] One shared table for the library and the demos; the key is the original text. See CYLLocalization.h.
+  [CN] 本库与 Demo 共用的字符串表；key 即原文。详见 CYLLocalization.h。
+*/
+
+"%@ CYLTabBarController on iOS %@" = "%@ CYLTabBarController v iOS %@";
+"Badge" = "Odznak";
+"Blink ×3" = "Bliknutie ×3";
+"Border" = "Okraj";
+"Border following Dark Mode" = "Okraj podľa tmavého režimu";
+"Bottom left" = "Vľavo dole";
+"Bottom right" = "Vpravo dole";
+"Bounce (forever)" = "Odraz (nekonečne)";
+"Bounce ×3 (cyl_bounceAnimationRepeatTimes)" = "Odraz ×3 (cyl_bounceAnimationRepeatTimes)";
+"Breathe (forever)" = "Dýchanie (nekonečne)";
+"Change CYLFlatDesignTabBarItem 不居中显示（系统效果）" = "CYLFlatDesignTabBarItem: necentrované (systémový štýl)";
+"Change CYLFlatDesignTabBarItem 居中显示" = "CYLFlatDesignTabBarItem: centrované";
+"Corner radius" = "Polomer rohu";
+"Custom colors" = "Vlastné farby";
+"Custom font" = "Vlastné písmo";
+"Custom maximum (9)" = "Vlastné maximum (9)";
+"Fade in once" = "Raz prelínať";
+"FlatDesign" = "Flat Design";
+"FlatDesign扁平设计样式" = "Štýl Flat Design";
+"Flip ×2" = "Preklopenie ×2";
+"Left to right once" = "Raz zľava doprava";
+"Liquid Glass液态玻璃" = "Liquid Glass";
+"LiquidGlass" = "Liquid Glass";
+"Margin" = "Odsadenie";
+"NEW" = "NOVÉ";
+"New" = "Nové";
+"Number" = "Číslo";
+"Number above maximum" = "Číslo nad maximom";
+"OK" = "OK";
+"Other text" = "Iný text";
+"PlusButton → 「%@」" = "Tlačidlo plus → „%@“";
+"Pop & Select（Pop 到栈底并切换 Tab）" = "Pop a výber (pop na koreň a prepnutie karty)";
+"Pop 当前导航栈、选中「%@」，再向该 Tab push 一个新的演示页" = "Pop aktuálneho zásobníka, výber „%@“ a potom push novej ukážkovej stránky na túto kartu";
+"Pop 当前导航栈到栈底，并选中「%@」（index %@），无动画" = "Pop aktuálneho zásobníka na koreň a výber „%@“ (index %@), bez animácie";
+"Push To 另一个 CYLFlatDesignTabBarController（另一个 PlusButton）" = "Push do iného CYLFlatDesignTabBarController (iné tlačidlo plus)";
+"Push To 系统 UITabBarController（另一个 PlusButton）" = "Push do systémového UITabBarController (iné tlačidlo plus)";
+"Push 同一个 context 的 TabBarController（同一个 PlusButton 类）" = "Push TabBarController s rovnakým context (rovnaká trieda tlačidla plus)";
+"Push（防重复 Push / Push 或 Pop）" = "Push (bez dvojitého push / push alebo pop)";
+"Red dot" = "Červená bodka";
+"Red dot radius" = "Polomer červenej bodky";
+"Right to left once" = "Raz sprava doľava";
+"Rolling once" = "Raz pretočiť";
+"Rotation (forever)" = "Rotácia (nekonečne)";
+"Scale (forever)" = "Zväčšenie (nekonečne)";
+"Scale once" = "Raz zväčšiť";
+"Scale ×3" = "Zväčšenie ×3";
+"Shake (forever)" = "Trasenie (nekonečne)";
+"Shake ×3 (cyl_shakeAnimationRepeatTimes)" = "Trasenie ×3 (cyl_shakeAnimationRepeatTimes)";
+"Shake, stops with Reduce Motion" = "Trasenie, zastaví sa pri Obmedzení pohybu";
+"Show / hide CYLFlatDesignTabBar" = "Zobraziť / skryť CYLFlatDesignTabBar";
+"Spring (forever)" = "Pružina (nekonečne)";
+"Spring once" = "Raz pružina";
+"Swap icons" = "Vymeniť ikony";
+"Switch Style 切换样式" = "Prepnúť štýl";
+"Top left" = "Vľavo hore";
+"cyl_pop / cyl_push 系列方法演示" = "Ukážka metód cyl_pop / cyl_push";
+"cyl_pop / cyl_push（第 %@ 层）" = "cyl_pop / cyl_push (úroveň %@)";
+"cyl_pushOrPopToViewController:（切换 Tab 后 Push）" = "cyl_pushOrPopToViewController: (push po prepnutí karty)";
+"cyl_pushOrPopToViewController:（栈中有同类型时 Pop）" = "cyl_pushOrPopToViewController: (pop, keď zásobník obsahuje rovnaký typ)";
+"cyl_pushViewController:（不同类型）" = "cyl_pushViewController: (iný typ)";
+"cyl_pushViewController:（与栈顶同类型）" = "cyl_pushViewController: (rovnaký typ ako horná stránka)";
+"hot" = "horúce";
+"new" = "nové";
+"push 一个不同类型的页面，正常 push" = "Push stránky iného typu funguje normálne";
+"pushViewController:animated:（普通 push）" = "pushViewController:animated: (bežný push)";
+"…AtIndex:99（无效 index）" = "…AtIndex:99 (neplatný index)";
+"不存在" = "Žiadne";
+"主页" = "Domov";
+"健康" = "Zdravie";
+"关闭" = "Zavrieť";
+"再 push 一层演示页，用来加深导航栈" = "Push ďalšej ukážkovej stránky na prehĺbenie zásobníka";
+"发布" = "Uverejniť";
+"取消" = "Zrušiť";
+"另一个类型的页面" = "Stránka iného typu";
+"同上，并在 completion 中向该 Tab push 一个新的演示页" = "Ako vyššie a v completion push novej ukážkovej stránky na túto kartu";
+"同上，选中「%@」（index 1），带 pop 动画" = "Ako vyššie, výber „%@“ (index 1) s animáciou pop";
+"同城" = "Neďaleko";
+"和系统 UITabBar 比较" = "Porovnať so systémovým UITabBar";
+"已忽略：栈顶已是同类型页面" = "Ignorované: horná stránka je už rovnakého typu";
+"我是第%ld行" = "Riadok %ld";
+"我的" = "Ja";
+"房间" = "Miestnosť";
+"拍摄" = "Natočiť";
+"改变 CYLFlatDesignTabBar 高度" = "Zmeniť výšku CYLFlatDesignTabBar";
+"新消息" = "Nové";
+"朋友圈" = "Momenty";
+"栈中已有演示页时，Pop 回最早的那个；否则 push 一个新的演示页" = "Ak zásobník obsahuje ukážkovú stránku, pop späť na prvú; inak push novej";
+"栈顶已经是演示页，push 另一个演示页会被忽略，防止重复 push" = "Horná stránka je už ukážková, takže ďalší push sa ignoruje, aby nedošlo k zdvojeniu";
+"消息" = "Správy";
+"点击屏幕可跳转到“我的”，执行testPush" = "Ťuknutím na obrazovku prejdete na „Ja“ (testPush)";
+"菜单" = "Ponuka";
+"设置 CYLFlatDesignTabBarItem 背景色" = "Nastaviť farbu pozadia CYLFlatDesignTabBarItem";
+"设置 backgroundImage" = "Nastaviť backgroundImage";
+"设置 barTintColor" = "Nastaviť barTintColor";
+"设置 items" = "Nastaviť items";
+"设置 shadowImage" = "Nastaviť shadowImage";
+"设置 tintColor" = "Nastaviť tintColor";
+"设置 清空" = "Vymazať nastavenia";
+"跳过" = "Preskočiť";
+"返回 nil：不 pop、不切换 Tab" = "Vracia nil: žiadny pop, žiadne prepnutie karty";
+"返回值：%@" = "Návratová hodnota: %@";
+"选中" = "Vybrané";
+"选中「%@」，并在 completion 中向该 Tab push 一个新的演示页" = "Vyberte „%@“ a v completion vykonajte push novej ukážkovej stránky na túto kartu";
+"选中第一个类型为 %@ 的 Tab（「%@」，index %@）" = "Vybrať prvú kartu typu %@ („%@“, index %@)";
+"通讯录" = "Kontakty";
+"首页" = "Domov";
+"首页(%@)" = "Domov (%@)";
+"鱼塘" = "Rybník";
+"（扁平）" = " (plochý)";
+"（液态）" = " (tekutý)";
+"强制切换到同城" = "Vynútiť prepnutie na Neďaleko";
+"强制切换到发布" = "Vynútiť prepnutie na Uverejniť";
+"语言" = "Jazyk";
+"点击切换语言" = "Ťuknutím zmeníte jazyk";
+"跟随系统" = "Podľa systému";
+"有新内容" = "Nový obsah";
+"%@ 条新消息" = "Nové správy: %@";
+"加号按钮" = "Tlačidlo plus";
+"模拟内存警告" = "Simulovať varovanie o pamäti";
+"卸载未选中的 Tab，切换时重新加载" = "Uvoľní nevybrané karty; po výbere sa znova načítajú";
+"内存警告" = "Varovanie o pamäti";
+"不在 CYLTabBarController 中，没有可卸载的 Tab。" = "Nie je v CYLTabBarController: žiadne karty na uvoľnenie.";
+"unloadsUnselectedViewsOnMemoryWarning = NO，未卸载任何 Tab。" = "unloadsUnselectedViewsOnMemoryWarning = NO: žiadna karta nebola uvoľnená.";
+"未加载" = "nenačítané";
+"已卸载" = "uvoľnené";
+"保留：当前选中" = "ponechané: vybrané";
+"保留：shouldUnload 返回 NO" = "ponechané: shouldUnload vrátilo NO";
+"保留" = "ponechané";
+"选中标识为「%@」的 Tab（「%@」，index %@）" = "Vybrať kartu s identifikátorom „%@“ („%@“, index %@)";
+"Pop 当前导航栈、选中标识为「%@」的 Tab，再向该 Tab push 一个新的演示页" = "Pop aktuálneho zásobníka, výber karty s identifikátorom „%@“ a potom push novej ukážkovej stránky na túto kartu";
+"同上，选中标识为「%@」的 Tab（「%@」），带 pop 动画" = "Ako vyššie, výber karty s identifikátorom „%@“ („%@“) s animáciou pop";
+"已购课程" = "Zakúpené kurzy";
+"理财" = "Financie";
+"行情" = "Trhy";
+"交易" = "Obchod";
+"资讯" = "Správy";
+"更换 Tab 标题" = "Zmeniť názov karty";
+"原地更换当前页 Tab 的标题，再点恢复" = "Zmení na mieste názov karty tejto stránky; ťuknutím znova obnovíte";
+"切换 Tab 图标" = "Prepnúť ikonu karty";
+"用自定义视图替换当前页 Tab 的图标，再点恢复" = "Zobrazí vlastné zobrazenie ako ikonu karty; ťuknutím znova obnovíte";
+"下载网络图标" = "Stiahnuť ikonu zo siete";
+"从网络下载当前页 Tab 的图标（带缓存），再点恢复" = "Stiahne ikonu karty zo siete (s vyrovnávacou pamäťou); ťuknutím znova obnovíte";
+"批量下载网络图标" = "Zmeniť všetky sieťové ikony";
+"下载并更新所有 Tab 的图标，再点恢复" = "Stiahne a aktualizuje ikony všetkých kariet; ďalším ťuknutím obnovíte";
+"批量使用本地图标" = "Zmeniť všetky miestne ikony";
+"用本地图片（图片名、文件路径、UIImage、文件 URL）更新所有 Tab 的图标，再点恢复" = "Aktualizuje ikony všetkých kariet miestnymi obrázkami (názov, cesta, UIImage, URL súboru); ďalším ťuknutím obnovíte";
+"GIF 动图图标" = "Ikona GIF";
+"当前页 Tab 显示 GIF 动图，再点恢复" = "Zobrazí animovaný GIF ako ikonu karty; ťuknutím znova obnovíte";
+"批量更换标题" = "Zmeniť všetky názvy";
+"一次更新所有 Tab 的标题，再点恢复" = "Aktualizuje názvy všetkých kariet naraz; ťuknutím znova obnovíte";
+"替换相邻 Tab 的页面" = "Nahradiť susedné karty";
+"把当前 Tab 两侧的 Tab 换成其他页面（issue #481），再点恢复" = "Zobrazí iné stránky v kartách po oboch stranách tejto karty (issue #481); ďalším ťuknutím obnovíte";
+"替换页 %@" = "Náhradná stránka %@";
+"标题偏移（titlePositionAdjustment）" = "Posun titulku (titlePositionAdjustment)";
+"点击切换所有 Tab 标题的垂直偏移，当前：%@" = "Klepnutím prepnete zvislý posun titulkov všetkých kariet, aktuálny: %@";
+"standardAppearance 主题（液态玻璃与扁平样式共用）" = "Motív standardAppearance (spoločný pre Liquid Glass a FlatDesign)";
+"点击切换 tabBar.standardAppearance，当前：%@" = "Klepnutím prepnete tabBar.standardAppearance, aktuálny: %@";
+"原始" = "Pôvodný";
+"深色" = "Tmavý";
+"居中胶囊" = "Kapsula v strede";
+"绿色描边" = "Zelená linka";
+"登录状态：已登录" = "Stav prihlásenia: prihlásený";
+"登录状态：未登录" = "Stav prihlásenia: neprihlásený";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。未登录时点击「%@」会先弹出登录页，登录后自动切换到该 Tab；已登录时直接切换。" = "Zapnutý prepínač znamená prihlásený, vypnutý neprihlásený (uložené lokálne). Bez prihlásenia sa po klepnutí na „%@“ najprv zobrazí prihlásenie a po prihlásení sa prepne na túto kartu; po prihlásení sa prepne hneď.";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。当前没有需要登录的 Tab。" = "Zapnutý prepínač znamená prihlásený, vypnutý neprihlásený (uložené lokálne). Žiadna karta nevyžaduje prihlásenie.";
+"需要登录" = "Vyžaduje sa prihlásenie";
+"「%@」需要登录后才能查看" = "Ak chcete zobraziť „%@“, prihláste sa";
+"登录" = "Prihlásiť";
+"、" = ", ";
+"UINavigationController+CYLFlatDesignTabBarPrivate：是否连续 pop 操作？这可能会出问题!" = "UINavigationController+CYLFlatDesignTabBarPrivate: niekoľko operácií pop po sebe? To môže spôsobiť problémy!";
+"[DEBUG INFO] 如果 CYLTabBarController 的子控制器个数是奇数，你必须在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] Ak je počet podriadených view controllerov CYLTabBarController nepárny, musíte vo svojej vlastnej triede plusButton implementovať `+indexOfPlusButtonInTabBar` a určiť tak pozíciu plusButton.";
+"[DEBUG INFO] 如果你想使用 PlusChildViewController 样式，你必须同时在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] Ak chcete použiť PlusChildViewController, musíte vo svojej vlastnej triede plusButton tiež implementovať `+indexOfPlusButtonInTabBar` a určiť tak pozíciu plusButton.";
+"[DEBUG] 设置 tabBarItemsAttributes 时，请确保元素个数与控制器的个数相同，并在 `-setViewControllers:` 之前设置。" = "[DEBUG] Pri nastavovaní tabBarItemsAttributes zabezpečte, aby mal rovnaký počet prvkov ako počet view controllerov, a nastavte ho pred `-setViewControllers:`.";
+"不允许更改由 tabBarController 管理的 tabBar 的代理" = "Delegáta panela kariet spravovaného tabBarController nie je možné zmeniť.";
+"我是第%@行" = "Riadok %@";
+"类：%@ 行：[%@] 方法：%@ 数据：%@" = "Trieda: %@ Riadok: [%@] Metóda: %@ Údaje: %@";
+"系统TabBarController不支持" = "Systémový TabBarController toto nepodporuje";
+"需要登录的 Tab 被点击，但没有设置 cyl_loginHandler 或代理方法 -tabBarController:presentLoginForViewController:completion:。" = "Bola ťuknutá karta vyžadujúca prihlásenie, ale nie je nastavený cyl_loginHandler ani -tabBarController:presentLoginForViewController:completion:.";
+"🔴类名与方法名：%@（在第%@行）, KVC failed：%@" = "🔴 Trieda a metóda: %@ (riadok %@), KVC zlyhalo: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@" = "🔴 Trieda a metóda: %@ (riadok %@), popis: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@: reason %@" = "🔴 Trieda a metóda: %@ (riadok %@), popis: %@: dôvod %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@，[DEBUG] 请确保你的 CYLTabBarController 子类在 viewDidLoad 中调用了 `super.viewDidLoad()`，且放在最后一行，否则 CYLTabBar 的 KVC 设置会失败。" = "🔴 Trieda a metóda: %@ (riadok %@), popis: %@. [DEBUG] Uistite sa, že vaša podtrieda CYLTabBarController volá `super.viewDidLoad()` na poslednom riadku `viewDidLoad`; inak nastavenie KVC pre CYLTabBar zlyhá.";
+"🔴类名与方法名：%@（在第%@行）, 描述：index%@ title%@" = "🔴 Trieda a metóda: %@ (riadok %@), popis: index %@ názov %@";
+"暂无数据" = "Žiadne údaje";
+"网络连接已断开" = "Sieťové pripojenie bolo prerušené";
+
+/* Issue #91: plus button touchable area demo row. */
+"PlusButton 点击范围（issue #91）" = "Dotyková oblasť PlusButton (issue #91)";
+"打开开关以半透明红色显示可点击区域，关闭恢复正常；拖动滑块按倍数扩大点击范围，当前：%@ 倍" = "Zapnutím prepínača zobrazíte dotykovú oblasť polopriehľadnou červenou, vypnutím obnovíte normálny vzhľad; posuvníkom oblasť znásobíte. Teraz: %@x";
+"当前 TabBar 没有 PlusButton" = "Tento panel kariet nemá PlusButton";
+
+/* Issue #202: plus button with a tappable X subview demo. */
+"子控件" = "Podzobrazenie";
+"Push 新 context 的 TabBarController（PlusButton 带可点击的 X 子按钮，issue #202）" = "Zobraziť TabBarController s novým kontextom (PlusButton s ťuknuteľným podzobrazením X, issue #202)";
+"点击 PlusButton 右上角的 X：X 随机改变颜色，PlusButton 不响应" = "Ťuknite na X vpravo hore pri PlusButton: X zmení farbu na náhodnú a PlusButton nereaguje";
+
+/* FIX: issue #433 — the selected title of the demo Home tab. */
+"刷新" = "Obnoviť";
+
+/* Issue #515: selectedIndex and the plus button demo row. */
+"selectedIndex 与 PlusButton（issue #515）" = "selectedIndex a PlusButton (issue #515)";
+"点击切换到下一个 Tab。不含 PlusButton 的下标：%1$@，selectedIndex：%2$@，当前：%3$@" = "Ťuknutím vyberiete ďalšiu kartu. Index bez PlusButton: %1$@, selectedIndex: %2$@, teraz: %3$@";
+
+/* Issue #535: tap animation, long press and swipe demo rows. */
+"放大再缩小" = "Zväčšiť a zmenšiť";
+"从小放大" = "Priblížiť";
+"弹性" = "Odraz";
+"弹性 + 烟花" = "Odraz + ohňostroj";
+"旋转" = "Otočiť";
+"翻转" = "Prevrátiť";
+"飘散" = "Rozplynúť";
+"无" = "Žiadna";
+"Tab 点击动画（issue #535）" = "Animácia ťuknutia na karty (issue #535)";
+"点击切换 Tab 与 PlusButton 的点击动画，当前：%@" = "Ťuknutím prepnete animáciu ťuknutia na karty a PlusButton. Teraz: %@";
+"长按了「%@」" = "Dlho podržané „%@“";
+"左右滑动切换 Tab（issue #535）" = "Prepínanie kariet potiahnutím (issue #535)";
+"长按 Tab（issue #535）" = "Dlhé podržanie kariet (issue #535)";
+"打开开关后在页面上左右滑动，切换到下一个或上一个 Tab。" = "Zapnite prepínač a potiahnutím doľava alebo doprava po stránke prejdete na ďalšiu alebo predchádzajúcu kartu.";
+"打开开关后长按任意 Tab 或 PlusButton，会弹出该按钮的标识。" = "Zapnite prepínač a dlhým podržaním ľubovoľnej karty alebo PlusButton zobrazíte jej identifikátor.";
+
+/* Issue #535: more demo rows (outside bounds, bundle images, navigation bar, slide transition). */
+"旋转（仅当前 Tab：viewController.cyl_tabButtonAnimation）" = "Otočiť (len táto karta: viewController.cyl_tabButtonAnimation)";
+"逐帧 + 烟花（所有 Tab：cyl_defaultTabButtonAnimation）" = "Snímky + ohňostroj (všetky karty: cyl_defaultTabButtonAnimation)";
+"超出父视图响应点击（issue #535）" = "Reagovať mimo nadradeného zobrazenia (issue #535)";
+"打开开关后，点击灰色方框外的按钮部分也能响应；点击会播放放大再缩小动画。已点击：%@ 次" = "Pri zapnutom prepínači reaguje aj časť tlačidla mimo sivého rámčeka; každé ťuknutie prehrá animáciu zväčšenia. Ťuknutia: %@";
+"已找到" = "Nájdené";
+"未找到（use_frameworks 时资源包位于 framework 中）" = "Nenájdené (pri use_frameworks je balík zdrojov vo frameworku)";
+"从 bundle 加载图片（issue #535）" = "Načítať obrázky z bundle (issue #535)";
+"左侧图片由 CYLImageInBundle 从资源包读取（不缓存）。主 bundle 中的 CYLBundleImage：%@" = "Obrázok vľavo sa načíta z balíka zdrojov pomocou CYLImageInBundle (bez vyrovnávacej pamäte). CYLBundleImage v hlavnom bundle: %@";
+"这是一个普通的 UIViewController，没有继承 CYLBaseViewController。导航栏已隐藏。" = "Toto je obyčajný UIViewController, ktorý nededí z CYLBaseViewController. Navigačný panel je skrytý.";
+"不继承基类隐藏导航栏（issue #535）" = "Skryť navigačný panel bez základnej triedy (issue #535)";
+"打开开关即设置 cyl_automaticNavigationSettingEnabled；点击该行 push 一个普通 UIViewController，它设置了 cyl_navigationBarHidden 与 cyl_hidesAncestorNavigationBars。" = "Prepínač nastavuje cyl_automaticNavigationSettingEnabled; ťuknutím na riadok otvoríte obyčajný UIViewController, ktorý nastavuje cyl_navigationBarHidden a cyl_hidesAncestorNavigationBars.";
+"页面 %@" = "Stránka %@";
+"滑动转场（CYLTabBarSlideTransitionAnimator）" = "Posuvný prechod (CYLTabBarSlideTransitionAnimator)";
+"点击打开一个系统 UITabBarController：点击 Tab 或在页面上左右拖动，页面跟随手指滑动切换。" = "Ťuknutím otvoríte systémový UITabBarController: ťuknite na kartu alebo potiahnite stránku doľava či doprava a stránka sa posúva s prstom.";
+
+/* Issue #13: minimize / hide the tab bar on scroll demo row. */
+"滚动时缩小 / 隐藏 TabBar（issue #13）" = "Zmenšiť / skryť TabBar pri posúvaní (issue #13)";
+"点击切换滚动行为。当前：%@。液态玻璃（iOS 26+）由系统缩小 TabBar；扁平样式与经典样式（iOS 25 及以前、iOS 26 UI 兼容模式）隐藏 TabBar。" = "Klepnutím zmeníte správanie pri posúvaní. Teraz: %@. Liquid Glass (iOS 26+): systém TabBar zmenší; FlatDesign a klasický štýl (iOS 25 a staršie, režim kompatibility UI v iOS 26): TabBar sa skryje.";
+"当前 TabBar 样式不支持：仅扁平样式（CYLFlatDesignTabBar）支持" = "Tento štýl panela to nepodporuje: iba FlatDesign (CYLFlatDesignTabBar)";
+"当前 TabBar 样式不支持" = "Tento štýl panela to nepodporuje";
+"该功能需要扁平样式的 TabBarItem（CYLFlatDesignTabBarItem）。液态玻璃与经典样式的 TabBarItem 由系统绘制，不支持修改布局与背景色。" = "Vyžaduje položky FlatDesign (CYLFlatDesignTabBarItem). Pri Liquid Glass a klasickom štýle ich kreslí systém, takže rozloženie ani farbu pozadia nemožno zmeniť.";
+"通用" = "Všeobecné";
+"TabBar 外观" = "Vzhľad panela kariet";
+"原地更新 Tab" = "Aktualizácia kariet na mieste";
+"Tab 页面、选中与登录" = "Stránky kariet, výber a prihlásenie";
+"跳转与对比" = "Navigácia a porovnania";
+"角标" = "Odznaky";
+"液态玻璃不支持：TabBar 高度由系统决定（扁平样式与经典样式支持）" = "Liquid Glass nepodporuje: výšku panela určuje systém (FlatDesign a klasický štýl áno)";
+"从配置文件创建 TabBarController" = "Vytvoriť TabBarController z konfiguračného súboru";
+"一个文件生成整个 TabBar：可选 JSON、YAML、TOML、plist、XML、INI 等格式，或从网络 URL 加载。" = "Jeden súbor vytvorí celý panel kariet: zvoľte JSON, YAML, TOML, plist, XML, INI a ďalšie, alebo ho načítajte z URL.";
+"选择配置文件" = "Vyberte konfiguračný súbor";
+"从网络 URL 加载" = "Načítať z URL";
+"无法创建 TabBarController" = "TabBarController nie je možné vytvoriť";
+"本页由配置文件 %@ 创建：" = "Táto stránka bola vytvorená z konfigurácie %@:";
+"配置文件：模拟意外情况" = "Konfigurácia: simulované chyby";
+"已安全创建 TabBarController：%@ 个 Tab" = "TabBarController bezpečne vytvorený: kariet: %@";
+"查看" = "Zobraziť";
+
+/* Issue #13: scroll hiding simulation section. */
+"滚动隐藏：模拟意外情况（issue #13）" = "Skrytie pri posúvaní: simulácia prerušení (issue #13)";
+"点击后 1.5 秒触发。请先向下滚动隐藏 TabBar。预期：TabBar 立即恢复显示，惯性滚动不会再次隐藏。" = "Spustí sa 1,5 s po klepnutí. Najprv posuňte nadol, aby sa TabBar skryl. Očakávané: TabBar sa hneď vráti a zotrvačnosť ho znova neskryje.";
+"点击后 1.5 秒触发。预期：TabBar 的状态不因此改变（不会被隐藏，App 隐藏的也不会被显示）。" = "Spustí sa 1,5 s po klepnutí. Očakávané: TabBar sa tým nezmení (neskryje sa a TabBar skrytý aplikáciou sa nezobrazí).";
+"选择一种意外情况，1.5 秒后触发。请先向下滚动隐藏 TabBar。" = "Vyberte prerušenie; spustí sa po 1,5 s. Najprv posuňte nadol, aby sa TabBar skryl.";
+"手动操作：点击开启滚动隐藏，向下滚动隐藏 TabBar 后按标题操作。预期：TabBar 立即恢复显示。" = "Ručne: klepnutím zapnite skrývanie pri posúvaní, posuňte nadol, aby sa TabBar skryl, a urobte, čo hovorí názov. Očakávané: TabBar sa hneď vráti.";
+"自动依次运行所有可自动化的模拟并报告通过 / 失败（约 2 分钟），结果同时打印到控制台。也可以用启动参数 -CYLScrollHideSelfTest YES 运行。" = "Postupne spustí všetky automatické simulácie a nahlási úspech / zlyhanie (asi 2 minúty), aj v konzole. Dá sa spustiť aj argumentom -CYLScrollHideSelfTest YES.";
+/* Issue #216: theme switching (skins) demo. */
+"换肤" = "Vzhľad";
+"换肤（主题，issue #216）" = "Vzhľad (motív, issue #216)";
+"点击选择主题：TabBar 的背景、图标与文字颜色原地切换，所有 TabBar 样式均适用。当前：%@" = "Klepnutím vyberte motív: pozadie, ikony a farby textu TabBar sa zmenia na mieste, vo všetkých štýloch TabBar. Teraz: %@";
+"选择主题" = "Vyberte motív";
+"默认" = "Predvolený";
+"西柚" = "Grapefruit";
+"青草" = "Tráva";
+"玫瑰粉" = "Ružová ruža";
+"春节" = "Sviatky jari";
+"跟随系统深色模式" = "Riadiť sa tmavým režimom systému";
+"默认点击声" = "Predvolené cvaknutie";
+"中等触感反馈" = "Stredná haptická odozva";
+"无需继承基类与工具方法" = "Bez základnej triedy a pomôcky";
+"切换到上一个 / 下一个 Tab（issue #535）" = "Predchádzajúca / ďalšia karta (issue #535)";
+"弱引用：存活时取到 %@，释放后为 nil %@。从 %@ 找到选中的 Tab 按钮：%@" = "Slabý odkaz: získaný za života %@, nil po uvoľnení %@. Z %@ na tlačidlo vybranej karty: %@";
+"点击声 + 触感反馈" = "Cvaknutie + haptika";
+"弹性 + 星星烟花（CYLTabButtonBounceAnimation.fireworksImage）" = "Odraz + hviezdny ohňostroj (CYLTabButtonBounceAnimation.fireworksImage)";
+"点击右侧箭头调用 cyl_switchToAdjacentTabWithStep:-1 / 1，与滑动相同会跳过 PlusButton 并检查登录。上次返回：%@" = "Klepnutím na šípky vpravo zavoláte cyl_switchToAdjacentTabWithStep:-1 / 1. Rovnako ako potiahnutie preskočí PlusButton a skontroluje prihlásenie. Posledný výsledok: %@";
+"点击切换，然后点击任意 Tab 或 PlusButton 试听。触感反馈只在真机上振动。当前：%@" = "Klepnutím prepnite a potom klepnite na ľubovoľnú kartu alebo PlusButton, aby ste to počuli. Haptika vibruje len na skutočnom zariadení. Teraz: %@";
+"点击运行：cyl_setWeakAssociatedObject:forKey: 在对象释放后返回 nil；cyl_nearestControlBelowView: 从选中 Tab 的图标找到它的按钮。" = "Klepnutím spustite: cyl_setWeakAssociatedObject:forKey: po uvoľnení objektu vracia nil; cyl_nearestControlBelowView: nájde tlačidlo vybranej karty podľa jej ikony.";
+"点击切换。cyl_tabBarItemLongPressDuration：%@ 秒，cyl_tabButtonLongPressMinimumDuration：%@ 秒，cyl_tabBarItemDoubleTapInterval：%@ 秒" = "Klepnutím prepnite. cyl_tabBarItemLongPressDuration: %@ s, cyl_tabButtonLongPressMinimumDuration: %@ s, cyl_tabBarItemDoubleTapInterval: %@ s";
+"自定义音频文件（cyl_tabButtonTapSoundURL）" = "Vlastný zvukový súbor (cyl_tabButtonTapSoundURL)";
+"向上卷页，取消选中无动画（CYLTabButtonFlipAnimation.direction = 5）" = "Zrolovať nahor, bez animácie zrušenia výberu (CYLTabButtonFlipAnimation.direction = 5)";
+"慢速放大再缩小（CYLTabButtonScaleAnimation.duration = 1.2）" = "Pomalé zväčšenie a zmenšenie (CYLTabButtonScaleAnimation.duration = 1.2)";
+"慢速从小放大（CYLTabButtonZoomInAnimation.duration = 1.2）" = "Pomalé priblíženie (CYLTabButtonZoomInAnimation.duration = 1.2)";
+"CYLUtils 弱引用关联对象与查找按钮（issue #535）" = "CYLUtils: slabé priradené objekty a hľadanie tlačidla (issue #535)";
+"长按时长与双击间隔（issue #535 / #152）" = "Dĺžka dlhého stlačenia a interval dvojitého klepnutia (issue #535 / #152)";
+"Tab 交互" = "Interakcie kariet";
+"Tab 点击声音与触感反馈（issue #535）" = "Zvuk a haptika klepnutia na kartu (issue #535)";
+"轻触感反馈" = "Ľahká haptická odozva";
+"重触感反馈" = "Silná haptická odozva";
+"长按（#152）" = "Dlhé stlačenie (#152)";
+"播放 / 停止" = "Prehrať / Zastaviť";
+
+/* Issue #216: the holiday skins and the theme list section. */
+"圣诞节" = "Vianoce";
+"万圣节" = "Halloween";
+"情人节" = "Valentín";
+"中秋节" = "Sviatok stredu jesene";
+"复活节" = "Veľká noc";
+"新年" = "Nový rok";
+"夏日" = "Leto";
+"生日" = "Narodeniny";
+"太空" = "Vesmír";
+"海洋" = "Oceán";
+"换肤：节日与配色主题（%@ 种）" = "Vzhľady: sviatky a farby (%@)";
+"节日图标与配色" = "Sviatočné ikony a farby";
+"仅配色" = "Iba farby";
+/* Issue #535 demo: the button that sticks out of its superview. */
+"点我" = "Ťukni";
+"两个 TabBar 使用同一份配置，各自的注册表把相同的页面 ID 对应到不同页面。" = "Dva panely kariet zdieľajú jednu konfiguráciu; register každého z nich priraďuje rovnaké ID stránok rôznym stránkam.";
+"两个 TabBar，同一个页面 ID" = "Dva panely kariet, jedno ID stránky";
+
+/* A plus button whose image is set later (demo row). */
+"加载图片" = "Načítať obrázok";
+"替换为更大的图片" = "Nahradiť väčším obrázkom";
+"移除图片" = "Odstrániť obrázok";
+"加载背景图片" = "Načítať obrázok pozadia";
+"2 秒后：%@" = "O 2 sekundy: %@";
+"PlusButton 图片之后才加载" = "Obrázok PlusButton načítaný neskôr";
+"点击选择场景，push 一个 TabBarController：PlusButton 创建时没有图片，2 秒后加载、替换、移除图片或加载背景图片；最终布局应与启动时就有图片一致。" = "Ťuknutím vyberte prípad a otvorte ovládač panela kariet: PlusButton spočiatku nemá obrázok; po 2 sekundách sa obrázok načíta, nahradí alebo odstráni, alebo sa načíta obrázok pozadia. Výsledok by mal zodpovedať obrázku nastavenému pri spustení.";
+"对照：启动时即有图片" = "Porovnanie: obrázok pri spustení";
+"对照：启动时即有更大的图片" = "Porovnanie: väčší obrázok pri spustení";
+"对照：启动时即有背景图片" = "Porovnanie: obrázok pozadia pri spustení";
+
+/* Tab bar gallery demo (#758). */
+"点击返回或关闭" = "Ťuknutím sa vrátite alebo zatvoríte";
+"详情" = "Podrobnosti";
+"拍照" = "Odfotiť";
+"从相册选择" = "Vybrať z albumu";
+"设置" = "Nastavenia";
+"关于我们" = "O nás";
+"示例" = "Príklad";
+"撰写" = "Napísať";
+"好" = "OK";
+"编辑更多" = "Upraviť Ďalšie";
+"新版本" = "Nová verzia";
+"打开 TabBar 场景展示" = "Otvoriť galériu panelov kariet";
+"每个场景都是用公开 API 构建的 TabBar：样式、动画、提醒、Lottie 以及较新的 Tab API" = "Každá scéna je panel kariet vytvorený verejným API: štýly, animácie, upozornenia, Lottie a novšie API kariet";
+"TabBar 场景展示" = "Galéria panelov kariet";
+
+/* Issue #13 demo: the context menu action that copies a row's title. */
+"复制" = "Kopírovať";
+/* Issue #13 demo: the row that expands the collapsed list of scroll hiding simulations; %@ is their count. */
+"展开全部 %@ 个模拟" = "Zobraziť všetkých %@ simulácií";
+/* Issue #13 demo: the row that collapses the list of scroll hiding simulations. */
+"收起模拟列表" = "Zbaliť zoznam simulácií";
+/* Configuration demo: the tabs that got no page (docs/Tab-Page-Registry.md). */
+"跳过 %1$@ 个 Tab：%2$@" = "Preskočených %1$@ kariet: %2$@";
+
+/* Issue #216: the network skin (icons downloaded from the network, titles, colors). */
+"网络图标" = "Ikony zo siete";
+"网络图标、标题与配色" = "Ikony zo siete, názvy a farby";
+/* The settings group of the configuration file rows (docs/Configuration-File.md). */
+"配置文件" = "Konfiguračný súbor";

@@ -1,0 +1,370 @@
+/*
+  CYLTabBarController.strings
+  CYLTabBarController
+
+  [EN] One shared table for the library and the demos; the key is the original text. See CYLLocalization.h.
+  [CN] 本库与 Demo 共用的字符串表；key 即原文。详见 CYLLocalization.h。
+*/
+
+"%@ CYLTabBarController on iOS %@" = "%@ CYLTabBarController ב-iOS %@";
+"Badge" = "תג";
+"Blink ×3" = "הבהוב ×3";
+"Border" = "מסגרת";
+"Border following Dark Mode" = "מסגרת לפי מצב כהה";
+"Bottom left" = "שמאל למטה";
+"Bottom right" = "ימין למטה";
+"Bounce (forever)" = "קפיצה (ללא הפסקה)";
+"Bounce ×3 (cyl_bounceAnimationRepeatTimes)" = "קפיצה ×3 (cyl_bounceAnimationRepeatTimes)";
+"Breathe (forever)" = "נשימה (ללא הפסקה)";
+"Change CYLFlatDesignTabBarItem 不居中显示（系统效果）" = "CYLFlatDesignTabBarItem: לא ממורכז (סגנון מערכת)";
+"Change CYLFlatDesignTabBarItem 居中显示" = "CYLFlatDesignTabBarItem: ממורכז";
+"Corner radius" = "רדיוס פינה";
+"Custom colors" = "צבעים מותאמים";
+"Custom font" = "גופן מותאם";
+"Custom maximum (9)" = "מקסימום מותאם (9)";
+"Fade in once" = "הופעה הדרגתית פעם אחת";
+"FlatDesign" = "שטוח";
+"FlatDesign扁平设计样式" = "סגנון שטוח";
+"Flip ×2" = "היפוך ×2";
+"Left to right once" = "משמאל לימין פעם אחת";
+"Liquid Glass液态玻璃" = "זכוכית נוזלית";
+"LiquidGlass" = "זכוכית נוזלית";
+"Margin" = "שוליים";
+"NEW" = "חדש";
+"New" = "חדש";
+"Number" = "מספר";
+"Number above maximum" = "מספר מעל המקסימום";
+"OK" = "אישור";
+"Other text" = "טקסט אחר";
+"PlusButton → 「%@」" = "כפתור פלוס ← „%@”";
+"Pop & Select（Pop 到栈底并切换 Tab）" = "Pop ובחירה (pop לשורש והחלפת לשונית)";
+"Pop 当前导航栈、选中「%@」，再向该 Tab push 一个新的演示页" = "Pop של המחסנית הנוכחית, בחירת „%@” ואז push של עמוד הדגמה חדש ללשונית זו";
+"Pop 当前导航栈到栈底，并选中「%@」（index %@），无动画" = "Pop של המחסנית הנוכחית לשורש ובחירת „%@” (אינדקס %@), ללא אנימציה";
+"Push To 另一个 CYLFlatDesignTabBarController（另一个 PlusButton）" = "Push ל-CYLFlatDesignTabBarController אחר (כפתור פלוס אחר)";
+"Push To 系统 UITabBarController（另一个 PlusButton）" = "Push ל-UITabBarController של המערכת (כפתור פלוס אחר)";
+"Push 同一个 context 的 TabBarController（同一个 PlusButton 类）" = "Push של TabBarController עם אותו context (אותה מחלקת כפתור פלוס)";
+"Push（防重复 Push / Push 或 Pop）" = "Push (ללא push כפול / push או pop)";
+"Red dot" = "נקודה אדומה";
+"Red dot radius" = "רדיוס הנקודה האדומה";
+"Right to left once" = "מימין לשמאל פעם אחת";
+"Rolling once" = "גלילה פעם אחת";
+"Rotation (forever)" = "סיבוב (ללא הפסקה)";
+"Scale (forever)" = "שינוי גודל (ללא הפסקה)";
+"Scale once" = "שינוי גודל פעם אחת";
+"Scale ×3" = "שינוי גודל ×3";
+"Shake (forever)" = "ניעור (ללא הפסקה)";
+"Shake ×3 (cyl_shakeAnimationRepeatTimes)" = "ניעור ×3 (cyl_shakeAnimationRepeatTimes)";
+"Shake, stops with Reduce Motion" = "ניעור, נעצר עם „הפחתת תנועה”";
+"Show / hide CYLFlatDesignTabBar" = "הצגה / הסתרה של CYLFlatDesignTabBar";
+"Spring (forever)" = "קפיץ (ללא הפסקה)";
+"Spring once" = "קפיץ פעם אחת";
+"Swap icons" = "החלפת סמלים";
+"Switch Style 切换样式" = "החלפת סגנון";
+"Top left" = "שמאל למעלה";
+"cyl_pop / cyl_push 系列方法演示" = "הדגמת שיטות cyl_pop / cyl_push";
+"cyl_pop / cyl_push（第 %@ 层）" = "cyl_pop / cyl_push (רמה %@)";
+"cyl_pushOrPopToViewController:（切换 Tab 后 Push）" = "cyl_pushOrPopToViewController: (push אחרי החלפת לשונית)";
+"cyl_pushOrPopToViewController:（栈中有同类型时 Pop）" = "cyl_pushOrPopToViewController: (pop כשבמחסנית יש אותו סוג)";
+"cyl_pushViewController:（不同类型）" = "cyl_pushViewController: (סוג שונה)";
+"cyl_pushViewController:（与栈顶同类型）" = "cyl_pushViewController: (אותו סוג כמו העמוד העליון)";
+"hot" = "חם";
+"new" = "חדש";
+"push 一个不同类型的页面，正常 push" = "Push של עמוד מסוג אחר עובד כרגיל";
+"pushViewController:animated:（普通 push）" = "pushViewController:animated: (push רגיל)";
+"…AtIndex:99（无效 index）" = "…AtIndex:99 (אינדקס לא חוקי)";
+"不存在" = "אין";
+"主页" = "בית";
+"健康" = "בריאות";
+"关闭" = "סגירה";
+"再 push 一层演示页，用来加深导航栈" = "Push של עמוד הדגמה נוסף להעמקת המחסנית";
+"发布" = "פרסום";
+"取消" = "ביטול";
+"另一个类型的页面" = "עמוד מסוג אחר";
+"同上，并在 completion 中向该 Tab push 一个新的演示页" = "כמו למעלה, ואז ב-completion push של עמוד הדגמה חדש ללשונית זו";
+"同上，选中「%@」（index 1），带 pop 动画" = "כמו למעלה, בחירת „%@” (אינדקס 1), עם אנימציית pop";
+"同城" = "בקרבת מקום";
+"和系统 UITabBar 比较" = "השוואה ל-UITabBar של המערכת";
+"已忽略：栈顶已是同类型页面" = "התעלמות: העמוד העליון כבר מאותו סוג";
+"我是第%ld行" = "שורה %ld";
+"我的" = "אני";
+"房间" = "חדר";
+"拍摄" = "צילום";
+"改变 CYLFlatDesignTabBar 高度" = "שינוי הגובה של CYLFlatDesignTabBar";
+"新消息" = "חדש";
+"朋友圈" = "רגעים";
+"栈中已有演示页时，Pop 回最早的那个；否则 push 一个新的演示页" = "אם במחסנית יש עמוד הדגמה, pop חזרה לראשון; אחרת push של חדש";
+"栈顶已经是演示页，push 另一个演示页会被忽略，防止重复 push" = "העמוד העליון כבר עמוד הדגמה, ולכן push נוסף נדחה כדי למנוע כפילות";
+"消息" = "הודעות";
+"点击屏幕可跳转到“我的”，执行testPush" = "הקישו על המסך כדי לעבור אל „אני” (testPush)";
+"菜单" = "תפריט";
+"设置 CYLFlatDesignTabBarItem 背景色" = "הגדרת צבע רקע ל-CYLFlatDesignTabBarItem";
+"设置 backgroundImage" = "הגדרת backgroundImage";
+"设置 barTintColor" = "הגדרת barTintColor";
+"设置 items" = "הגדרת items";
+"设置 shadowImage" = "הגדרת shadowImage";
+"设置 tintColor" = "הגדרת tintColor";
+"设置 清空" = "ניקוי ההגדרות";
+"跳过" = "דילוג";
+"返回 nil：不 pop、不切换 Tab" = "מחזיר nil: ללא pop וללא החלפת לשונית";
+"返回值：%@" = "ערך מוחזר: %@";
+"选中" = "נבחר";
+"选中「%@」，并在 completion 中向该 Tab push 一个新的演示页" = "בחירת „%@” ואז ב-completion push של עמוד הדגמה חדש ללשונית זו";
+"选中第一个类型为 %@ 的 Tab（「%@」，index %@）" = "בחירת הלשונית הראשונה מסוג %@ („%@”, אינדקס %@)";
+"通讯录" = "אנשי קשר";
+"首页" = "בית";
+"首页(%@)" = "בית (%@)";
+"鱼塘" = "בריכה";
+"（扁平）" = " (שטוח)";
+"（液态）" = " (נוזלי)";
+"强制切换到同城" = "מעבר כפוי אל „בקרבת מקום”";
+"强制切换到发布" = "מעבר כפוי אל „פרסום”";
+"语言" = "שפה";
+"点击切换语言" = "הקישו כדי לשנות שפה";
+"跟随系统" = "לפי המערכת";
+"有新内容" = "תוכן חדש";
+"%@ 条新消息" = "%@ הודעות חדשות";
+"加号按钮" = "כפתור פלוס";
+"模拟内存警告" = "הדמיית אזהרת זיכרון";
+"卸载未选中的 Tab，切换时重新加载" = "פורק לשוניות שלא נבחרו; הן נטענות מחדש כשבוחרים בהן";
+"内存警告" = "אזהרת זיכרון";
+"不在 CYLTabBarController 中，没有可卸载的 Tab。" = "לא בתוך CYLTabBarController: אין לשוניות לפריקה.";
+"unloadsUnselectedViewsOnMemoryWarning = NO，未卸载任何 Tab。" = "unloadsUnselectedViewsOnMemoryWarning = NO: אף לשונית לא נפרקה.";
+"未加载" = "לא נטען";
+"已卸载" = "נפרק";
+"保留：当前选中" = "נשמר: נבחר";
+"保留：shouldUnload 返回 NO" = "נשמר: shouldUnload החזיר NO";
+"保留" = "נשמר";
+"选中标识为「%@」的 Tab（「%@」，index %@）" = "בחירת הלשונית עם המזהה “%@” (“%@”, אינדקס %@)";
+"Pop 当前导航栈、选中标识为「%@」的 Tab，再向该 Tab push 一个新的演示页" = "Pop של המחסנית הנוכחית, בחירת הלשונית עם המזהה “%@” ואז push של דף הדגמה חדש ללשונית זו";
+"同上，选中标识为「%@」的 Tab（「%@」），带 pop 动画" = "כמו למעלה, בחירת הלשונית עם המזהה “%@” (“%@”), עם אנימציית pop";
+"已购课程" = "קורסים שנרכשו";
+"理财" = "הון";
+"行情" = "שווקים";
+"交易" = "מסחר";
+"资讯" = "חדשות";
+"更换 Tab 标题" = "שינוי כותרת הכרטיסייה";
+"原地更换当前页 Tab 的标题，再点恢复" = "משנה במקום את כותרת הכרטיסייה של הדף; הקישו שוב לשחזור";
+"切换 Tab 图标" = "החלפת סמל הכרטיסייה";
+"用自定义视图替换当前页 Tab 的图标，再点恢复" = "מציג תצוגה משלכם כסמל הכרטיסייה; הקישו שוב לשחזור";
+"下载网络图标" = "הורדת סמל מהרשת";
+"从网络下载当前页 Tab 的图标（带缓存），再点恢复" = "מוריד את סמל הכרטיסייה מהרשת (עם מטמון); הקישו שוב לשחזור";
+"批量下载网络图标" = "שינוי כל סמלי הרשת";
+"下载并更新所有 Tab 的图标，再点恢复" = "מוריד ומעדכן את הסמלים של כל הלשוניות; הקש שוב לשחזור";
+"批量使用本地图标" = "שינוי כל הסמלים המקומיים";
+"用本地图片（图片名、文件路径、UIImage、文件 URL）更新所有 Tab 的图标，再点恢复" = "מעדכן את הסמלים של כל הלשוניות בתמונות מקומיות (שם, נתיב, UIImage, כתובת קובץ); הקש שוב לשחזור";
+"GIF 动图图标" = "סמל GIF";
+"当前页 Tab 显示 GIF 动图，再点恢复" = "מציג GIF מונפש כסמל הכרטיסייה; הקישו שוב לשחזור";
+"批量更换标题" = "שינוי כל הכותרות";
+"一次更新所有 Tab 的标题，再点恢复" = "מעדכן את כותרות כל הכרטיסיות בבת אחת; הקישו שוב לשחזור";
+"替换相邻 Tab 的页面" = "החלפת הלשוניות הסמוכות";
+"把当前 Tab 两侧的 Tab 换成其他页面（issue #481），再点恢复" = "מציג דפים אחרים בלשוניות משני צדי לשונית זו (issue #481); הקש שוב לשחזור";
+"替换页 %@" = "דף חלופי %@";
+"标题偏移（titlePositionAdjustment）" = "היסט כותרת (titlePositionAdjustment)";
+"点击切换所有 Tab 标题的垂直偏移，当前：%@" = "הקש כדי להחליף את ההיסט האנכי של כותרות כל הלשוניות, נוכחי: %@";
+"standardAppearance 主题（液态玻璃与扁平样式共用）" = "ערכת standardAppearance (משותפת ל-Liquid Glass ול-FlatDesign)";
+"点击切换 tabBar.standardAppearance，当前：%@" = "הקש כדי להחליף את tabBar.standardAppearance, נוכחי: %@";
+"原始" = "מקורי";
+"深色" = "כהה";
+"居中胶囊" = "קפסולה ממורכזת";
+"绿色描边" = "קו ירוק";
+"登录状态：已登录" = "מצב התחברות: מחובר";
+"登录状态：未登录" = "מצב התחברות: מנותק";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。未登录时点击「%@」会先弹出登录页，登录后自动切换到该 Tab；已登录时直接切换。" = "מתג פעיל פירושו מחובר, כבוי פירושו מנותק (נשמר מקומית). במצב מנותק, הקשה על “%@” מציגה קודם את מסך ההתחברות ולאחר ההתחברות עוברת ללשונית; במצב מחובר המעבר מיידי.";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。当前没有需要登录的 Tab。" = "מתג פעיל פירושו מחובר, כבוי פירושו מנותק (נשמר מקומית). אין לשונית שדורשת התחברות.";
+"需要登录" = "נדרשת התחברות";
+"「%@」需要登录后才能查看" = "התחבר כדי לצפות ב-“%@”";
+"登录" = "התחברות";
+"、" = ", ";
+"UINavigationController+CYLFlatDesignTabBarPrivate：是否连续 pop 操作？这可能会出问题!" = "UINavigationController+CYLFlatDesignTabBarPrivate: פעולות pop רצופות? הדבר עלול לגרום לבעיות!";
+"[DEBUG INFO] 如果 CYLTabBarController 的子控制器个数是奇数，你必须在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] אם מספר בקרי התצוגה הצאצאים של CYLTabBarController הוא אי-זוגי, עליך לממש את `+indexOfPlusButtonInTabBar` במחלקת plusButton המותאמת שלך כדי לקבוע את מיקום ה-plusButton.";
+"[DEBUG INFO] 如果你想使用 PlusChildViewController 样式，你必须同时在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] כדי להשתמש ב-PlusChildViewController, עליך גם לממש את `+indexOfPlusButtonInTabBar` במחלקת plusButton המותאמת שלך כדי לקבוע את מיקום ה-plusButton.";
+"[DEBUG] 设置 tabBarItemsAttributes 时，请确保元素个数与控制器的个数相同，并在 `-setViewControllers:` 之前设置。" = "[DEBUG] בעת הגדרת tabBarItemsAttributes, ודא שמספר האלמנטים בו שווה למספר בקרי התצוגה, והגדר אותו לפני `-setViewControllers:`.";
+"不允许更改由 tabBarController 管理的 tabBar 的代理" = "לא ניתן לשנות את ה-delegate של סרגל לשוניות שמנוהל על ידי tabBarController.";
+"我是第%@行" = "שורה %@";
+"类：%@ 行：[%@] 方法：%@ 数据：%@" = "מחלקה: %@ שורה: [%@] מתודה: %@ נתונים: %@";
+"系统TabBarController不支持" = "לא נתמך על ידי TabBarController של המערכת";
+"需要登录的 Tab 被点击，但没有设置 cyl_loginHandler 或代理方法 -tabBarController:presentLoginForViewController:completion:。" = "הוקשה לשונית שדורשת התחברות, אך לא הוגדרו cyl_loginHandler או -tabBarController:presentLoginForViewController:completion:.";
+"🔴类名与方法名：%@（在第%@行）, KVC failed：%@" = "🔴 מחלקה ומתודה: %@ (שורה %@), KVC נכשל: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@" = "🔴 מחלקה ומתודה: %@ (שורה %@), תיאור: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@: reason %@" = "🔴 מחלקה ומתודה: %@ (שורה %@), תיאור: %@: סיבה %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@，[DEBUG] 请确保你的 CYLTabBarController 子类在 viewDidLoad 中调用了 `super.viewDidLoad()`，且放在最后一行，否则 CYLTabBar 的 KVC 设置会失败。" = "🔴 מחלקה ומתודה: %@ (שורה %@), תיאור: %@. [DEBUG] ודא שתת-המחלקה של CYLTabBarController קוראת ל-`super.viewDidLoad()` בשורה האחרונה של `viewDidLoad`; אחרת הגדרת ה-KVC של CYLTabBar תיכשל.";
+"🔴类名与方法名：%@（在第%@行）, 描述：index%@ title%@" = "🔴 מחלקה ומתודה: %@ (שורה %@), תיאור: אינדקס %@ כותרת %@";
+"暂无数据" = "אין נתונים";
+"网络连接已断开" = "החיבור לרשת נותק";
+
+/* Issue #91: plus button touchable area demo row. */
+"PlusButton 点击范围（issue #91）" = "אזור המגע של PlusButton (issue #91)";
+"打开开关以半透明红色显示可点击区域，关闭恢复正常；拖动滑块按倍数扩大点击范围，当前：%@ 倍" = "הפעל את המתג כדי להציג את אזור המגע באדום שקוף למחצה, כבה כדי לחזור למראה הרגיל; גרור את המחוון כדי להכפיל את האזור. כעת: %@x";
+"当前 TabBar 没有 PlusButton" = "בסרגל הכרטיסיות הזה אין PlusButton";
+
+/* Issue #202: plus button with a tappable X subview demo. */
+"子控件" = "תת-תצוגה";
+"Push 新 context 的 TabBarController（PlusButton 带可点击的 X 子按钮，issue #202）" = "הצגת TabBarController עם הקשר חדש (PlusButton עם תת-תצוגת X שניתן להקיש עליה, issue #202)";
+"点击 PlusButton 右上角的 X：X 随机改变颜色，PlusButton 不响应" = "הקישו על ה-X בפינה הימנית העליונה של PlusButton: ה-X משנה לצבע אקראי ו-PlusButton לא מגיב";
+
+/* FIX: issue #433 — the selected title of the demo Home tab. */
+"刷新" = "רענון";
+
+/* Issue #515: selectedIndex and the plus button demo row. */
+"selectedIndex 与 PlusButton（issue #515）" = "selectedIndex ו-PlusButton (issue #515)";
+"点击切换到下一个 Tab。不含 PlusButton 的下标：%1$@，selectedIndex：%2$@，当前：%3$@" = "הקישו כדי לבחור את הלשונית הבאה. אינדקס ללא PlusButton: %1$@, selectedIndex: %2$@, כעת: %3$@";
+
+/* Issue #535: tap animation, long press and swipe demo rows. */
+"放大再缩小" = "הגדלה והקטנה";
+"从小放大" = "התקרבות";
+"弹性" = "קפיצה";
+"弹性 + 烟花" = "קפיצה + זיקוקים";
+"旋转" = "סיבוב";
+"翻转" = "היפוך";
+"飘散" = "התפוגגות";
+"无" = "ללא";
+"Tab 点击动画（issue #535）" = "הנפשת הקשה על לשוניות (issue #535)";
+"点击切换 Tab 与 PlusButton 的点击动画，当前：%@" = "הקישו כדי להחליף את הנפשת ההקשה של הלשוניות ושל PlusButton. כעת: %@";
+"长按了「%@」" = "בוצעה לחיצה ארוכה על \"%@\"";
+"左右滑动切换 Tab（issue #535）" = "החלקה להחלפת לשונית (issue #535)";
+"长按 Tab（issue #535）" = "לחיצה ארוכה על לשוניות (issue #535)";
+"打开开关后在页面上左右滑动，切换到下一个或上一个 Tab。" = "הפעילו את המתג והחליקו שמאלה או ימינה בדף כדי לעבור ללשונית הבאה או הקודמת.";
+"打开开关后长按任意 Tab 或 PlusButton，会弹出该按钮的标识。" = "הפעילו את המתג ולחצו לחיצה ארוכה על לשונית כלשהי או על PlusButton כדי לראות את המזהה שלו.";
+
+/* Issue #535: more demo rows (outside bounds, bundle images, navigation bar, slide transition). */
+"旋转（仅当前 Tab：viewController.cyl_tabButtonAnimation）" = "סיבוב (רק לשונית זו: viewController.cyl_tabButtonAnimation)";
+"逐帧 + 烟花（所有 Tab：cyl_defaultTabButtonAnimation）" = "פריימים + זיקוקים (כל הלשוניות: cyl_defaultTabButtonAnimation)";
+"超出父视图响应点击（issue #535）" = "תגובה מחוץ לתצוגת האב (issue #535)";
+"打开开关后，点击灰色方框外的按钮部分也能响应；点击会播放放大再缩小动画。已点击：%@ 次" = "כשהמתג מופעל, גם החלק של הכפתור שמחוץ לתיבה האפורה מגיב; כל הקשה מפעילה את הנפשת ההגדלה. הקשות: %@";
+"已找到" = "נמצאה";
+"未找到（use_frameworks 时资源包位于 framework 中）" = "לא נמצאה (עם use_frameworks חבילת המשאבים נמצאת בתוך ה-framework)";
+"从 bundle 加载图片（issue #535）" = "טעינת תמונות מ-bundle (issue #535)";
+"左侧图片由 CYLImageInBundle 从资源包读取（不缓存）。主 bundle 中的 CYLBundleImage：%@" = "התמונה משמאל נקראת מחבילת המשאבים באמצעות CYLImageInBundle (ללא מטמון). CYLBundleImage ב-bundle הראשי: %@";
+"这是一个普通的 UIViewController，没有继承 CYLBaseViewController。导航栏已隐藏。" = "זהו UIViewController רגיל שאינו יורש מ-CYLBaseViewController. סרגל הניווט מוסתר.";
+"不继承基类隐藏导航栏（issue #535）" = "הסתרת סרגל הניווט ללא מחלקת בסיס (issue #535)";
+"打开开关即设置 cyl_automaticNavigationSettingEnabled；点击该行 push 一个普通 UIViewController，它设置了 cyl_navigationBarHidden 与 cyl_hidesAncestorNavigationBars。" = "המתג מגדיר את cyl_automaticNavigationSettingEnabled; הקישו על השורה כדי לפתוח UIViewController רגיל שמגדיר את cyl_navigationBarHidden ואת cyl_hidesAncestorNavigationBars.";
+"页面 %@" = "עמוד %@";
+"滑动转场（CYLTabBarSlideTransitionAnimator）" = "מעבר בהחלקה (CYLTabBarSlideTransitionAnimator)";
+"点击打开一个系统 UITabBarController：点击 Tab 或在页面上左右拖动，页面跟随手指滑动切换。" = "הקישו כדי לפתוח UITabBarController של המערכת: הקישו על לשונית או גררו את הדף שמאלה או ימינה, והדף יחליק עם האצבע.";
+
+/* Issue #13: minimize / hide the tab bar on scroll demo row. */
+"滚动时缩小 / 隐藏 TabBar（issue #13）" = "הקטנה / הסתרה של TabBar בגלילה (issue #13)";
+"点击切换滚动行为。当前：%@。液态玻璃（iOS 26+）由系统缩小 TabBar；扁平样式与经典样式（iOS 25 及以前、iOS 26 UI 兼容模式）隐藏 TabBar。" = "הקש כדי לשנות את התנהגות הגלילה. כעת: %@. Liquid Glass (iOS 26+): המערכת מקטינה את TabBar; FlatDesign והסגנון הקלאסי (iOS 25 ומטה, מצב תאימות ממשק של iOS 26): TabBar מוסתר.";
+"当前 TabBar 样式不支持：仅扁平样式（CYLFlatDesignTabBar）支持" = "לא נתמך בסגנון סרגל זה: FlatDesign בלבד (CYLFlatDesignTabBar)";
+"当前 TabBar 样式不支持" = "לא נתמך בסגנון סרגל זה";
+"该功能需要扁平样式的 TabBarItem（CYLFlatDesignTabBarItem）。液态玻璃与经典样式的 TabBarItem 由系统绘制，不支持修改布局与背景色。" = "נדרשים פריטי לשונית FlatDesign (CYLFlatDesignTabBarItem). ב-Liquid Glass ובסגנון הקלאסי המערכת מציירת את הפריטים, ולכן אי אפשר לשנות את הפריסה ואת צבע הרקע.";
+"通用" = "כללי";
+"TabBar 外观" = "מראה סרגל הלשוניות";
+"原地更新 Tab" = "עדכון לשוניות במקום";
+"Tab 页面、选中与登录" = "דפים, בחירה והתחברות";
+"跳转与对比" = "ניווט והשוואות";
+"角标" = "תגים";
+"液态玻璃不支持：TabBar 高度由系统决定（扁平样式与经典样式支持）" = "לא נתמך ב-Liquid Glass: המערכת קובעת את גובה הסרגל (FlatDesign והסגנון הקלאסי תומכים)";
+"从配置文件创建 TabBarController" = "יצירת TabBarController מקובץ תצורה";
+"一个文件生成整个 TabBar：可选 JSON、YAML、TOML、plist、XML、INI 等格式，或从网络 URL 加载。" = "קובץ אחד יוצר את כל סרגל הלשוניות: בחרו JSON,‏ YAML,‏ TOML,‏ plist,‏ XML,‏ INI ועוד, או טענו מכתובת URL.";
+"选择配置文件" = "בחירת קובץ תצורה";
+"从网络 URL 加载" = "טעינה מכתובת URL";
+"无法创建 TabBarController" = "לא ניתן ליצור את ה-TabBarController";
+"本页由配置文件 %@ 创建：" = "דף זה נוצר מהתצורה %@:";
+"配置文件：模拟意外情况" = "תצורה: כשלים מדומים";
+"已安全创建 TabBarController：%@ 个 Tab" = "ה-TabBarController נוצר בבטחה: %@ לשוניות";
+"查看" = "הצגה";
+
+/* Issue #13: scroll hiding simulation section. */
+"滚动隐藏：模拟意外情况（issue #13）" = "הסתרה בגלילה: הדמיית הפרעות (issue #13)";
+"点击后 1.5 秒触发。请先向下滚动隐藏 TabBar。预期：TabBar 立即恢复显示，惯性滚动不会再次隐藏。" = "מופעל 1.5 שנ' אחרי ההקשה. גלול קודם למטה כדי להסתיר את TabBar. צפוי: TabBar חוזר מיד, והתנופה לא מסתירה אותו שוב.";
+"点击后 1.5 秒触发。预期：TabBar 的状态不因此改变（不会被隐藏，App 隐藏的也不会被显示）。" = "מופעל 1.5 שנ' אחרי ההקשה. צפוי: TabBar לא משתנה בגלל זה (לא מוסתר, ו-TabBar שהאפליקציה הסתירה לא מוצג).";
+"选择一种意外情况，1.5 秒后触发。请先向下滚动隐藏 TabBar。" = "בחר הפרעה; היא מופעלת אחרי 1.5 שנ'. גלול קודם למטה כדי להסתיר את TabBar.";
+"手动操作：点击开启滚动隐藏，向下滚动隐藏 TabBar 后按标题操作。预期：TabBar 立即恢复显示。" = "ידני: הקש כדי להפעיל הסתרה בגלילה, גלול למטה כדי להסתיר את TabBar, ואז בצע את מה שכתוב בכותרת. צפוי: TabBar חוזר מיד.";
+"自动依次运行所有可自动化的模拟并报告通过 / 失败（约 2 分钟），结果同时打印到控制台。也可以用启动参数 -CYLScrollHideSelfTest YES 运行。" = "מריץ בזה אחר זה את כל ההדמיות האוטומטיות ומדווח הצלחה / כישלון (כ-2 דקות), גם במסוף. אפשר להריץ גם עם ארגומנט ההפעלה ‎-CYLScrollHideSelfTest YES.";
+/* Issue #216: theme switching (skins) demo. */
+"换肤" = "ערכת עיצוב";
+"换肤（主题，issue #216）" = "ערכת עיצוב (נושא, issue #216)";
+"点击选择主题：TabBar 的背景、图标与文字颜色原地切换，所有 TabBar 样式均适用。当前：%@" = "הקש כדי לבחור נושא: הרקע, הסמלים וצבעי הטקסט של ה-TabBar משתנים במקום, בכל סגנונות ה-TabBar. נוכחי: %@";
+"选择主题" = "בחר נושא";
+"默认" = "ברירת מחדל";
+"西柚" = "אשכולית";
+"青草" = "דשא";
+"玫瑰粉" = "ורד ורוד";
+"春节" = "חג האביב";
+"跟随系统深色模式" = "מעקב אחר מצב כהה של המערכת";
+"默认点击声" = "קליק ברירת מחדל";
+"中等触感反馈" = "משוב הפטי בינוני";
+"无需继承基类与工具方法" = "ללא מחלקת בסיס, וכלי עזר";
+"切换到上一个 / 下一个 Tab（issue #535）" = "הכרטיסייה הקודמת / הבאה (issue #535)";
+"弱引用：存活时取到 %@，释放后为 nil %@。从 %@ 找到选中的 Tab 按钮：%@" = "הפניה חלשה: נמצאה בחיים %@, nil אחרי שחרור %@. מ-%@ לכפתור הכרטיסייה הנבחרת: %@";
+"点击声 + 触感反馈" = "קליק + הפטי";
+"弹性 + 星星烟花（CYLTabButtonBounceAnimation.fireworksImage）" = "קפיצה + זיקוקי כוכבים (CYLTabButtonBounceAnimation.fireworksImage)";
+"点击右侧箭头调用 cyl_switchToAdjacentTabWithStep:-1 / 1，与滑动相同会跳过 PlusButton 并检查登录。上次返回：%@" = "הקש על החצים מימין כדי לקרוא ל-cyl_switchToAdjacentTabWithStep:-1 / 1. כמו החלקה, מדלג על PlusButton ובודק התחברות. תוצאה אחרונה: %@";
+"点击切换，然后点击任意 Tab 或 PlusButton 试听。触感反馈只在真机上振动。当前：%@" = "הקש כדי להחליף, ואז הקש על כרטיסייה כלשהי או על PlusButton כדי לשמוע. הרטט ההפטי פועל רק במכשיר אמיתי. כעת: %@";
+"点击运行：cyl_setWeakAssociatedObject:forKey: 在对象释放后返回 nil；cyl_nearestControlBelowView: 从选中 Tab 的图标找到它的按钮。" = "הקש כדי להריץ: cyl_setWeakAssociatedObject:forKey: מחזיר nil לאחר שחרור האובייקט; cyl_nearestControlBelowView: מוצא את כפתור הכרטיסייה הנבחרת מהסמל שלה.";
+"点击切换。cyl_tabBarItemLongPressDuration：%@ 秒，cyl_tabButtonLongPressMinimumDuration：%@ 秒，cyl_tabBarItemDoubleTapInterval：%@ 秒" = "הקש כדי להחליף. cyl_tabBarItemLongPressDuration: %@ שנ׳, cyl_tabButtonLongPressMinimumDuration: %@ שנ׳, cyl_tabBarItemDoubleTapInterval: %@ שנ׳";
+"自定义音频文件（cyl_tabButtonTapSoundURL）" = "קובץ צליל מותאם (cyl_tabButtonTapSoundURL)";
+"向上卷页，取消选中无动画（CYLTabButtonFlipAnimation.direction = 5）" = "גלילה למעלה, ללא אנימציית ביטול בחירה (CYLTabButtonFlipAnimation.direction = 5)";
+"慢速放大再缩小（CYLTabButtonScaleAnimation.duration = 1.2）" = "הגדלה והקטנה איטית (CYLTabButtonScaleAnimation.duration = 1.2)";
+"慢速从小放大（CYLTabButtonZoomInAnimation.duration = 1.2）" = "התקרבות איטית (CYLTabButtonZoomInAnimation.duration = 1.2)";
+"CYLUtils 弱引用关联对象与查找按钮（issue #535）" = "CYLUtils: אובייקטים משויכים חלשים ומציאת כפתור (issue #535)";
+"长按时长与双击间隔（issue #535 / #152）" = "משך לחיצה ארוכה ומרווח הקשה כפולה (issue #535 / #152)";
+"Tab 交互" = "אינטראקציות כרטיסיות";
+"Tab 点击声音与触感反馈（issue #535）" = "צליל ומשוב הפטי בהקשה על כרטיסיות (issue #535)";
+"轻触感反馈" = "משוב הפטי קל";
+"重触感反馈" = "משוב הפטי חזק";
+"长按（#152）" = "לחיצה ארוכה (#152)";
+"播放 / 停止" = "הפעלה / עצירה";
+
+/* Issue #216: the holiday skins and the theme list section. */
+"圣诞节" = "חג המולד";
+"万圣节" = "ליל כל הקדושים";
+"情人节" = "יום האהבה";
+"中秋节" = "חג אמצע הסתיו";
+"复活节" = "פסחא";
+"新年" = "השנה החדשה";
+"夏日" = "קיץ";
+"生日" = "יום הולדת";
+"太空" = "חלל";
+"海洋" = "אוקיינוס";
+"换肤：节日与配色主题（%@ 种）" = "ערכות עיצוב: חגים וצבעים (%@)";
+"节日图标与配色" = "סמלי חג וצבעים";
+"仅配色" = "צבעים בלבד";
+/* Issue #535 demo: the button that sticks out of its superview. */
+"点我" = "הקישו כאן";
+"两个 TabBar 使用同一份配置，各自的注册表把相同的页面 ID 对应到不同页面。" = "שני סרגלי לשוניות משתמשים באותה תצורה; הרישום של כל אחד ממפה את אותם מזהי דף לדפים שונים.";
+"两个 TabBar，同一个页面 ID" = "שני סרגלי לשוניות, מזהה דף אחד";
+
+/* A plus button whose image is set later (demo row). */
+"加载图片" = "טעינת התמונה";
+"替换为更大的图片" = "החלפה בתמונה גדולה יותר";
+"移除图片" = "הסרת התמונה";
+"加载背景图片" = "טעינת תמונת רקע";
+"2 秒后：%@" = "בעוד 2 שניות: %@";
+"PlusButton 图片之后才加载" = "תמונת PlusButton שנטענת מאוחר יותר";
+"点击选择场景，push 一个 TabBarController：PlusButton 创建时没有图片，2 秒后加载、替换、移除图片或加载背景图片；最终布局应与启动时就有图片一致。" = "הקישו כדי לבחור מקרה ולדחוף בקר סרגל לשוניות: בהתחלה ל-PlusButton אין תמונה; אחרי 2 שניות התמונה נטענת, מוחלפת או מוסרת, או שנטענת תמונת רקע. התוצאה צריכה להיות זהה לתמונה שהוגדרה בהפעלה.";
+"对照：启动时即有图片" = "השוואה: תמונה בהפעלה";
+"对照：启动时即有更大的图片" = "השוואה: תמונה גדולה יותר בהפעלה";
+"对照：启动时即有背景图片" = "השוואה: תמונת רקע בהפעלה";
+
+/* Tab bar gallery demo (#758). */
+"点击返回或关闭" = "הקישו כדי לחזור או לסגור";
+"详情" = "פרטים";
+"拍照" = "צילום תמונה";
+"从相册选择" = "בחירה מהאלבום";
+"设置" = "הגדרות";
+"关于我们" = "אודותינו";
+"示例" = "דוגמה";
+"撰写" = "כתיבה";
+"好" = "אישור";
+"编辑更多" = "עריכת עוד";
+"新版本" = "גרסה חדשה";
+"打开 TabBar 场景展示" = "פתיחת גלריית סרגלי הלשוניות";
+"每个场景都是用公开 API 构建的 TabBar：样式、动画、提醒、Lottie 以及较新的 Tab API" = "כל סצנה היא סרגל לשוניות שנבנה עם ה-API הציבורי: סגנונות, אנימציות, תזכורות, Lottie וממשקי הלשוניות החדשים";
+"TabBar 场景展示" = "גלריית סרגלי לשוניות";
+
+/* Issue #13 demo: the context menu action that copies a row's title. */
+"复制" = "העתק";
+/* Issue #13 demo: the row that expands the collapsed list of scroll hiding simulations; %@ is their count. */
+"展开全部 %@ 个模拟" = "הצגת כל %@ ההדמיות";
+/* Issue #13 demo: the row that collapses the list of scroll hiding simulations. */
+"收起模拟列表" = "כיווץ רשימת ההדמיות";
+/* Configuration demo: the tabs that got no page (docs/Tab-Page-Registry.md). */
+"跳过 %1$@ 个 Tab：%2$@" = "%1$@ לשוניות דולגו: %2$@";
+
+/* Issue #216: the network skin (icons downloaded from the network, titles, colors). */
+"网络图标" = "סמלים מהרשת";
+"网络图标、标题与配色" = "סמלים מהרשת, כותרות וצבעים";
+/* The settings group of the configuration file rows (docs/Configuration-File.md). */
+"配置文件" = "קובץ תצורה";

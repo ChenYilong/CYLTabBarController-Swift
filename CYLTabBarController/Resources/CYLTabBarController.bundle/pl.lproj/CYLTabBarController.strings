@@ -1,0 +1,370 @@
+/*
+  CYLTabBarController.strings
+  CYLTabBarController
+
+  [EN] One shared table for the library and the demos; the key is the original text. See CYLLocalization.h.
+  [CN] 本库与 Demo 共用的字符串表；key 即原文。详见 CYLLocalization.h。
+*/
+
+"%@ CYLTabBarController on iOS %@" = "%@ CYLTabBarController na iOS %@";
+"Badge" = "Plakietka";
+"Blink ×3" = "Mignięcie ×3";
+"Border" = "Obramowanie";
+"Border following Dark Mode" = "Obramowanie zgodne z trybem ciemnym";
+"Bottom left" = "Lewy dolny";
+"Bottom right" = "Prawy dolny";
+"Bounce (forever)" = "Odbijanie (bez końca)";
+"Bounce ×3 (cyl_bounceAnimationRepeatTimes)" = "Odbijanie ×3 (cyl_bounceAnimationRepeatTimes)";
+"Breathe (forever)" = "Oddychanie (bez końca)";
+"Change CYLFlatDesignTabBarItem 不居中显示（系统效果）" = "CYLFlatDesignTabBarItem: niewyśrodkowany (styl systemowy)";
+"Change CYLFlatDesignTabBarItem 居中显示" = "CYLFlatDesignTabBarItem: wyśrodkowany";
+"Corner radius" = "Promień narożnika";
+"Custom colors" = "Własne kolory";
+"Custom font" = "Własna czcionka";
+"Custom maximum (9)" = "Własne maksimum (9)";
+"Fade in once" = "Jednorazowe pojawienie";
+"FlatDesign" = "Flat Design";
+"FlatDesign扁平设计样式" = "Styl Flat Design";
+"Flip ×2" = "Obrót ×2";
+"Left to right once" = "Jednorazowo od lewej do prawej";
+"Liquid Glass液态玻璃" = "Liquid Glass";
+"LiquidGlass" = "Liquid Glass";
+"Margin" = "Margines";
+"NEW" = "NOWE";
+"New" = "Nowe";
+"Number" = "Liczba";
+"Number above maximum" = "Liczba powyżej maksimum";
+"OK" = "OK";
+"Other text" = "Inny tekst";
+"PlusButton → 「%@」" = "Przycisk plus → „%@”";
+"Pop & Select（Pop 到栈底并切换 Tab）" = "Pop i wybór (pop do korzenia i zmiana karty)";
+"Pop 当前导航栈、选中「%@」，再向该 Tab push 一个新的演示页" = "Pop bieżącego stosu, wybór „%@”, potem push nowej strony demo na tę kartę";
+"Pop 当前导航栈到栈底，并选中「%@」（index %@），无动画" = "Pop bieżącego stosu do korzenia i wybór „%@” (indeks %@), bez animacji";
+"Push To 另一个 CYLFlatDesignTabBarController（另一个 PlusButton）" = "Push do innego CYLFlatDesignTabBarController (inny przycisk plus)";
+"Push To 系统 UITabBarController（另一个 PlusButton）" = "Push do systemowego UITabBarController (inny przycisk plus)";
+"Push 同一个 context 的 TabBarController（同一个 PlusButton 类）" = "Push TabBarController z tym samym context (ta sama klasa przycisku plus)";
+"Push（防重复 Push / Push 或 Pop）" = "Push (bez podwójnego push / push lub pop)";
+"Red dot" = "Czerwona kropka";
+"Red dot radius" = "Promień czerwonej kropki";
+"Right to left once" = "Jednorazowo od prawej do lewej";
+"Rolling once" = "Jednorazowe przewinięcie";
+"Rotation (forever)" = "Obrót (bez końca)";
+"Scale (forever)" = "Skalowanie (bez końca)";
+"Scale once" = "Jednorazowe skalowanie";
+"Scale ×3" = "Skalowanie ×3";
+"Shake (forever)" = "Potrząsanie (bez końca)";
+"Shake ×3 (cyl_shakeAnimationRepeatTimes)" = "Potrząsanie ×3 (cyl_shakeAnimationRepeatTimes)";
+"Shake, stops with Reduce Motion" = "Potrząsanie, zatrzymuje się przy Ograniczeniu ruchu";
+"Show / hide CYLFlatDesignTabBar" = "Pokaż / ukryj CYLFlatDesignTabBar";
+"Spring (forever)" = "Sprężyna (bez końca)";
+"Spring once" = "Jednorazowa sprężyna";
+"Swap icons" = "Zamień ikony";
+"Switch Style 切换样式" = "Zmień styl";
+"Top left" = "Lewy górny";
+"cyl_pop / cyl_push 系列方法演示" = "Demo metod cyl_pop / cyl_push";
+"cyl_pop / cyl_push（第 %@ 层）" = "cyl_pop / cyl_push (poziom %@)";
+"cyl_pushOrPopToViewController:（切换 Tab 后 Push）" = "cyl_pushOrPopToViewController: (push po zmianie karty)";
+"cyl_pushOrPopToViewController:（栈中有同类型时 Pop）" = "cyl_pushOrPopToViewController: (pop, gdy stos ma ten sam typ)";
+"cyl_pushViewController:（不同类型）" = "cyl_pushViewController: (inny typ)";
+"cyl_pushViewController:（与栈顶同类型）" = "cyl_pushViewController: (ten sam typ co strona na wierzchu)";
+"hot" = "gorące";
+"new" = "nowe";
+"push 一个不同类型的页面，正常 push" = "Push strony innego typu działa normalnie";
+"pushViewController:animated:（普通 push）" = "pushViewController:animated: (zwykły push)";
+"…AtIndex:99（无效 index）" = "…AtIndex:99 (nieprawidłowy indeks)";
+"不存在" = "Brak";
+"主页" = "Start";
+"健康" = "Zdrowie";
+"关闭" = "Zamknij";
+"再 push 一层演示页，用来加深导航栈" = "Push jeszcze jednej strony demo, aby pogłębić stos";
+"发布" = "Opublikuj";
+"取消" = "Anuluj";
+"另一个类型的页面" = "Strona innego typu";
+"同上，并在 completion 中向该 Tab push 一个新的演示页" = "Jak wyżej, a w completion push nowej strony demo na tę kartę";
+"同上，选中「%@」（index 1），带 pop 动画" = "Jak wyżej, wybór „%@” (indeks 1), z animacją pop";
+"同城" = "W pobliżu";
+"和系统 UITabBar 比较" = "Porównaj z systemowym UITabBar";
+"已忽略：栈顶已是同类型页面" = "Pominięto: strona na wierzchu jest już tego samego typu";
+"我是第%ld行" = "Wiersz %ld";
+"我的" = "Ja";
+"房间" = "Pokój";
+"拍摄" = "Nagraj";
+"改变 CYLFlatDesignTabBar 高度" = "Zmień wysokość CYLFlatDesignTabBar";
+"新消息" = "Nowe";
+"朋友圈" = "Chwile";
+"栈中已有演示页时，Pop 回最早的那个；否则 push 一个新的演示页" = "Jeśli stos zawiera stronę demo, pop do najwcześniejszej; w przeciwnym razie push nowej";
+"栈顶已经是演示页，push 另一个演示页会被忽略，防止重复 push" = "Strona na wierzchu jest już stroną demo, więc kolejny push jest ignorowany, by uniknąć duplikatu";
+"消息" = "Wiadomości";
+"点击屏幕可跳转到“我的”，执行testPush" = "Dotknij ekranu, aby przejść do „Ja” (testPush)";
+"菜单" = "Menu";
+"设置 CYLFlatDesignTabBarItem 背景色" = "Ustaw kolor tła CYLFlatDesignTabBarItem";
+"设置 backgroundImage" = "Ustaw backgroundImage";
+"设置 barTintColor" = "Ustaw barTintColor";
+"设置 items" = "Ustaw items";
+"设置 shadowImage" = "Ustaw shadowImage";
+"设置 tintColor" = "Ustaw tintColor";
+"设置 清空" = "Wyczyść ustawienia";
+"跳过" = "Pomiń";
+"返回 nil：不 pop、不切换 Tab" = "Zwraca nil: bez pop, bez zmiany karty";
+"返回值：%@" = "Wartość zwrócona: %@";
+"选中" = "Wybrane";
+"选中「%@」，并在 completion 中向该 Tab push 一个新的演示页" = "Wybierz „%@”, a w completion push nowej strony demo na tę kartę";
+"选中第一个类型为 %@ 的 Tab（「%@」，index %@）" = "Wybierz pierwszą kartę typu %@ („%@”, indeks %@)";
+"通讯录" = "Kontakty";
+"首页" = "Start";
+"首页(%@)" = "Start (%@)";
+"鱼塘" = "Staw";
+"（扁平）" = " (płaski)";
+"（液态）" = " (płynny)";
+"强制切换到同城" = "Wymuś przejście do W pobliżu";
+"强制切换到发布" = "Wymuś przejście do Opublikuj";
+"语言" = "Język";
+"点击切换语言" = "Stuknij, aby zmienić język";
+"跟随系统" = "Zgodnie z systemem";
+"有新内容" = "Nowa zawartość";
+"%@ 条新消息" = "Nowe wiadomości: %@";
+"加号按钮" = "Przycisk plus";
+"模拟内存警告" = "Symuluj ostrzeżenie o pamięci";
+"卸载未选中的 Tab，切换时重新加载" = "Zwalnia niewybrane karty; ładują się ponownie po wybraniu";
+"内存警告" = "Ostrzeżenie o pamięci";
+"不在 CYLTabBarController 中，没有可卸载的 Tab。" = "Nie w CYLTabBarController: brak kart do zwolnienia.";
+"unloadsUnselectedViewsOnMemoryWarning = NO，未卸载任何 Tab。" = "unloadsUnselectedViewsOnMemoryWarning = NO: nie zwolniono żadnej karty.";
+"未加载" = "niezaładowana";
+"已卸载" = "zwolniona";
+"保留：当前选中" = "zachowana: wybrana";
+"保留：shouldUnload 返回 NO" = "zachowana: shouldUnload zwróciło NO";
+"保留" = "zachowana";
+"选中标识为「%@」的 Tab（「%@」，index %@）" = "Wybierz kartę o identyfikatorze „%@” („%@”, indeks %@)";
+"Pop 当前导航栈、选中标识为「%@」的 Tab，再向该 Tab push 一个新的演示页" = "Pop bieżącego stosu, wybór karty o identyfikatorze „%@”, a następnie push nowej strony demonstracyjnej na tę kartę";
+"同上，选中标识为「%@」的 Tab（「%@」），带 pop 动画" = "Jak wyżej, wybór karty o identyfikatorze „%@” („%@”), z animacją pop";
+"已购课程" = "Kupione kursy";
+"理财" = "Finanse";
+"行情" = "Rynki";
+"交易" = "Handel";
+"资讯" = "Wiadomości";
+"更换 Tab 标题" = "Zmień tytuł karty";
+"原地更换当前页 Tab 的标题，再点恢复" = "Zmienia na miejscu tytuł karty tej strony; stuknij ponownie, aby przywrócić";
+"切换 Tab 图标" = "Przełącz ikonę karty";
+"用自定义视图替换当前页 Tab 的图标，再点恢复" = "Pokazuje własny widok jako ikonę karty; stuknij ponownie, aby przywrócić";
+"下载网络图标" = "Pobierz ikonę z sieci";
+"从网络下载当前页 Tab 的图标（带缓存），再点恢复" = "Pobiera ikonę karty z sieci (z pamięcią podręczną); stuknij ponownie, aby przywrócić";
+"批量下载网络图标" = "Zmień wszystkie ikony sieciowe";
+"下载并更新所有 Tab 的图标，再点恢复" = "Pobiera i aktualizuje ikony wszystkich kart; stuknij ponownie, aby przywrócić";
+"批量使用本地图标" = "Zmień wszystkie ikony lokalne";
+"用本地图片（图片名、文件路径、UIImage、文件 URL）更新所有 Tab 的图标，再点恢复" = "Aktualizuje ikony wszystkich kart obrazami lokalnymi (nazwa, ścieżka, UIImage, URL pliku); stuknij ponownie, aby przywrócić";
+"GIF 动图图标" = "Ikona GIF";
+"当前页 Tab 显示 GIF 动图，再点恢复" = "Pokazuje animowany GIF jako ikonę karty; stuknij ponownie, aby przywrócić";
+"批量更换标题" = "Zmień wszystkie tytuły";
+"一次更新所有 Tab 的标题，再点恢复" = "Aktualizuje tytuły wszystkich kart naraz; stuknij ponownie, aby przywrócić";
+"替换相邻 Tab 的页面" = "Zastąp sąsiednie karty";
+"把当前 Tab 两侧的 Tab 换成其他页面（issue #481），再点恢复" = "Pokazuje inne strony w kartach po obu stronach tej karty (issue #481); stuknij ponownie, aby przywrócić";
+"替换页 %@" = "Strona zastępcza %@";
+"标题偏移（titlePositionAdjustment）" = "Przesunięcie tytułu (titlePositionAdjustment)";
+"点击切换所有 Tab 标题的垂直偏移，当前：%@" = "Stuknij, aby przełączyć pionowe przesunięcie tytułów wszystkich kart, bieżące: %@";
+"standardAppearance 主题（液态玻璃与扁平样式共用）" = "Motyw standardAppearance (wspólny dla Liquid Glass i FlatDesign)";
+"点击切换 tabBar.standardAppearance，当前：%@" = "Stuknij, aby przełączyć tabBar.standardAppearance, bieżący: %@";
+"原始" = "Oryginalny";
+"深色" = "Ciemny";
+"居中胶囊" = "Kapsuła na środku";
+"绿色描边" = "Zielona linia";
+"登录状态：已登录" = "Stan logowania: zalogowano";
+"登录状态：未登录" = "Stan logowania: wylogowano";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。未登录时点击「%@」会先弹出登录页，登录后自动切换到该 Tab；已登录时直接切换。" = "Włączony przełącznik oznacza zalogowano, wyłączony – wylogowano (zapisywany lokalnie). Po wylogowaniu stuknięcie „%@” najpierw pokazuje logowanie, a po zalogowaniu przełącza na tę kartę; po zalogowaniu przełącza od razu.";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。当前没有需要登录的 Tab。" = "Włączony przełącznik oznacza zalogowano, wyłączony – wylogowano (zapisywany lokalnie). Żadna karta nie wymaga logowania.";
+"需要登录" = "Wymagane logowanie";
+"「%@」需要登录后才能查看" = "Zaloguj się, aby zobaczyć „%@”";
+"登录" = "Zaloguj";
+"、" = ", ";
+"UINavigationController+CYLFlatDesignTabBarPrivate：是否连续 pop 操作？这可能会出问题!" = "UINavigationController+CYLFlatDesignTabBarPrivate: kolejne operacje pop następujące po sobie? Może to powodować problemy!";
+"[DEBUG INFO] 如果 CYLTabBarController 的子控制器个数是奇数，你必须在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] Jeśli liczba podrzędnych kontrolerów widoku CYLTabBarController jest nieparzysta, musisz zaimplementować `+indexOfPlusButtonInTabBar` we własnej klasie plusButton, aby ustawić pozycję plusButton.";
+"[DEBUG INFO] 如果你想使用 PlusChildViewController 样式，你必须同时在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] Aby użyć PlusChildViewController, musisz także zaimplementować `+indexOfPlusButtonInTabBar` we własnej klasie plusButton, aby ustawić pozycję plusButton.";
+"[DEBUG] 设置 tabBarItemsAttributes 时，请确保元素个数与控制器的个数相同，并在 `-setViewControllers:` 之前设置。" = "[DEBUG] Ustawiając tabBarItemsAttributes, upewnij się, że ma tyle elementów, ile jest kontrolerów widoku, i ustaw je przed `-setViewControllers:`.";
+"不允许更改由 tabBarController 管理的 tabBar 的代理" = "Nie można zmienić delegata paska kart zarządzanego przez tabBarController.";
+"我是第%@行" = "Wiersz %@";
+"类：%@ 行：[%@] 方法：%@ 数据：%@" = "Klasa: %@ Linia: [%@] Metoda: %@ Dane: %@";
+"系统TabBarController不支持" = "Nieobsługiwane przez systemowy TabBarController";
+"需要登录的 Tab 被点击，但没有设置 cyl_loginHandler 或代理方法 -tabBarController:presentLoginForViewController:completion:。" = "Stuknięto kartę wymagającą logowania, ale nie ustawiono ani cyl_loginHandler, ani -tabBarController:presentLoginForViewController:completion:.";
+"🔴类名与方法名：%@（在第%@行）, KVC failed：%@" = "🔴 Klasa i metoda: %@ (linia %@), KVC nie powiodło się: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@" = "🔴 Klasa i metoda: %@ (linia %@), opis: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@: reason %@" = "🔴 Klasa i metoda: %@ (linia %@), opis: %@: przyczyna %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@，[DEBUG] 请确保你的 CYLTabBarController 子类在 viewDidLoad 中调用了 `super.viewDidLoad()`，且放在最后一行，否则 CYLTabBar 的 KVC 设置会失败。" = "🔴 Klasa i metoda: %@ (linia %@), opis: %@. [DEBUG] Upewnij się, że Twoja podklasa CYLTabBarController wywołuje `super.viewDidLoad()` w ostatniej linii `viewDidLoad`; w przeciwnym razie konfiguracja KVC dla CYLTabBar się nie powiedzie.";
+"🔴类名与方法名：%@（在第%@行）, 描述：index%@ title%@" = "🔴 Klasa i metoda: %@ (linia %@), opis: indeks %@ tytuł %@";
+"暂无数据" = "Brak danych";
+"网络连接已断开" = "Połączenie sieciowe zostało utracone";
+
+/* Issue #91: plus button touchable area demo row. */
+"PlusButton 点击范围（issue #91）" = "Obszar dotyku PlusButton (issue #91)";
+"打开开关以半透明红色显示可点击区域，关闭恢复正常；拖动滑块按倍数扩大点击范围，当前：%@ 倍" = "Włącz przełącznik, aby pokazać obszar dotyku na półprzezroczystą czerwień, wyłącz, aby przywrócić normalny wygląd; przeciągnij suwak, aby zwielokrotnić obszar. Teraz: %@x";
+"当前 TabBar 没有 PlusButton" = "Ten pasek kart nie ma PlusButton";
+
+/* Issue #202: plus button with a tappable X subview demo. */
+"子控件" = "Widok podrzędny";
+"Push 新 context 的 TabBarController（PlusButton 带可点击的 X 子按钮，issue #202）" = "Pokaż TabBarController z nowym kontekstem (PlusButton z dotykalnym widokiem podrzędnym X, issue #202)";
+"点击 PlusButton 右上角的 X：X 随机改变颜色，PlusButton 不响应" = "Stuknij X w prawym górnym rogu PlusButton: X zmienia kolor na losowy, a PlusButton nie reaguje";
+
+/* FIX: issue #433 — the selected title of the demo Home tab. */
+"刷新" = "Odśwież";
+
+/* Issue #515: selectedIndex and the plus button demo row. */
+"selectedIndex 与 PlusButton（issue #515）" = "selectedIndex i PlusButton (issue #515)";
+"点击切换到下一个 Tab。不含 PlusButton 的下标：%1$@，selectedIndex：%2$@，当前：%3$@" = "Stuknij, aby wybrać następną kartę. Indeks bez PlusButton: %1$@, selectedIndex: %2$@, teraz: %3$@";
+
+/* Issue #535: tap animation, long press and swipe demo rows. */
+"放大再缩小" = "Powiększ i pomniejsz";
+"从小放大" = "Przybliżenie";
+"弹性" = "Odbicie";
+"弹性 + 烟花" = "Odbicie + fajerwerki";
+"旋转" = "Obrót";
+"翻转" = "Odwrócenie";
+"飘散" = "Rozwianie";
+"无" = "Brak";
+"Tab 点击动画（issue #535）" = "Animacja dotknięcia kart (issue #535)";
+"点击切换 Tab 与 PlusButton 的点击动画，当前：%@" = "Stuknij, aby zmienić animację dotknięcia kart i PlusButton. Teraz: %@";
+"长按了「%@」" = "Przytrzymano „%@”";
+"左右滑动切换 Tab（issue #535）" = "Przesuń, aby zmienić kartę (issue #535)";
+"长按 Tab（issue #535）" = "Przytrzymanie kart (issue #535)";
+"打开开关后在页面上左右滑动，切换到下一个或上一个 Tab。" = "Włącz przełącznik, a następnie przesuń stronę w lewo lub w prawo, aby przejść do następnej lub poprzedniej karty.";
+"打开开关后长按任意 Tab 或 PlusButton，会弹出该按钮的标识。" = "Włącz przełącznik, a następnie przytrzymaj dowolną kartę lub PlusButton, aby zobaczyć jego identyfikator.";
+
+/* Issue #535: more demo rows (outside bounds, bundle images, navigation bar, slide transition). */
+"旋转（仅当前 Tab：viewController.cyl_tabButtonAnimation）" = "Obrót (tylko ta karta: viewController.cyl_tabButtonAnimation)";
+"逐帧 + 烟花（所有 Tab：cyl_defaultTabButtonAnimation）" = "Klatki + fajerwerki (wszystkie karty: cyl_defaultTabButtonAnimation)";
+"超出父视图响应点击（issue #535）" = "Reagowanie poza widokiem nadrzędnym (issue #535)";
+"打开开关后，点击灰色方框外的按钮部分也能响应；点击会播放放大再缩小动画。已点击：%@ 次" = "Po włączeniu przełącznika reaguje też część przycisku poza szarym polem; każde stuknięcie odtwarza animację skalowania. Stuknięcia: %@";
+"已找到" = "Znaleziono";
+"未找到（use_frameworks 时资源包位于 framework 中）" = "Nie znaleziono (przy use_frameworks pakiet zasobów jest wewnątrz frameworka)";
+"从 bundle 加载图片（issue #535）" = "Wczytywanie obrazów z bundle (issue #535)";
+"左侧图片由 CYLImageInBundle 从资源包读取（不缓存）。主 bundle 中的 CYLBundleImage：%@" = "Obraz po lewej jest wczytywany z pakietu zasobów za pomocą CYLImageInBundle (bez pamięci podręcznej). CYLBundleImage w głównym bundle: %@";
+"这是一个普通的 UIViewController，没有继承 CYLBaseViewController。导航栏已隐藏。" = "To zwykły UIViewController, który nie dziedziczy po CYLBaseViewController. Pasek nawigacji jest ukryty.";
+"不继承基类隐藏导航栏（issue #535）" = "Ukrywanie paska nawigacji bez klasy bazowej (issue #535)";
+"打开开关即设置 cyl_automaticNavigationSettingEnabled；点击该行 push 一个普通 UIViewController，它设置了 cyl_navigationBarHidden 与 cyl_hidesAncestorNavigationBars。" = "Przełącznik ustawia cyl_automaticNavigationSettingEnabled; stuknij wiersz, aby otworzyć zwykły UIViewController, który ustawia cyl_navigationBarHidden i cyl_hidesAncestorNavigationBars.";
+"页面 %@" = "Strona %@";
+"滑动转场（CYLTabBarSlideTransitionAnimator）" = "Przejście przesuwane (CYLTabBarSlideTransitionAnimator)";
+"点击打开一个系统 UITabBarController：点击 Tab 或在页面上左右拖动，页面跟随手指滑动切换。" = "Stuknij, aby otworzyć systemowy UITabBarController: stuknij kartę lub przeciągnij stronę w lewo lub w prawo, a strona przesunie się za palcem.";
+
+/* Issue #13: minimize / hide the tab bar on scroll demo row. */
+"滚动时缩小 / 隐藏 TabBar（issue #13）" = "Zmniejszanie / ukrywanie TabBar podczas przewijania (issue #13)";
+"点击切换滚动行为。当前：%@。液态玻璃（iOS 26+）由系统缩小 TabBar；扁平样式与经典样式（iOS 25 及以前、iOS 26 UI 兼容模式）隐藏 TabBar。" = "Stuknij, aby zmienić zachowanie przy przewijaniu. Teraz: %@. Liquid Glass (iOS 26+): system zmniejsza TabBar; FlatDesign i styl klasyczny (iOS 25 i starsze, tryb zgodności interfejsu iOS 26): TabBar jest ukrywany.";
+"当前 TabBar 样式不支持：仅扁平样式（CYLFlatDesignTabBar）支持" = "Ten styl paska kart tego nie obsługuje: tylko FlatDesign (CYLFlatDesignTabBar)";
+"当前 TabBar 样式不支持" = "Ten styl paska kart tego nie obsługuje";
+"该功能需要扁平样式的 TabBarItem（CYLFlatDesignTabBarItem）。液态玻璃与经典样式的 TabBarItem 由系统绘制，不支持修改布局与背景色。" = "Wymaga elementów kart FlatDesign (CYLFlatDesignTabBarItem). W Liquid Glass i stylu klasycznym elementy rysuje system, więc układu ani koloru tła nie można zmienić.";
+"通用" = "Ogólne";
+"TabBar 外观" = "Wygląd paska kart";
+"原地更新 Tab" = "Aktualizacja kart w miejscu";
+"Tab 页面、选中与登录" = "Strony kart, wybór i logowanie";
+"跳转与对比" = "Nawigacja i porównania";
+"角标" = "Plakietki";
+"液态玻璃不支持：TabBar 高度由系统决定（扁平样式与经典样式支持）" = "Liquid Glass nie obsługuje: wysokość paska ustala system (FlatDesign i styl klasyczny obsługują)";
+"从配置文件创建 TabBarController" = "Utwórz TabBarController z pliku konfiguracyjnego";
+"一个文件生成整个 TabBar：可选 JSON、YAML、TOML、plist、XML、INI 等格式，或从网络 URL 加载。" = "Jeden plik tworzy cały pasek kart: wybierz JSON, YAML, TOML, plist, XML, INI i inne lub wczytaj z adresu URL.";
+"选择配置文件" = "Wybierz plik konfiguracyjny";
+"从网络 URL 加载" = "Wczytaj z adresu URL";
+"无法创建 TabBarController" = "Nie można utworzyć TabBarController";
+"本页由配置文件 %@ 创建：" = "Ta strona została utworzona z konfiguracji %@:";
+"配置文件：模拟意外情况" = "Konfiguracja: symulowane awarie";
+"已安全创建 TabBarController：%@ 个 Tab" = "Bezpiecznie utworzono TabBarController: kart: %@";
+"查看" = "Pokaż";
+
+/* Issue #13: scroll hiding simulation section. */
+"滚动隐藏：模拟意外情况（issue #13）" = "Ukrywanie przy przewijaniu: symulacja przerwań (issue #13)";
+"点击后 1.5 秒触发。请先向下滚动隐藏 TabBar。预期：TabBar 立即恢复显示，惯性滚动不会再次隐藏。" = "Uruchamia się 1,5 s po stuknięciu. Najpierw przewiń w dół, aby ukryć TabBar. Oczekiwane: TabBar od razu wraca, a bezwładność nie ukrywa go ponownie.";
+"点击后 1.5 秒触发。预期：TabBar 的状态不因此改变（不会被隐藏，App 隐藏的也不会被显示）。" = "Uruchamia się 1,5 s po stuknięciu. Oczekiwane: TabBar się przez to nie zmienia (nie jest ukrywany, a TabBar ukryty przez aplikację nie jest pokazywany).";
+"选择一种意外情况，1.5 秒后触发。请先向下滚动隐藏 TabBar。" = "Wybierz przerwanie; uruchomi się po 1,5 s. Najpierw przewiń w dół, aby ukryć TabBar.";
+"手动操作：点击开启滚动隐藏，向下滚动隐藏 TabBar 后按标题操作。预期：TabBar 立即恢复显示。" = "Ręcznie: stuknij, aby włączyć ukrywanie przy przewijaniu, przewiń w dół, aby ukryć TabBar, a potem zrób to, co mówi tytuł. Oczekiwane: TabBar od razu wraca.";
+"自动依次运行所有可自动化的模拟并报告通过 / 失败（约 2 分钟），结果同时打印到控制台。也可以用启动参数 -CYLScrollHideSelfTest YES 运行。" = "Uruchamia po kolei wszystkie automatyczne symulacje i raportuje zaliczone / niezaliczone (około 2 minut), także w konsoli. Można też uruchomić argumentem -CYLScrollHideSelfTest YES.";
+/* Issue #216: theme switching (skins) demo. */
+"换肤" = "Skórka";
+"换肤（主题，issue #216）" = "Skórka (motyw, issue #216)";
+"点击选择主题：TabBar 的背景、图标与文字颜色原地切换，所有 TabBar 样式均适用。当前：%@" = "Stuknij, aby wybrać motyw: tło, ikony i kolory tekstu TabBar zmieniają się na miejscu, w każdym stylu TabBar. Teraz: %@";
+"选择主题" = "Wybierz motyw";
+"默认" = "Domyślny";
+"西柚" = "Grejpfrut";
+"青草" = "Trawa";
+"玫瑰粉" = "Różowa róża";
+"春节" = "Święto Wiosny";
+"跟随系统深色模式" = "Zgodnie z trybem ciemnym systemu";
+"默认点击声" = "Domyślne kliknięcie";
+"中等触感反馈" = "Średnia haptyka";
+"无需继承基类与工具方法" = "Bez klasy bazowej i narzędzia";
+"切换到上一个 / 下一个 Tab（issue #535）" = "Poprzednia / następna karta (issue #535)";
+"弱引用：存活时取到 %@，释放后为 nil %@。从 %@ 找到选中的 Tab 按钮：%@" = "Słabe odwołanie: pobrane za życia %@, nil po zwolnieniu %@. Od %@ do przycisku wybranej karty: %@";
+"点击声 + 触感反馈" = "Kliknięcie + haptyka";
+"弹性 + 星星烟花（CYLTabButtonBounceAnimation.fireworksImage）" = "Odbicie + gwiezdne fajerwerki (CYLTabButtonBounceAnimation.fireworksImage)";
+"点击右侧箭头调用 cyl_switchToAdjacentTabWithStep:-1 / 1，与滑动相同会跳过 PlusButton 并检查登录。上次返回：%@" = "Stuknij strzałki po prawej, aby wywołać cyl_switchToAdjacentTabWithStep:-1 / 1. Jak przesunięcie, pomija PlusButton i sprawdza logowanie. Ostatni wynik: %@";
+"点击切换，然后点击任意 Tab 或 PlusButton 试听。触感反馈只在真机上振动。当前：%@" = "Stuknij, aby przełączyć, a potem stuknij dowolną kartę lub PlusButton, aby usłyszeć. Haptyka wibruje tylko na prawdziwym urządzeniu. Teraz: %@";
+"点击运行：cyl_setWeakAssociatedObject:forKey: 在对象释放后返回 nil；cyl_nearestControlBelowView: 从选中 Tab 的图标找到它的按钮。" = "Stuknij, aby uruchomić: cyl_setWeakAssociatedObject:forKey: zwraca nil po zwolnieniu obiektu; cyl_nearestControlBelowView: znajduje przycisk wybranej karty na podstawie jej ikony.";
+"点击切换。cyl_tabBarItemLongPressDuration：%@ 秒，cyl_tabButtonLongPressMinimumDuration：%@ 秒，cyl_tabBarItemDoubleTapInterval：%@ 秒" = "Stuknij, aby przełączyć. cyl_tabBarItemLongPressDuration: %@ s, cyl_tabButtonLongPressMinimumDuration: %@ s, cyl_tabBarItemDoubleTapInterval: %@ s";
+"自定义音频文件（cyl_tabButtonTapSoundURL）" = "Własny plik dźwiękowy (cyl_tabButtonTapSoundURL)";
+"向上卷页，取消选中无动画（CYLTabButtonFlipAnimation.direction = 5）" = "Zawinięcie w górę, bez animacji odznaczenia (CYLTabButtonFlipAnimation.direction = 5)";
+"慢速放大再缩小（CYLTabButtonScaleAnimation.duration = 1.2）" = "Powolne powiększanie i zmniejszanie (CYLTabButtonScaleAnimation.duration = 1.2)";
+"慢速从小放大（CYLTabButtonZoomInAnimation.duration = 1.2）" = "Powolne przybliżanie (CYLTabButtonZoomInAnimation.duration = 1.2)";
+"CYLUtils 弱引用关联对象与查找按钮（issue #535）" = "CYLUtils: słabe obiekty powiązane i wyszukiwanie przycisku (issue #535)";
+"长按时长与双击间隔（issue #535 / #152）" = "Czas długiego naciśnięcia i odstęp podwójnego stuknięcia (issue #535 / #152)";
+"Tab 交互" = "Interakcje kart";
+"Tab 点击声音与触感反馈（issue #535）" = "Dźwięk i haptyka stuknięcia karty (issue #535)";
+"轻触感反馈" = "Lekka haptyka";
+"重触感反馈" = "Silna haptyka";
+"长按（#152）" = "Długie naciśnięcie (#152)";
+"播放 / 停止" = "Odtwórz / Zatrzymaj";
+
+/* Issue #216: the holiday skins and the theme list section. */
+"圣诞节" = "Boże Narodzenie";
+"万圣节" = "Halloween";
+"情人节" = "Walentynki";
+"中秋节" = "Święto Środka Jesieni";
+"复活节" = "Wielkanoc";
+"新年" = "Nowy Rok";
+"夏日" = "Lato";
+"生日" = "Urodziny";
+"太空" = "Kosmos";
+"海洋" = "Ocean";
+"换肤：节日与配色主题（%@ 种）" = "Skórki: święta i kolory (%@)";
+"节日图标与配色" = "Ikony świąteczne i kolory";
+"仅配色" = "Tylko kolory";
+/* Issue #535 demo: the button that sticks out of its superview. */
+"点我" = "Stuknij";
+"两个 TabBar 使用同一份配置，各自的注册表把相同的页面 ID 对应到不同页面。" = "Dwa paski kart korzystają z jednej konfiguracji; rejestr każdego z nich przypisuje te same ID stron do różnych stron.";
+"两个 TabBar，同一个页面 ID" = "Dwa paski kart, jeden ID strony";
+
+/* A plus button whose image is set later (demo row). */
+"加载图片" = "Wczytaj obraz";
+"替换为更大的图片" = "Zastąp większym obrazem";
+"移除图片" = "Usuń obraz";
+"加载背景图片" = "Wczytaj obraz tła";
+"2 秒后：%@" = "Za 2 sekundy: %@";
+"PlusButton 图片之后才加载" = "Obraz PlusButton wczytany później";
+"点击选择场景，push 一个 TabBarController：PlusButton 创建时没有图片，2 秒后加载、替换、移除图片或加载背景图片；最终布局应与启动时就有图片一致。" = "Stuknij, aby wybrać przypadek i wypchnąć kontroler paska kart: PlusButton początkowo nie ma obrazu; po 2 sekundach obraz jest wczytywany, zastępowany lub usuwany albo wczytywany jest obraz tła. Wynik powinien być taki sam jak przy obrazie ustawionym przy uruchomieniu.";
+"对照：启动时即有图片" = "Porównanie: obraz przy uruchomieniu";
+"对照：启动时即有更大的图片" = "Porównanie: większy obraz przy uruchomieniu";
+"对照：启动时即有背景图片" = "Porównanie: obraz tła przy uruchomieniu";
+
+/* Tab bar gallery demo (#758). */
+"点击返回或关闭" = "Stuknij, aby wrócić lub zamknąć";
+"详情" = "Szczegóły";
+"拍照" = "Zrób zdjęcie";
+"从相册选择" = "Wybierz z albumu";
+"设置" = "Ustawienia";
+"关于我们" = "O nas";
+"示例" = "Przykład";
+"撰写" = "Napisz";
+"好" = "OK";
+"编辑更多" = "Edytuj Więcej";
+"新版本" = "Nowa wersja";
+"打开 TabBar 场景展示" = "Otwórz galerię pasków kart";
+"每个场景都是用公开 API 构建的 TabBar：样式、动画、提醒、Lottie 以及较新的 Tab API" = "Każda scena to pasek kart zbudowany za pomocą publicznego API: style, animacje, przypomnienia, Lottie i nowsze API kart";
+"TabBar 场景展示" = "Galeria pasków kart";
+
+/* Issue #13 demo: the context menu action that copies a row's title. */
+"复制" = "Kopiuj";
+/* Issue #13 demo: the row that expands the collapsed list of scroll hiding simulations; %@ is their count. */
+"展开全部 %@ 个模拟" = "Pokaż wszystkie symulacje (%@)";
+/* Issue #13 demo: the row that collapses the list of scroll hiding simulations. */
+"收起模拟列表" = "Zwiń listę symulacji";
+/* Configuration demo: the tabs that got no page (docs/Tab-Page-Registry.md). */
+"跳过 %1$@ 个 Tab：%2$@" = "Pominięto %1$@ kart: %2$@";
+
+/* Issue #216: the network skin (icons downloaded from the network, titles, colors). */
+"网络图标" = "Ikony z sieci";
+"网络图标、标题与配色" = "Ikony z sieci, tytuły i kolory";
+/* The settings group of the configuration file rows (docs/Configuration-File.md). */
+"配置文件" = "Plik konfiguracji";

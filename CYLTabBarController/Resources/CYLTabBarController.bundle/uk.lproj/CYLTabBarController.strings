@@ -1,0 +1,370 @@
+/*
+  CYLTabBarController.strings
+  CYLTabBarController
+
+  [EN] One shared table for the library and the demos; the key is the original text. See CYLLocalization.h.
+  [CN] 本库与 Demo 共用的字符串表；key 即原文。详见 CYLLocalization.h。
+*/
+
+"%@ CYLTabBarController on iOS %@" = "%@ CYLTabBarController на iOS %@";
+"Badge" = "Значок";
+"Blink ×3" = "Блимання ×3";
+"Border" = "Рамка";
+"Border following Dark Mode" = "Рамка за темним режимом";
+"Bottom left" = "Ліворуч унизу";
+"Bottom right" = "Праворуч унизу";
+"Bounce (forever)" = "Підскок (безперервно)";
+"Bounce ×3 (cyl_bounceAnimationRepeatTimes)" = "Підскок ×3 (cyl_bounceAnimationRepeatTimes)";
+"Breathe (forever)" = "Дихання (безперервно)";
+"Change CYLFlatDesignTabBarItem 不居中显示（系统效果）" = "CYLFlatDesignTabBarItem: не по центру (системний стиль)";
+"Change CYLFlatDesignTabBarItem 居中显示" = "CYLFlatDesignTabBarItem: по центру";
+"Corner radius" = "Радіус кута";
+"Custom colors" = "Власні кольори";
+"Custom font" = "Власний шрифт";
+"Custom maximum (9)" = "Власний максимум (9)";
+"Fade in once" = "Одноразова поява";
+"FlatDesign" = "Пласкі";
+"FlatDesign扁平设计样式" = "Пласкі елементи";
+"Flip ×2" = "Переворот ×2";
+"Left to right once" = "Одноразово зліва направо";
+"Liquid Glass液态玻璃" = "Рідке скло";
+"LiquidGlass" = "Рідке скло";
+"Margin" = "Відступ";
+"NEW" = "НОВЕ";
+"New" = "Нове";
+"Number" = "Число";
+"Number above maximum" = "Число понад максимум";
+"OK" = "OK";
+"Other text" = "Інший текст";
+"PlusButton → 「%@」" = "Кнопка «плюс» → «%@»";
+"Pop & Select（Pop 到栈底并切换 Tab）" = "Pop і вибір (pop до кореня та зміна вкладки)";
+"Pop 当前导航栈、选中「%@」，再向该 Tab push 一个新的演示页" = "Pop поточного стека, вибір «%@», потім push нової демосторінки на цю вкладку";
+"Pop 当前导航栈到栈底，并选中「%@」（index %@），无动画" = "Pop поточного стека до кореня й вибір «%@» (індекс %@) без анімації";
+"Push To 另一个 CYLFlatDesignTabBarController（另一个 PlusButton）" = "Push в інший CYLFlatDesignTabBarController (інша кнопка «плюс»)";
+"Push To 系统 UITabBarController（另一个 PlusButton）" = "Push у системний UITabBarController (інша кнопка «плюс»)";
+"Push 同一个 context 的 TabBarController（同一个 PlusButton 类）" = "Push TabBarController з тим самим context (той самий клас кнопки «плюс»)";
+"Push（防重复 Push / Push 或 Pop）" = "Push (без подвійного push / push або pop)";
+"Red dot" = "Червона крапка";
+"Red dot radius" = "Радіус червоної крапки";
+"Right to left once" = "Одноразово справа наліво";
+"Rolling once" = "Одноразове прокручування";
+"Rotation (forever)" = "Обертання (безперервно)";
+"Scale (forever)" = "Масштабування (безперервно)";
+"Scale once" = "Одноразове масштабування";
+"Scale ×3" = "Масштабування ×3";
+"Shake (forever)" = "Струс (безперервно)";
+"Shake ×3 (cyl_shakeAnimationRepeatTimes)" = "Струс ×3 (cyl_shakeAnimationRepeatTimes)";
+"Shake, stops with Reduce Motion" = "Струс, зупиняється з «Зменшити рух»";
+"Show / hide CYLFlatDesignTabBar" = "Показати / сховати CYLFlatDesignTabBar";
+"Spring (forever)" = "Пружина (безперервно)";
+"Spring once" = "Одноразова пружина";
+"Swap icons" = "Поміняти значки";
+"Switch Style 切换样式" = "Змінити стиль";
+"Top left" = "Ліворуч угорі";
+"cyl_pop / cyl_push 系列方法演示" = "Демо методів cyl_pop / cyl_push";
+"cyl_pop / cyl_push（第 %@ 层）" = "cyl_pop / cyl_push (рівень %@)";
+"cyl_pushOrPopToViewController:（切换 Tab 后 Push）" = "cyl_pushOrPopToViewController: (push після зміни вкладки)";
+"cyl_pushOrPopToViewController:（栈中有同类型时 Pop）" = "cyl_pushOrPopToViewController: (pop, якщо у стеку той самий тип)";
+"cyl_pushViewController:（不同类型）" = "cyl_pushViewController: (інший тип)";
+"cyl_pushViewController:（与栈顶同类型）" = "cyl_pushViewController: (той самий тип, що й верхня сторінка)";
+"hot" = "популярне";
+"new" = "нове";
+"push 一个不同类型的页面，正常 push" = "Push сторінки іншого типу працює як зазвичай";
+"pushViewController:animated:（普通 push）" = "pushViewController:animated: (звичайний push)";
+"…AtIndex:99（无效 index）" = "…AtIndex:99 (неприпустимий індекс)";
+"不存在" = "Немає";
+"主页" = "Головна";
+"健康" = "Здоровʼя";
+"关闭" = "Закрити";
+"再 push 一层演示页，用来加深导航栈" = "Push ще однієї демосторінки, щоб поглибити стек";
+"发布" = "Опублікувати";
+"取消" = "Скасувати";
+"另一个类型的页面" = "Сторінка іншого типу";
+"同上，并在 completion 中向该 Tab push 一个新的演示页" = "Як вище, а в completion push нової демосторінки на цю вкладку";
+"同上，选中「%@」（index 1），带 pop 动画" = "Як вище, вибір «%@» (індекс 1) з анімацією pop";
+"同城" = "Поруч";
+"和系统 UITabBar 比较" = "Порівняти із системним UITabBar";
+"已忽略：栈顶已是同类型页面" = "Пропущено: верхня сторінка вже того самого типу";
+"我是第%ld行" = "Рядок %ld";
+"我的" = "Я";
+"房间" = "Кімната";
+"拍摄" = "Зняти";
+"改变 CYLFlatDesignTabBar 高度" = "Змінити висоту CYLFlatDesignTabBar";
+"新消息" = "Нове";
+"朋友圈" = "Моменти";
+"栈中已有演示页时，Pop 回最早的那个；否则 push 一个新的演示页" = "Якщо у стеку є демосторінка, pop до найпершої; інакше push нової";
+"栈顶已经是演示页，push 另一个演示页会被忽略，防止重复 push" = "Верхня сторінка вже є демосторінкою, тож наступний push ігнорується, щоб уникнути дублювання";
+"消息" = "Повідомлення";
+"点击屏幕可跳转到“我的”，执行testPush" = "Торкніться екрана, щоб перейти до «Я» (testPush)";
+"菜单" = "Меню";
+"设置 CYLFlatDesignTabBarItem 背景色" = "Задати колір тла CYLFlatDesignTabBarItem";
+"设置 backgroundImage" = "Задати backgroundImage";
+"设置 barTintColor" = "Задати barTintColor";
+"设置 items" = "Задати items";
+"设置 shadowImage" = "Задати shadowImage";
+"设置 tintColor" = "Задати tintColor";
+"设置 清空" = "Очистити налаштування";
+"跳过" = "Пропустити";
+"返回 nil：不 pop、不切换 Tab" = "Повертає nil: без pop, без зміни вкладки";
+"返回值：%@" = "Повернене значення: %@";
+"选中" = "Вибрано";
+"选中「%@」，并在 completion 中向该 Tab push 一个新的演示页" = "Вибрати «%@», а в completion push нової демосторінки на цю вкладку";
+"选中第一个类型为 %@ 的 Tab（「%@」，index %@）" = "Вибрати першу вкладку типу %@ («%@», індекс %@)";
+"通讯录" = "Контакти";
+"首页" = "Головна";
+"首页(%@)" = "Головна (%@)";
+"鱼塘" = "Ставок";
+"（扁平）" = " (пласкі)";
+"（液态）" = " (рідке скло)";
+"强制切换到同城" = "Примусово перейти до «Поруч»";
+"强制切换到发布" = "Примусово перейти до «Опублікувати»";
+"语言" = "Мова";
+"点击切换语言" = "Торкніться, щоб змінити мову";
+"跟随系统" = "Як у системі";
+"有新内容" = "Новий вміст";
+"%@ 条新消息" = "Нових повідомлень: %@";
+"加号按钮" = "Кнопка «плюс»";
+"模拟内存警告" = "Змоделювати нестачу пам’яті";
+"卸载未选中的 Tab，切换时重新加载" = "Вивантажує невибрані вкладки; вони завантажаться знову при виборі";
+"内存警告" = "Нестача пам’яті";
+"不在 CYLTabBarController 中，没有可卸载的 Tab。" = "Не в CYLTabBarController: немає вкладок для вивантаження.";
+"unloadsUnselectedViewsOnMemoryWarning = NO，未卸载任何 Tab。" = "unloadsUnselectedViewsOnMemoryWarning = NO: жодну вкладку не вивантажено.";
+"未加载" = "не завантажено";
+"已卸载" = "вивантажено";
+"保留：当前选中" = "залишено: вибрано";
+"保留：shouldUnload 返回 NO" = "залишено: shouldUnload повернув NO";
+"保留" = "залишено";
+"选中标识为「%@」的 Tab（「%@」，index %@）" = "Вибір вкладки з ідентифікатором «%@» («%@», індекс %@)";
+"Pop 当前导航栈、选中标识为「%@」的 Tab，再向该 Tab push 一个新的演示页" = "Pop поточного стеку, вибір вкладки з ідентифікатором «%@», потім push нової демо-сторінки у цю вкладку";
+"同上，选中标识为「%@」的 Tab（「%@」），带 pop 动画" = "Як вище, вибір вкладки з ідентифікатором «%@» («%@») з анімацією pop";
+"已购课程" = "Придбані курси";
+"理财" = "Фінанси";
+"行情" = "Ринки";
+"交易" = "Торгівля";
+"资讯" = "Новини";
+"更换 Tab 标题" = "Змінити назву вкладки";
+"原地更换当前页 Tab 的标题，再点恢复" = "Змінює назву вкладки цієї сторінки на місці; торкніться ще раз, щоб відновити";
+"切换 Tab 图标" = "Змінити значок вкладки";
+"用自定义视图替换当前页 Tab 的图标，再点恢复" = "Показує власне подання як значок вкладки; торкніться ще раз, щоб відновити";
+"下载网络图标" = "Завантажити значок з мережі";
+"从网络下载当前页 Tab 的图标（带缓存），再点恢复" = "Завантажує значок вкладки з мережі (з кешем); торкніться ще раз, щоб відновити";
+"批量下载网络图标" = "Змінити всі мережеві значки";
+"下载并更新所有 Tab 的图标，再点恢复" = "Завантажує й оновлює значки всіх вкладок; торкніться ще раз, щоб відновити";
+"批量使用本地图标" = "Змінити всі локальні значки";
+"用本地图片（图片名、文件路径、UIImage、文件 URL）更新所有 Tab 的图标，再点恢复" = "Оновлює значки всіх вкладок локальними зображеннями (назва, шлях, UIImage, URL файлу); торкніться ще раз, щоб відновити";
+"GIF 动图图标" = "Значок GIF";
+"当前页 Tab 显示 GIF 动图，再点恢复" = "Показує анімований GIF як значок вкладки; торкніться ще раз, щоб відновити";
+"批量更换标题" = "Змінити всі назви";
+"一次更新所有 Tab 的标题，再点恢复" = "Оновлює назви всіх вкладок одразу; торкніться ще раз, щоб відновити";
+"替换相邻 Tab 的页面" = "Замінити сусідні вкладки";
+"把当前 Tab 两侧的 Tab 换成其他页面（issue #481），再点恢复" = "Показує інші сторінки у вкладках з обох боків (issue #481); торкніться ще раз, щоб відновити";
+"替换页 %@" = "Замінна сторінка %@";
+"标题偏移（titlePositionAdjustment）" = "Зсув заголовка (titlePositionAdjustment)";
+"点击切换所有 Tab 标题的垂直偏移，当前：%@" = "Торкніться, щоб перемкнути вертикальний зсув заголовків усіх вкладок, поточний: %@";
+"standardAppearance 主题（液态玻璃与扁平样式共用）" = "Тема standardAppearance (спільна для Liquid Glass і FlatDesign)";
+"点击切换 tabBar.standardAppearance，当前：%@" = "Торкніться, щоб перемкнути tabBar.standardAppearance, поточна: %@";
+"原始" = "Початкова";
+"深色" = "Темна";
+"居中胶囊" = "Капсула по центру";
+"绿色描边" = "Зелена лінія";
+"登录状态：已登录" = "Стан входу: вхід виконано";
+"登录状态：未登录" = "Стан входу: вхід не виконано";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。未登录时点击「%@」会先弹出登录页，登录后自动切换到该 Tab；已登录时直接切换。" = "Увімкнений перемикач — вхід виконано, вимкнений — вхід не виконано (зберігається локально). Без входу торкання «%@» спочатку покаже екран входу, а після входу відкриє цю вкладку; після входу перемикання відбувається одразу.";
+"打开开关表示已登录，关闭表示未登录（已缓存到本地）。当前没有需要登录的 Tab。" = "Увімкнений перемикач — вхід виконано, вимкнений — вхід не виконано (зберігається локально). Немає вкладок, що потребують входу.";
+"需要登录" = "Потрібен вхід";
+"「%@」需要登录后才能查看" = "Увійдіть, щоб переглянути «%@»";
+"登录" = "Увійти";
+"、" = ", ";
+"UINavigationController+CYLFlatDesignTabBarPrivate：是否连续 pop 操作？这可能会出问题!" = "UINavigationController+CYLFlatDesignTabBarPrivate: кілька операцій pop поспіль? Це може спричинити проблеми!";
+"[DEBUG INFO] 如果 CYLTabBarController 的子控制器个数是奇数，你必须在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] Якщо кількість дочірніх контролерів CYLTabBarController непарна, потрібно реалізувати `+indexOfPlusButtonInTabBar` у власному класі plusButton, щоб задати положення plusButton.";
+"[DEBUG INFO] 如果你想使用 PlusChildViewController 样式，你必须同时在你自定义的 plusButton 中实现 `+indexOfPlusButtonInTabBar`，来指定 plusButton 的位置。" = "[DEBUG INFO] Щоб використовувати PlusChildViewController, потрібно також реалізувати `+indexOfPlusButtonInTabBar` у власному класі plusButton, щоб задати положення plusButton.";
+"[DEBUG] 设置 tabBarItemsAttributes 时，请确保元素个数与控制器的个数相同，并在 `-setViewControllers:` 之前设置。" = "[DEBUG] Під час встановлення tabBarItemsAttributes переконайтеся, що кількість елементів збігається з кількістю контролерів, і встановлюйте його до виклику `-setViewControllers:`.";
+"不允许更改由 tabBarController 管理的 tabBar 的代理" = "Не можна змінити делегат панелі вкладок, якою керує tabBarController.";
+"我是第%@行" = "Рядок %@";
+"类：%@ 行：[%@] 方法：%@ 数据：%@" = "Клас: %@ Рядок: [%@] Метод: %@ Дані: %@";
+"系统TabBarController不支持" = "Не підтримується системним TabBarController";
+"需要登录的 Tab 被点击，但没有设置 cyl_loginHandler 或代理方法 -tabBarController:presentLoginForViewController:completion:。" = "Натиснуто вкладку, що потребує входу, але не задано ні cyl_loginHandler, ні -tabBarController:presentLoginForViewController:completion:.";
+"🔴类名与方法名：%@（在第%@行）, KVC failed：%@" = "🔴 Клас і метод: %@ (рядок %@), помилка KVC: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@" = "🔴 Клас і метод: %@ (рядок %@), опис: %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@: reason %@" = "🔴 Клас і метод: %@ (рядок %@), опис: %@: причина %@";
+"🔴类名与方法名：%@（在第%@行）, 描述：%@，[DEBUG] 请确保你的 CYLTabBarController 子类在 viewDidLoad 中调用了 `super.viewDidLoad()`，且放在最后一行，否则 CYLTabBar 的 KVC 设置会失败。" = "🔴 Клас і метод: %@ (рядок %@), опис: %@. [DEBUG] Переконайтеся, що ваш підклас CYLTabBarController викликає `super.viewDidLoad()` останнім рядком у `viewDidLoad`; інакше налаштування KVC для CYLTabBar завершиться помилкою.";
+"🔴类名与方法名：%@（在第%@行）, 描述：index%@ title%@" = "🔴 Клас і метод: %@ (рядок %@), опис: індекс %@ заголовок %@";
+"暂无数据" = "Немає даних";
+"网络连接已断开" = "Мережеве з’єднання втрачено";
+
+/* Issue #91: plus button touchable area demo row. */
+"PlusButton 点击范围（issue #91）" = "Область натискання PlusButton (issue #91)";
+"打开开关以半透明红色显示可点击区域，关闭恢复正常；拖动滑块按倍数扩大点击范围，当前：%@ 倍" = "Увімкніть перемикач, щоб показати область натискання напівпрозорим червоним, вимкніть для звичайного вигляду; повзунок збільшує область у рази. Зараз: %@x";
+"当前 TabBar 没有 PlusButton" = "На цій панелі вкладок немає PlusButton";
+
+/* Issue #202: plus button with a tappable X subview demo. */
+"子控件" = "Підподання";
+"Push 新 context 的 TabBarController（PlusButton 带可点击的 X 子按钮，issue #202）" = "Показати TabBarController з новим контекстом (PlusButton з натискним підподанням X, issue #202)";
+"点击 PlusButton 右上角的 X：X 随机改变颜色，PlusButton 不响应" = "Торкніться X у правому верхньому куті PlusButton: X змінює колір на випадковий, PlusButton не реагує";
+
+/* FIX: issue #433 — the selected title of the demo Home tab. */
+"刷新" = "Оновити";
+
+/* Issue #515: selectedIndex and the plus button demo row. */
+"selectedIndex 与 PlusButton（issue #515）" = "selectedIndex і PlusButton (issue #515)";
+"点击切换到下一个 Tab。不含 PlusButton 的下标：%1$@，selectedIndex：%2$@，当前：%3$@" = "Торкніться, щоб вибрати наступну вкладку. Індекс без PlusButton: %1$@, selectedIndex: %2$@, зараз: %3$@";
+
+/* Issue #535: tap animation, long press and swipe demo rows. */
+"放大再缩小" = "Збільшити й зменшити";
+"从小放大" = "Наближення";
+"弹性" = "Відскок";
+"弹性 + 烟花" = "Відскок + феєрверк";
+"旋转" = "Обертання";
+"翻转" = "Перевертання";
+"飘散" = "Розвіювання";
+"无" = "Немає";
+"Tab 点击动画（issue #535）" = "Анімація натискання вкладок (issue #535)";
+"点击切换 Tab 与 PlusButton 的点击动画，当前：%@" = "Торкніться, щоб змінити анімацію натискання вкладок і PlusButton. Зараз: %@";
+"长按了「%@」" = "Довге натискання на «%@»";
+"左右滑动切换 Tab（issue #535）" = "Перемикання вкладок гортанням (issue #535)";
+"长按 Tab（issue #535）" = "Довге натискання на вкладки (issue #535)";
+"打开开关后在页面上左右滑动，切换到下一个或上一个 Tab。" = "Увімкніть перемикач і гортайте сторінку ліворуч або праворуч, щоб перейти до наступної чи попередньої вкладки.";
+"打开开关后长按任意 Tab 或 PlusButton，会弹出该按钮的标识。" = "Увімкніть перемикач і довго натисніть будь-яку вкладку або PlusButton, щоб побачити її ідентифікатор.";
+
+/* Issue #535: more demo rows (outside bounds, bundle images, navigation bar, slide transition). */
+"旋转（仅当前 Tab：viewController.cyl_tabButtonAnimation）" = "Обертання (лише ця вкладка: viewController.cyl_tabButtonAnimation)";
+"逐帧 + 烟花（所有 Tab：cyl_defaultTabButtonAnimation）" = "Кадри + феєрверк (усі вкладки: cyl_defaultTabButtonAnimation)";
+"超出父视图响应点击（issue #535）" = "Реакція поза батьківським поданням (issue #535)";
+"打开开关后，点击灰色方框外的按钮部分也能响应；点击会播放放大再缩小动画。已点击：%@ 次" = "Коли перемикач увімкнено, реагує й частина кнопки поза сірим прямокутником; кожне натискання запускає анімацію масштабу. Натискань: %@";
+"已找到" = "Знайдено";
+"未找到（use_frameworks 时资源包位于 framework 中）" = "Не знайдено (з use_frameworks пакет ресурсів розташований у framework)";
+"从 bundle 加载图片（issue #535）" = "Завантаження зображень із bundle (issue #535)";
+"左侧图片由 CYLImageInBundle 从资源包读取（不缓存）。主 bundle 中的 CYLBundleImage：%@" = "Зображення ліворуч прочитано з пакета ресурсів за допомогою CYLImageInBundle (без кешу). CYLBundleImage в основному bundle: %@";
+"这是一个普通的 UIViewController，没有继承 CYLBaseViewController。导航栏已隐藏。" = "Це звичайний UIViewController, що не успадковує CYLBaseViewController. Панель навігації приховано.";
+"不继承基类隐藏导航栏（issue #535）" = "Приховати панель навігації без базового класу (issue #535)";
+"打开开关即设置 cyl_automaticNavigationSettingEnabled；点击该行 push 一个普通 UIViewController，它设置了 cyl_navigationBarHidden 与 cyl_hidesAncestorNavigationBars。" = "Перемикач задає cyl_automaticNavigationSettingEnabled; торкніться рядка, щоб відкрити звичайний UIViewController, який задає cyl_navigationBarHidden і cyl_hidesAncestorNavigationBars.";
+"页面 %@" = "Сторінка %@";
+"滑动转场（CYLTabBarSlideTransitionAnimator）" = "Перехід зсувом (CYLTabBarSlideTransitionAnimator)";
+"点击打开一个系统 UITabBarController：点击 Tab 或在页面上左右拖动，页面跟随手指滑动切换。" = "Торкніться, щоб відкрити системний UITabBarController: торкніться вкладки або потягніть сторінку ліворуч чи праворуч, і сторінка рухатиметься за пальцем.";
+
+/* Issue #13: minimize / hide the tab bar on scroll demo row. */
+"滚动时缩小 / 隐藏 TabBar（issue #13）" = "Згортати / приховувати TabBar під час прокручування (issue #13)";
+"点击切换滚动行为。当前：%@。液态玻璃（iOS 26+）由系统缩小 TabBar；扁平样式与经典样式（iOS 25 及以前、iOS 26 UI 兼容模式）隐藏 TabBar。" = "Торкніться, щоб змінити поведінку під час прокручування. Зараз: %@. Liquid Glass (iOS 26+): система згортає TabBar; FlatDesign і класичний стиль (iOS 25 і раніше, режим сумісності інтерфейсу iOS 26): TabBar приховується.";
+"当前 TabBar 样式不支持：仅扁平样式（CYLFlatDesignTabBar）支持" = "Не підтримується цим стилем панелі: лише FlatDesign (CYLFlatDesignTabBar)";
+"当前 TabBar 样式不支持" = "Не підтримується цим стилем панелі";
+"该功能需要扁平样式的 TabBarItem（CYLFlatDesignTabBarItem）。液态玻璃与经典样式的 TabBarItem 由系统绘制，不支持修改布局与背景色。" = "Потрібні вкладки FlatDesign (CYLFlatDesignTabBarItem). У Liquid Glass і класичному стилі вкладки малює система, тож їхнє розташування й колір тла змінити не можна.";
+"通用" = "Загальні";
+"TabBar 外观" = "Вигляд панелі вкладок";
+"原地更新 Tab" = "Оновлення вкладок на місці";
+"Tab 页面、选中与登录" = "Сторінки, вибір і вхід";
+"跳转与对比" = "Навігація та порівняння";
+"角标" = "Бейджі";
+"液态玻璃不支持：TabBar 高度由系统决定（扁平样式与经典样式支持）" = "Не підтримується в Liquid Glass: висоту панелі задає система (FlatDesign і класичний стиль підтримують)";
+"从配置文件创建 TabBarController" = "Створити TabBarController з файлу конфігурації";
+"一个文件生成整个 TabBar：可选 JSON、YAML、TOML、plist、XML、INI 等格式，或从网络 URL 加载。" = "Один файл створює всю панель вкладок: виберіть JSON, YAML, TOML, plist, XML, INI та інші формати або завантажте за URL.";
+"选择配置文件" = "Виберіть файл конфігурації";
+"从网络 URL 加载" = "Завантажити за URL";
+"无法创建 TabBarController" = "Не вдалося створити TabBarController";
+"本页由配置文件 %@ 创建：" = "Цю сторінку створено з конфігурації %@:";
+"配置文件：模拟意外情况" = "Конфігурація: імітація збоїв";
+"已安全创建 TabBarController：%@ 个 Tab" = "TabBarController безпечно створено: вкладок — %@";
+"查看" = "Відкрити";
+
+/* Issue #13: scroll hiding simulation section. */
+"滚动隐藏：模拟意外情况（issue #13）" = "Приховування під час прокручування: імітація переривань (issue #13)";
+"点击后 1.5 秒触发。请先向下滚动隐藏 TabBar。预期：TabBar 立即恢复显示，惯性滚动不会再次隐藏。" = "Спрацьовує через 1,5 с після дотику. Спершу прокрутіть униз, щоб приховати TabBar. Очікується: TabBar одразу повертається, і інерція не приховує його знову.";
+"点击后 1.5 秒触发。预期：TabBar 的状态不因此改变（不会被隐藏，App 隐藏的也不会被显示）。" = "Спрацьовує через 1,5 с після дотику. Очікується: TabBar через це не змінюється (не приховується, а TabBar, прихований застосунком, не показується).";
+"选择一种意外情况，1.5 秒后触发。请先向下滚动隐藏 TabBar。" = "Виберіть переривання; воно спрацює через 1,5 с. Спершу прокрутіть униз, щоб приховати TabBar.";
+"手动操作：点击开启滚动隐藏，向下滚动隐藏 TabBar 后按标题操作。预期：TabBar 立即恢复显示。" = "Вручну: торкніться, щоб увімкнути приховування під час прокручування, прокрутіть униз, щоб приховати TabBar, і зробіть те, що вказано в заголовку. Очікується: TabBar одразу повертається.";
+"自动依次运行所有可自动化的模拟并报告通过 / 失败（约 2 分钟），结果同时打印到控制台。也可以用启动参数 -CYLScrollHideSelfTest YES 运行。" = "По черзі запускає всі автоматичні імітації та повідомляє пройдено / не пройдено (близько 2 хвилин), також у консолі. Можна запустити й аргументом запуску -CYLScrollHideSelfTest YES.";
+/* Issue #216: theme switching (skins) demo. */
+"换肤" = "Скін";
+"换肤（主题，issue #216）" = "Скін (тема, issue #216)";
+"点击选择主题：TabBar 的背景、图标与文字颜色原地切换，所有 TabBar 样式均适用。当前：%@" = "Торкніться, щоб вибрати тему: фон, значки й кольори тексту TabBar змінюються на місці в усіх стилях TabBar. Зараз: %@";
+"选择主题" = "Виберіть тему";
+"默认" = "За замовчуванням";
+"西柚" = "Грейпфрут";
+"青草" = "Трава";
+"玫瑰粉" = "Рожева троянда";
+"春节" = "Свято Весни";
+"跟随系统深色模式" = "Дотримуватися темного режиму системи";
+"默认点击声" = "Стандартне клацання";
+"中等触感反馈" = "Середній тактильний відгук";
+"无需继承基类与工具方法" = "Без базового класу та утиліти";
+"切换到上一个 / 下一个 Tab（issue #535）" = "Попередня / наступна вкладка (issue #535)";
+"弱引用：存活时取到 %@，释放后为 nil %@。从 %@ 找到选中的 Tab 按钮：%@" = "Слабке посилання: отримано за життя %@, nil після звільнення %@. Від %@ до кнопки вибраної вкладки: %@";
+"点击声 + 触感反馈" = "Клацання + відгук";
+"弹性 + 星星烟花（CYLTabButtonBounceAnimation.fireworksImage）" = "Пружина + зоряний феєрверк (CYLTabButtonBounceAnimation.fireworksImage)";
+"点击右侧箭头调用 cyl_switchToAdjacentTabWithStep:-1 / 1，与滑动相同会跳过 PlusButton 并检查登录。上次返回：%@" = "Торкніться стрілок праворуч, щоб викликати cyl_switchToAdjacentTabWithStep:-1 / 1. Як і свайп, пропускає PlusButton і перевіряє вхід. Останній результат: %@";
+"点击切换，然后点击任意 Tab 或 PlusButton 试听。触感反馈只在真机上振动。当前：%@" = "Торкніться, щоб перемкнути, потім торкніться будь-якої вкладки або PlusButton, щоб почути. Тактильний відгук працює лише на справжньому пристрої. Зараз: %@";
+"点击运行：cyl_setWeakAssociatedObject:forKey: 在对象释放后返回 nil；cyl_nearestControlBelowView: 从选中 Tab 的图标找到它的按钮。" = "Торкніться, щоб запустити: cyl_setWeakAssociatedObject:forKey: повертає nil після звільнення об’єкта; cyl_nearestControlBelowView: знаходить кнопку вибраної вкладки за її значком.";
+"点击切换。cyl_tabBarItemLongPressDuration：%@ 秒，cyl_tabButtonLongPressMinimumDuration：%@ 秒，cyl_tabBarItemDoubleTapInterval：%@ 秒" = "Торкніться, щоб перемкнути. cyl_tabBarItemLongPressDuration: %@ с, cyl_tabButtonLongPressMinimumDuration: %@ с, cyl_tabBarItemDoubleTapInterval: %@ с";
+"自定义音频文件（cyl_tabButtonTapSoundURL）" = "Власний звуковий файл (cyl_tabButtonTapSoundURL)";
+"向上卷页，取消选中无动画（CYLTabButtonFlipAnimation.direction = 5）" = "Загин угору, без анімації зняття вибору (CYLTabButtonFlipAnimation.direction = 5)";
+"慢速放大再缩小（CYLTabButtonScaleAnimation.duration = 1.2）" = "Повільне збільшення та зменшення (CYLTabButtonScaleAnimation.duration = 1.2)";
+"慢速从小放大（CYLTabButtonZoomInAnimation.duration = 1.2）" = "Повільне наближення (CYLTabButtonZoomInAnimation.duration = 1.2)";
+"CYLUtils 弱引用关联对象与查找按钮（issue #535）" = "CYLUtils: слабкі пов’язані об’єкти та пошук кнопки (issue #535)";
+"长按时长与双击间隔（issue #535 / #152）" = "Тривалість довгого натискання та інтервал подвійного дотику (issue #535 / #152)";
+"Tab 交互" = "Взаємодія з вкладками";
+"Tab 点击声音与触感反馈（issue #535）" = "Звук і відгук під час натискання вкладок (issue #535)";
+"轻触感反馈" = "Легкий тактильний відгук";
+"重触感反馈" = "Сильний тактильний відгук";
+"长按（#152）" = "Довге натискання (#152)";
+"播放 / 停止" = "Відтворити / Зупинити";
+
+/* Issue #216: the holiday skins and the theme list section. */
+"圣诞节" = "Різдво";
+"万圣节" = "Гелловін";
+"情人节" = "День святого Валентина";
+"中秋节" = "Свято середини осені";
+"复活节" = "Великдень";
+"新年" = "Новий рік";
+"夏日" = "Літо";
+"生日" = "День народження";
+"太空" = "Космос";
+"海洋" = "Океан";
+"换肤：节日与配色主题（%@ 种）" = "Скіни: свята й кольори (%@)";
+"节日图标与配色" = "Святкові значки й кольори";
+"仅配色" = "Лише кольори";
+/* Issue #535 demo: the button that sticks out of its superview. */
+"点我" = "Торкнись";
+"两个 TabBar 使用同一份配置，各自的注册表把相同的页面 ID 对应到不同页面。" = "Дві панелі вкладок використовують одну конфігурацію; реєстр кожної зіставляє однакові ID сторінок різним сторінкам.";
+"两个 TabBar，同一个页面 ID" = "Дві панелі вкладок, один ID сторінки";
+
+/* A plus button whose image is set later (demo row). */
+"加载图片" = "Завантажити зображення";
+"替换为更大的图片" = "Замінити більшим зображенням";
+"移除图片" = "Видалити зображення";
+"加载背景图片" = "Завантажити фонове зображення";
+"2 秒后：%@" = "Через 2 секунди: %@";
+"PlusButton 图片之后才加载" = "Зображення PlusButton завантажується пізніше";
+"点击选择场景，push 一个 TabBarController：PlusButton 创建时没有图片，2 秒后加载、替换、移除图片或加载背景图片；最终布局应与启动时就有图片一致。" = "Торкніться, щоб вибрати сценарій і відкрити контролер панелі вкладок: спершу PlusButton не має зображення; через 2 секунди зображення завантажується, замінюється чи видаляється, або завантажується фонове зображення. Результат має збігатися із зображенням, заданим під час запуску.";
+"对照：启动时即有图片" = "Порівняння: зображення під час запуску";
+"对照：启动时即有更大的图片" = "Порівняння: більше зображення під час запуску";
+"对照：启动时即有背景图片" = "Порівняння: фонове зображення під час запуску";
+
+/* Tab bar gallery demo (#758). */
+"点击返回或关闭" = "Торкніться, щоб повернутися чи закрити";
+"详情" = "Докладно";
+"拍照" = "Зробити фото";
+"从相册选择" = "Вибрати з альбому";
+"设置" = "Параметри";
+"关于我们" = "Про нас";
+"示例" = "Приклад";
+"撰写" = "Написати";
+"好" = "OK";
+"编辑更多" = "Змінити «Більше»";
+"新版本" = "Нова версія";
+"打开 TabBar 场景展示" = "Відкрити галерею панелей вкладок";
+"每个场景都是用公开 API 构建的 TabBar：样式、动画、提醒、Lottie 以及较新的 Tab API" = "Кожна сцена — це панель вкладок на публічному API: стилі, анімації, нагадування, Lottie та нові API вкладок";
+"TabBar 场景展示" = "Галерея панелей вкладок";
+
+/* Issue #13 demo: the context menu action that copies a row's title. */
+"复制" = "Копіювати";
+/* Issue #13 demo: the row that expands the collapsed list of scroll hiding simulations; %@ is their count. */
+"展开全部 %@ 个模拟" = "Показати всі симуляції (%@)";
+/* Issue #13 demo: the row that collapses the list of scroll hiding simulations. */
+"收起模拟列表" = "Згорнути список симуляцій";
+/* Configuration demo: the tabs that got no page (docs/Tab-Page-Registry.md). */
+"跳过 %1$@ 个 Tab：%2$@" = "Пропущено вкладок: %1$@ — %2$@";
+
+/* Issue #216: the network skin (icons downloaded from the network, titles, colors). */
+"网络图标" = "Мережеві значки";
+"网络图标、标题与配色" = "Мережеві значки, заголовки й кольори";
+/* The settings group of the configuration file rows (docs/Configuration-File.md). */
+"配置文件" = "Файл конфігурації";
