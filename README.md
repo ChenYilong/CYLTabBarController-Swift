@@ -6,7 +6,7 @@ to a project downloads a few megabytes, not the whole repository (see [issue 826
 Do not edit it: every file is replaced when the mirror is synced (`scripts/sync-spm-mirror.sh` in the source repository).
 Issues and pull requests belong to the source repository.
 
-This copy: branch `master`, source commit `960dc211d829d540e5249cf13b6e8ec1b24fbca2`.
+This copy: branch `feat/harmony-animated-item-engines`, source commit `b091e8bdb51bb6a3e6421aa1df5141fe882fd15b`.
 
 ```swift
 dependencies: [
