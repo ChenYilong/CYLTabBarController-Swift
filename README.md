@@ -6,19 +6,15 @@ to a project downloads a few megabytes, not the whole repository (see [issue 826
 Do not edit it: every file is replaced when the mirror is synced (`scripts/sync-spm-mirror.sh` in the source repository).
 Issues and pull requests belong to the source repository.
 
-This copy: branch `master`, source commit `960dc211d829d540e5249cf13b6e8ec1b24fbca2`.
+This copy: branch `master`, source commit `960dc211d829d540e5249cf13b6e8ec1b24fbca2`. Products of this branch: CYLTabBarController.
 
 ```swift
 dependencies: [
-    // The tab bar with the Lottie animation player (the default):
     .package(url: "https://github.com/ChenYilong/CYLTabBarController-Swift.git", branch: "master"),
-    // No animation library at all (lottie-spm is neither downloaded nor linked):
-    // .package(url: "https://github.com/ChenYilong/CYLTabBarController-Swift.git", branch: "master", traits: []),
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
         .product(name: "CYLTabBarController", package: "CYLTabBarController-Swift"),
-        // Or only a component: CYLAnimatedItem (import CYLAnimatedItemViews), CYLBadge, CYLUtilsKit.
     ]),
 ]
 ```
