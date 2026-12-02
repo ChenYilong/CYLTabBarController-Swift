@@ -6,7 +6,7 @@ to a project downloads a few megabytes, not the whole repository (see [issue 826
 Do not edit it: every file is replaced when the mirror is synced (`scripts/sync-spm-mirror.sh` in the source repository).
 Issues and pull requests belong to the source repository.
 
-This copy: branch `feat/harmony-animated-item-engines`, source commit `543073dea530c583786193a054b4fef2c52d991b`. Products of this branch: CYLTabBarController, CYLAnimatedItem, CYLUtilsKit, CYLBadge.
+This copy: branch `feat/harmony-animated-item-engines`, source commit `6e0b6d014c4c6193ac4690d460687c42c272b129`. Products of this branch: CYLTabBarController, CYLAnimatedItem, CYLUtilsKit, CYLBadge.
 
 ```swift
 dependencies: [
