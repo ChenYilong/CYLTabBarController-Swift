@@ -6,11 +6,13 @@ to a project downloads a few megabytes, not the whole repository (see [issue 826
 Do not edit it: every file is replaced when the mirror is synced (`scripts/sync-spm-mirror.sh` in the source repository).
 Issues and pull requests belong to the source repository.
 
-This copy: branch `master`, source commit `960dc211d829d540e5249cf13b6e8ec1b24fbca2`. Products of this branch: CYLTabBarController.
+This copy: branch `master`, source commit `4f5f8d5df44cb64f52565ed91233f00ef3c4dbc9`. Products of this branch: CYLTabBarController, CYLAnimatedItem, CYLUtilsKit, CYLBadge.
 
 ```swift
 dependencies: [
     .package(url: "https://github.com/ChenYilong/CYLTabBarController-Swift.git", branch: "master"),
+    No animation library at all (lottie-spm is neither downloaded nor linked):
+    // .package(url: "https://github.com/ChenYilong/CYLTabBarController-Swift.git", branch: "master", traits: []),
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
@@ -19,6 +21,6 @@ targets: [
 ]
 ```
 
-Products, traits and what each one downloads: see
+Traits of this branch: Lottie, Rive, PAG, SVGA (on by default: Lottie); `traits: []` switches all of them off, and naming a trait replaces the defaults. Products, traits and what each one downloads: see
 [Swift package: on-demand engines](https://github.com/ChenYilong/CYLTabBarController/blob/master/docs/Swift-Package-On-Demand-Engines.md)
 in the source repository. iOS 15 or later is required.
