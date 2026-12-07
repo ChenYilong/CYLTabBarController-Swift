@@ -6,7 +6,7 @@ to a project downloads a few megabytes, not the whole repository (see [issue 826
 Do not edit it: every file is replaced when the mirror is synced (`scripts/sync-spm-mirror.sh` in the source repository).
 Issues and pull requests belong to the source repository.
 
-This copy: branch `master`, source commit `538de0766e05e833ce191d275f4091f963858d63`. Products of this branch: CYLTabBarController, CYLAnimatedItem, CYLUtilsKit, CYLBadge.
+This copy: branch `master`, source commit `4e9c4769cc5ae1372f49cd6db91828ecd0640870`. Products of this branch: CYLTabBarController, CYLAnimatedItem, CYLUtilsKit, CYLBadge.
 
 ```swift
 dependencies: [
