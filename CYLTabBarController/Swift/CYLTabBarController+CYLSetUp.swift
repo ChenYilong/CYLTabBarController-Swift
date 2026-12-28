@@ -48,6 +48,21 @@ extension CYLTabBarController {
         return { block($0, $1) }
     }
 
+    /**
+     * [EN] The plus button's action block of a configuration. As the page provider: a block that Objective-C, React Native, Flutter
+     *      or `CYLTabBarHostView` puts in the dictionary is an `NSBlock`, which `as? (CYLPlusButton) -> Void` cannot convert (the
+     *      action was silently dropped), so it is reinterpreted as the block it is.
+     * [CN] 配置中 PlusButton 的回调 block。与页面提供者相同：Objective-C、React Native、Flutter 或 `CYLTabBarHostView` 放入字典的 block 是 `NSBlock`，
+     *      `as? (CYLPlusButton) -> Void` 无法转换（回调会被悄悄丢弃），因此按它实际的 block 类型重新解释。
+     */
+    private static func cylPlusButtonAction(_ value: Any?) -> ((CYLPlusButton) -> Void)? {
+        guard let object = value as AnyObject?, let blockClass = NSClassFromString("NSBlock"), object.isKind(of: blockClass) else {
+            return value as? ((CYLPlusButton) -> Void)
+        }
+        let block = unsafeBitCast(object, to: (@convention(block) (CYLPlusButton) -> Void).self)
+        return { block($0) }
+    }
+
 /**
      * [EN] Sets the tab bar controller up from a configuration, in the order that matters: the style first (it decides how
      *      `viewControllers` is read), the tab bar, the context (the plus button lookup), the tabs (excluded ones are skipped and
@@ -108,7 +123,7 @@ extension CYLTabBarController {
                 }
             }
             CYLPlusButton.cyl_register(attributes: plusButtonAttributes,
-                                       action: normalized[cylTabBarControllerPlusButtonAction] as? ((CYLPlusButton) -> Void), context: context)
+                                       action: Self.cylPlusButtonAction(normalized[cylTabBarControllerPlusButtonAction]), context: context)
         }
 
         self.imageInsets = imageInsets
@@ -155,8 +170,12 @@ extension CYLTabBarController {
         }
         self.skippedTabs = (skippedTabs as? [CYLTabBarSkippedTab]) ?? []
         // [EN] Step 3, with the setter: after the style (the flat tab bar uses KVC). [CN] 步骤 3，必须用 setter：在样式之后（扁平 TabBar 使用 KVC）。
+        let badgePages = viewControllers ?? []
         self.viewControllers = viewControllers
         cylAdoptPendingPages()
+        // [EN] Badges from the configuration, once the tab buttons exist (PR #813, step 4). [CN] 配置中的角标，在 Tab 按钮创建后显示（PR #813 第 4 步）。
+        cylApplyConfigurationBadges(normalized, items: tabBarItemsAttributes, pages: badgePages,
+                                    plusButtonAttributes: normalized[cylTabBarControllerPlusButton] as? [String: Any])
         if let animationSpeed = normalized[cylTabBarControllerTabBarItemAnimationSpeed] as? NSNumber {
             tabBarItemAnimationSpeed = CGFloat(animationSpeed.doubleValue)
         }

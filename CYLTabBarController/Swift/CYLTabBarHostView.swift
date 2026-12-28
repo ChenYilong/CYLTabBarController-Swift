@@ -81,12 +81,14 @@ enum CYLTabBarHostSupport {
     static func showBadge(on target: CYLBadgeProtocol, _ attributes: [String: Any], animationType: CYLBadgeAnimationType) {
         let value = attributes[cylTabBarHostBadgeValue]
         let text = (value as? String) ?? (value as? NSNumber)?.stringValue ?? ""
-        // [EN] The one parser of CYLBadge (S7, docs/Animated-Item-Badge.md): colors, radius, offset, font, border and the rest, for a view. A page (not a view)
-        //      keeps the three keys it always read. Built on macOS, 2026-11-29.
-        // [CN] CYLBadge 唯一的解析函数（S7，docs/Animated-Item-Badge.md）：视图上的颜色、半径、偏移、字体、边框等。页面（不是视图）仍只读它一直读取的三个键。
-        //      已于 2026-11-29 在 macOS 上构建。
-        if let view = target as? UIView {
-            view.cylApplyBadgeAttributes(attributes)
+        // [EN] The one parser of CYLBadge (S7, docs/Animated-Item-Badge.md), on the view that holds the badge: for a page, its tab
+        //      button. Before PR #813 step 4 a page kept only color, radius and offset, so `textColor`, `maximumNumber`, `font` and the
+        //      rest never reached a tab's badge (host view and configuration alike). A page without a button view yet keeps those three.
+        // [CN] CYLBadge 唯一的解析函数（S7，docs/Animated-Item-Badge.md），作用在承载角标的视图上：页面为其 Tab 按钮。PR #813 第 4 步之前页面只保留颜色、
+        //      半径与偏移，`textColor`、`maximumNumber`、`font` 等从未作用到 Tab 角标（宿主视图与配置都如此）。尚无按钮视图的页面仍只保留这三项。
+        let badgeView = badgeView(of: target)
+        if let badgeView {
+            badgeView.cylApplyBadgeAttributes(attributes)
         } else {
             if let color = color(attributes[cylTabBarHostBadgeColor]) {
                 target.cyl_badgeBackgroundColor = color
@@ -113,6 +115,27 @@ enum CYLTabBarHostSupport {
         } else {
             target.cyl_showBadgeValue(text, animationType: animation)
         }
+        // [EN] The border belongs to the badge view, which exists only now. [CN] 边框属于角标视图，此时才存在。
+        if !text.isEmpty {
+            badgeView?.cylApplyBadgeAttributes(attributes)
+        }
+    }
+
+    /**
+     * [EN] The view that holds the badge of `target`: the view itself, or a page's tab button (through its item on Liquid Glass);
+     *      nil while the page has no laid-out button.
+     * [CN] 承载 `target` 角标的视图：视图本身，或页面的 Tab 按钮（液态玻璃下经由其 item）；页面尚无已布局的按钮时为 nil。
+     */
+    static func badgeView(of target: CYLBadgeProtocol) -> UIView? {
+        if let view = target as? UIView {
+            return view
+        }
+        guard let page = target as? UIViewController else { return nil }
+        var host = page.cyl_getActualBadgeSuperView()
+        if let item = host as? UITabBarItem {
+            host = item.cyl_getActualBadgeSuperView()
+        }
+        return host as? UIView
     }
 
     /**
@@ -254,7 +277,14 @@ open class CYLTabBarHostView: UIView {
         let resolver = imageResolver
         // [EN] Image loads can be slow (a dev server, a big file): never on the main queue. [CN] 图片加载可能较慢（开发服务器、大文件）：不在主队列进行。
         DispatchQueue.global(qos: .userInitiated).async { [weak self] in
-            let resolved = CYLTabBarHostView.configuration(withImagesOf: source, resolver: resolver)
+            // [EN] The routed file (`CYLTabBarControllerConfigurationRoute`, `CYLTabBarControllerManifestRoute`) first, so the tabs
+            //      and the plus button that only the file describes get their images, page IDs and tap action too. The route keys
+            //      are removed, so the controller does not read the file again.
+            // [CN] 先读取路由指向的文件（`CYLTabBarControllerConfigurationRoute`、`CYLTabBarControllerManifestRoute`），这样只在文件中描述的
+            //      Tab 与 PlusButton 也能得到图片、页面 ID 与点击操作。路由键会被移除，controller 不会再次读取该文件。
+            var routed = source
+            CYLConfigurationLocalization.applyRoutes(&routed)
+            let resolved = CYLTabBarHostView.configuration(withImagesOf: routed, resolver: resolver)
             DispatchQueue.main.async {
                 guard let self, generation == self.generation else { return }
                 self.pendingConfiguration = resolved
@@ -343,6 +373,10 @@ open class CYLTabBarHostView: UIView {
      * [EN] A `CYLBadgeAnimationType` raw value. [CN] `CYLBadgeAnimationType` 的原始值。
      */
     @objc open var badgeAnimationType = 0
+
+    /// [EN] The pages and the plus button this view has shown a badge on: only those, and tabs it is given a value for, are touched.
+    /// [CN] 本视图显示过角标的页面与 PlusButton：只处理这些对象以及有值的 Tab。
+    private let hostBadgedPages = NSHashTable<AnyObject>.weakObjects()
 
     @objc open var badgeAttributes: [Any]? {
         didSet { applyBadgeValues() }
@@ -543,6 +577,9 @@ open class CYLTabBarHostView: UIView {
     private var generation = 0
     /// [EN] The configuration with its images loaded, waiting for a window and a width. [CN] 已加载图片、等待 window 与宽度的配置。
     private var pendingConfiguration: [String: Any]?
+    /// [EN] The context this host gave its tab bar when the configuration names none; its plus button is removed with the host.
+    /// [CN] 配置未指定 context 时，本宿主为其 TabBar 生成的 context；其 PlusButton 随宿主一起移除。
+    private var generatedTabBarContext: String?
     /// [EN] The app's own configuration; the manifest's configuration is under it. [CN] App 自己的配置；清单的配置在它之下。
     private var appConfiguration: [String: Any]?
     /// [EN] The configuration of the manifest that was downloaded. [CN] 已下载清单的配置。
@@ -555,6 +592,8 @@ open class CYLTabBarHostView: UIView {
     private var loggedInSet = false
     private var currentLoggedIn = false
     private var currentSelectedIndex = -1
+    /** [EN] The plus button's identifier for `didSelectTab` (-1). [CN] `didSelectTab`（-1）中 PlusButton 的标识。 */
+    private var plusButtonIdentifier = ""
 
     override public init(frame: CGRect) {
         super.init(frame: frame)
@@ -571,6 +610,11 @@ open class CYLTabBarHostView: UIView {
         let prefix = relayKeyPrefix
         for name in Self.relayNames { CYLLifecycleCenter.cancelCallback(key: prefix + name) }
         removeTabBarController()
+        // [EN] The registration stays in a global registry; without this, a later host with the same context takes over its plus button.
+        // [CN] 登记保存在全局注册表中；不移除的话，之后使用同一 context 的宿主会接管它的 PlusButton。
+        if let generatedTabBarContext {
+            CYLPlusButton.remove(forTabBarContext: generatedTabBarContext)
+        }
     }
 
     // MARK: Images
@@ -656,7 +700,11 @@ open class CYLTabBarHostView: UIView {
         // [EN] Every tab bar keeps its own plus button: a context of its own unless the configuration gives one.
         // [CN] 每个 TabBar 保留自己的 PlusButton：配置没有给出 context 时使用自己的 context。
         if !(configuration[cylTabBarControllerContext] is String) {
-            configuration[cylTabBarControllerContext] = "CYLTabBarHostView-\(Unmanaged.passUnretained(self).toOpaque())"
+            // [EN] Unique, not the host's address: a freed host's address is reused, and the new host would take its plus button.
+            // [CN] 使用唯一值而不是宿主地址：已释放宿主的地址会被复用，新宿主会取到它的 PlusButton。
+            let context = generatedTabBarContext ?? "CYLTabBarHostView-\(UUID().uuidString)"
+            generatedTabBarContext = context
+            configuration[cylTabBarControllerContext] = context
         }
         // [EN] The pages belong to the host: each tab gets an empty, transparent one. [CN] 页面由宿主绘制：每个 Tab 得到一个透明的空页面。
         // [EN] `@convention(block)`: a plain Swift closure in a `[String: Any]` is not an Objective-C block for the controller.
@@ -668,9 +716,15 @@ open class CYLTabBarHostView: UIView {
         }
         configuration[cylTabBarControllerPageResolver] = resolver
         configuration[cylTabBarControllerPageLookupOrder] = [cylTabBarPageSourceResolver]
-        if configuration[cylTabBarControllerPlusButton] is [String: Any] {
+        if let plusButton = configuration[cylTabBarControllerPlusButton] as? [String: Any] {
             let action: @convention(block) (CYLPlusButton) -> Void = { [weak self] _ in self?.didTapPlusButton?() }
             configuration[cylTabBarControllerPlusButtonAction] = action
+            // [EN] Reported with index -1: `CYLTabBarItemIdentifier`, else `CYLTabBarItemPageIdentifier`, as on Android.
+            // [CN] 下标 -1 时报告的标识：`CYLTabBarItemIdentifier`，没有时为 `CYLTabBarItemPageIdentifier`，与 Android 相同。
+            plusButtonIdentifier = [cylTabBarItemIdentifier, cylTabBarItemPageIdentifier]
+                .compactMap { plusButton[$0] as? String }.first { !$0.isEmpty } ?? ""
+        } else {
+            plusButtonIdentifier = ""
         }
         let tabBarController = CYLTabBarController(configuration: configuration)
         guard let pageCount = tabBarController.viewControllers?.count, pageCount > 0 else { return }
@@ -826,12 +880,23 @@ open class CYLTabBarHostView: UIView {
                 ?? [cylTabBarHostBadgeValue: host.plusButtonBadgeValue ?? ""]
             for (index, page) in CYLTabBarHostSupport.pages(of: tabBarController).enumerated() {
                 var attributes = (host.badgeAttributes.flatMap { index < $0.count ? $0[index] : nil }) as? [String: Any]
+                // [EN] A tab this view was given nothing for (and never badged) keeps what it has, such as the badge of the
+                //      configuration's `CYLTabBarItemBadgeValue`: the wrappers' empty default `badgeValues` (React Native, Flutter)
+                //      must not clear it. A value of this view wins. As Android (PR #813, step 4).
+                // [CN] 本视图没有为其提供值（且从未显示过角标）的 Tab 保留现有角标，例如配置中 `CYLTabBarItemBadgeValue` 的角标：封装层
+                //      （React Native、Flutter）空的默认 `badgeValues` 不能清除它。本视图的值优先。与 Android 相同（PR #813 第 4 步）。
+                if (attributes?.isEmpty ?? true) && index >= host.badgeValues.count && !host.hostBadgedPages.contains(page) {
+                    continue
+                }
                 if attributes?.isEmpty ?? true {
                     attributes = [cylTabBarHostBadgeValue: index < host.badgeValues.count ? host.badgeValues[index] : ""]
                 }
+                host.hostBadgedPages.add(page)
                 CYLTabBarHostSupport.showBadge(on: page, attributes ?? [:], animationType: animationType)
             }
-            if let plusButton = CYLPlusButton(forTabBarContext: tabBarController.context) {
+            let plusGiven = !(host.plusButtonBadgeAttributes?.isEmpty ?? true) || host.plusButtonBadgeValue != nil
+            if let plusButton = CYLPlusButton(forTabBarContext: tabBarController.context), plusGiven || host.hostBadgedPages.contains(plusButton) {
+                host.hostBadgedPages.add(plusButton)
                 CYLTabBarHostSupport.showBadge(on: plusButton, plusAttributes, animationType: animationType)
             }
         })
@@ -882,7 +947,12 @@ open class CYLTabBarHostView: UIView {
 
     private func didLongPress(_ control: UIControl) {
         guard let didLongPressTab else { return }
-        let identifier = control.cyl_tabBarItemIdentifier ?? ""
+        var identifier = control.cyl_tabBarItemIdentifier ?? ""
+        // [EN] The plus button: its configured identifier (or page ID) first, as `didSelectTab` and Android.
+        // [CN] PlusButton：先用配置的标识（或页面 ID），与 `didSelectTab` 及 Android 相同。
+        if control.cylIsPlusControl(), !plusButtonIdentifier.isEmpty {
+            identifier = plusButtonIdentifier
+        }
         var index = -1
         if !control.cylIsPlusControl(), !identifier.isEmpty {
             index = CYLTabBarHostSupport.pages(of: tabBarController).firstIndex { $0.cyl_tabBarItemIdentifier == identifier } ?? -1
@@ -980,6 +1050,9 @@ extension CYLTabBarHostView {
               viewController === CYLPlusButton.plusChildViewController(forTabBarContext: controller.context) else {
             return
         }
-        didSelectTab?(-1, CYLPlusButton(forTabBarContext: controller.context)?.cyl_tabBarItemIdentifier ?? "")
+        // [EN] The configured identifier (or page ID) first: without one the plus button's identifier is its run-time class name.
+        // [CN] 先用配置的标识（或页面 ID）：没有时 PlusButton 的标识是其运行时类名。
+        let identifier = plusButtonIdentifier.isEmpty ? CYLPlusButton(forTabBarContext: controller.context)?.cyl_tabBarItemIdentifier : plusButtonIdentifier
+        didSelectTab?(-1, identifier ?? "")
     }
 }
